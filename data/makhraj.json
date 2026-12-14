@@ -1,0 +1,226 @@
+[
+  {
+    "huruf": "ا / أ",
+    "nama": "Alif / Hamzah",
+    "bunyi": "A",
+    "makhraj": "Halqi (Tenggorokan Bawah)",
+    "catatan": "Keluar dari pangkal tenggorokan bagian terdalam; suara tegas tanpa sengau.",
+    "contoh": "أَ - إِ - أُ"
+  },
+  {
+    "huruf": "ب",
+    "nama": "Ba'",
+    "bunyi": "Ba",
+    "makhraj": "Syafatain (Dua Bibir)",
+    "catatan": "Merapatkan kedua bibir bagian dalam dengan ringan; saat sukun bersifat Qalqalah.",
+    "contoh": "بَ - بِ - بُ - أَبْ"
+  },
+  {
+    "huruf": "ت",
+    "nama": "Ta'",
+    "bunyi": "Ta",
+    "makhraj": "Lisan (Ujung Lidah)",
+    "catatan": "Ujung lidah menyentuh pangkal gigi seri atas; memiliki sifat Hams (desis napas halus).",
+    "contoh": "تَ - تِ - تُ - بَتْ"
+  },
+  {
+    "huruf": "ث",
+    "nama": "Tsa'",
+    "bunyi": "Tsa",
+    "makhraj": "Lisan (Ujung Lidah & Gigi Seri)",
+    "catatan": "Ujung lidah sedikit dikeluarkan menempel pada ujung gigi seri atas, lembut tanpa mendesis tajam.",
+    "contoh": "ثَ - ثِ - ثُ"
+  },
+  {
+    "huruf": "ج",
+    "nama": "Jim",
+    "bunyi": "Ja",
+    "makhraj": "Lisan (Tengah Lidah)",
+    "catatan": "Tengah lidah menempel ke langit-langit atas; tegas (tidak seperti 'c' atau 'j' lunak); Qalqalah saat sukun.",
+    "contoh": "جَ - جِ - جُ - أَجْ"
+  },
+  {
+    "huruf": "ح",
+    "nama": "Ha' (Kecil)",
+    "bunyi": "Ha",
+    "makhraj": "Halqi (Tengah Tenggorokan)",
+    "catatan": "Aliran napas bersih dan lembut dari tengah tenggorokan (berbeda dari هـ pangkal tenggorokan).",
+    "contoh": "حَ - حِ - حُ"
+  },
+  {
+    "huruf": "خ",
+    "nama": "Kha'",
+    "bunyi": "Kho",
+    "makhraj": "Halqi (Ujung Tenggorokan)",
+    "catatan": "Keluar dari tenggorokan bagian atas dengan suara tebal (Tafkhim) tanpa berlebihan mengorok.",
+    "contoh": "خَ - خِ - خُ"
+  },
+  {
+    "huruf": "د",
+    "nama": "Dal",
+    "bunyi": "Da",
+    "makhraj": "Lisan (Ujung Lidah)",
+    "catatan": "Ujung lidah menyentuh pangkal gigi seri atas dengan suara kuat; Qalqalah saat sukun.",
+    "contoh": "دَ - دِ - دُ - أَدْ"
+  },
+  {
+    "huruf": "ذ",
+    "nama": "Dzal",
+    "bunyi": "Dza",
+    "makhraj": "Lisan (Ujung Lidah & Gigi Seri)",
+    "catatan": "Ujung lidah menempel pada ujung gigi seri atas (posisi sama dengan ث) dengan suara bergetar.",
+    "contoh": "ذَ - ذِ - ذُ"
+  },
+  {
+    "huruf": "ر",
+    "nama": "Ra'",
+    "bunyi": "Ro",
+    "makhraj": "Lisan (Punggung Ujung Lidah)",
+    "catatan": "Punggung ujung lidah menyentuh gusi atas; tebal saat Fathah/Dhammah, tipis saat Kasrah.",
+    "contoh": "رَ - رِ - رُ"
+  },
+  {
+    "huruf": "ز",
+    "nama": "Zai",
+    "bunyi": "Za",
+    "makhraj": "Lisan (Ujung Lidah & Gigi Bawah)",
+    "catatan": "Ujung lidah mendekati papan gigi seri bawah dengan desis kuat (Shafir).",
+    "contoh": "زَ - زِ - زُ"
+  },
+  {
+    "huruf": "س",
+    "nama": "Sin",
+    "bunyi": "Sa",
+    "makhraj": "Lisan (Ujung Lidah & Gigi Bawah)",
+    "catatan": "Desis tipis dan jernih dari ujung lidah di belakang gigi seri bawah.",
+    "contoh": "سَ - سِ - سُ"
+  },
+  {
+    "huruf": "ش",
+    "nama": "Syin",
+    "bunyi": "Sya",
+    "makhraj": "Lisan (Tengah Lidah)",
+    "catatan": "Tengah lidah terangkat ke langit-langit dengan angin tersebar di dalam mulut (Tafasysyi).",
+    "contoh": "شَ - شِ - شُ"
+  },
+  {
+    "huruf": "ص",
+    "nama": "Shad",
+    "bunyi": "Sho",
+    "makhraj": "Lisan (Ujung Lidah & Gigi Bawah)",
+    "catatan": "Pangkal lidah terangkat tebal (Isti'la) disertai desis kuat; bibir tidak dimonyongkan.",
+    "contoh": "صَ - صِ - صُ"
+  },
+  {
+    "huruf": "ض",
+    "nama": "Dhad",
+    "bunyi": "Dho",
+    "makhraj": "Lisan (Tepi Lidah & Geraham)",
+    "catatan": "Salah satu tepi lidah (atau keduanya) menekan gigi geraham atas dengan suara tebal.",
+    "contoh": "ضَ - ضِ - ضُ"
+  },
+  {
+    "huruf": "ط",
+    "nama": "Tha'",
+    "bunyi": "Tho",
+    "makhraj": "Lisan (Ujung Lidah & Pangkal Gigi)",
+    "catatan": "Ujung lidah menempel kuat di pangkal gigi seri atas dengan pangkal lidah terangkat; Qalqalah saat sukun.",
+    "contoh": "طَ - طِ - طُ - أَطْ"
+  },
+  {
+    "huruf": "ظ",
+    "nama": "Zha'",
+    "bunyi": "Zho",
+    "makhraj": "Lisan (Ujung Lidah & Gigi Seri)",
+    "catatan": "Ujung lidah di ujung gigi seri atas (seperti ذ) namun dengan pangkal lidah terangkat tebal.",
+    "contoh": "ظَ - ظِ - ظُ"
+  },
+  {
+    "huruf": "ع",
+    "nama": "'Ain",
+    "bunyi": "'A",
+    "makhraj": "Halqi (Tengah Tenggorokan)",
+    "catatan": "Ditekan halus dari tengah tenggorokan; bedakan jelas dari Hamzah (أ) dan tidak masuk hidung.",
+    "contoh": "عَ - عِ - عُ"
+  },
+  {
+    "huruf": "غ",
+    "nama": "Ghain",
+    "bunyi": "Gho",
+    "makhraj": "Halqi (Ujung Tenggorokan)",
+    "catatan": "Keluar dari tenggorokan bagian atas dekat anak lidah dengan suara tebal mengalir.",
+    "contoh": "غَ - غِ - غُ"
+  },
+  {
+    "huruf": "ف",
+    "nama": "Fa'",
+    "bunyi": "Fa",
+    "makhraj": "Syafatain (Bibir & Gigi Atas)",
+    "catatan": "Ujung gigi seri atas menyentuh bagian dalam bibir bawah disertai aliran napas.",
+    "contoh": "فَ - فِ - فُ"
+  },
+  {
+    "huruf": "ق",
+    "nama": "Qaf",
+    "bunyi": "Qo",
+    "makhraj": "Lisan (Pangkal Lidah Dalam)",
+    "catatan": "Pangkal lidah menempel pada langit-langit lunak (belakang); tebal dan Qalqalah saat sukun.",
+    "contoh": "قَ - قِ - قُ - أَقْ"
+  },
+  {
+    "huruf": "ك",
+    "nama": "Kaf",
+    "bunyi": "Ka",
+    "makhraj": "Lisan (Pangkal Lidah Depan)",
+    "catatan": "Sedikit di depan makhraj Qaf; suara tipis dan memiliki hembusan napas halus (Hams).",
+    "contoh": "كَ - كِ - كُ"
+  },
+  {
+    "huruf": "ل",
+    "nama": "Lam",
+    "bunyi": "La",
+    "makhraj": "Lisan (Tepi Ujung Lidah)",
+    "catatan": "Tepi ujung lidah menempel pada gusi gigi atas; tipis kecuali pada lafadz Allah setelah A/U.",
+    "contoh": "لَ - لِ - لُ"
+  },
+  {
+    "huruf": "م",
+    "nama": "Mim",
+    "bunyi": "Ma",
+    "makhraj": "Syafatain + Khaisyum",
+    "catatan": "Merapatkan kedua bibir dengan lembut disertai sedikit getaran dengung dari rongga hidung.",
+    "contoh": "مَ - مِ - مُ"
+  },
+  {
+    "huruf": "ن",
+    "nama": "Nun",
+    "bunyi": "Na",
+    "makhraj": "Lisan + Khaisyum",
+    "catatan": "Ujung lidah menempel di gusi atas disertai sifat Ghunnah (dengung ringan dari hidung).",
+    "contoh": "نَ - نِ - نُ"
+  },
+  {
+    "huruf": "و",
+    "nama": "Wawu",
+    "bunyi": "Wa",
+    "makhraj": "Syafatain (Memonyongkan Bibir)",
+    "catatan": "Kedua bibir dimonyongkan membentuk celah bulat tanpa menempel rapat.",
+    "contoh": "وَ - وِ - وُ"
+  },
+  {
+    "huruf": "هـ",
+    "nama": "Ha' (Besar)",
+    "bunyi": "Ha",
+    "makhraj": "Halqi (Pangkal Tenggorokan)",
+    "catatan": "Keluar dari pangkal tenggorokan paling bawah (dada) dengan hembusan napas longgar.",
+    "contoh": "هَ - هِ - هُ"
+  },
+  {
+    "huruf": "ي",
+    "nama": "Ya'",
+    "bunyi": "Ya",
+    "makhraj": "Lisan (Tengah Lidah)",
+    "catatan": "Tengah lidah terangkat mendekati langit-langit atas tanpa menempel rapat.",
+    "contoh": "يَ - يِ - يُ"
+  }
+]

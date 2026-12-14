@@ -1,0 +1,15 @@
+<button type="button"
+        id="block-{{ block.id }}"
+        class="iqra-block {% if is_repeat %}is-repeat{% endif %} {% if is_active %}is-active{% endif %}"
+        data-audio-url="{{ block.audio }}?style={{ settings.audio_style }}"
+        data-tts="{{ block.latin|lower if settings.audio_style != 'ar_qari' else block.tts }}"
+        hx-post="/hx/block-tap/{{ jilid }}/{{ halaman }}/{{ block.id }}"
+        hx-swap="outerHTML">
+  {% if is_repeat %}
+    <span class="iqra-block-repeat-dot" title="Perlu diulang"></span>
+  {% endif %}
+  <span class="arabic-text">{{ block.ar }}</span>
+  {% if settings.show_latin and block.latin %}
+    <span class="iqra-block-latin">{{ block.latin }}</span>
+  {% endif %}
+</button>

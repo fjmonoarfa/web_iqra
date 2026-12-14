@@ -1,0 +1,72 @@
+<div class="overlay-backdrop"
+     onclick="if(event.target===this) htmx.ajax('POST','/hx/tribute/ack',{target:'#modal-root',swap:'innerHTML'})">
+  <div class="modal-card tribute-modal" role="dialog" aria-label="Histori dan Penghormatan Penyusun Metode Iqra">
+    <div class="modal-header">
+      <div>
+        <span style="font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:var(--text-muted);">
+          Sejarah &amp; Penghormatan
+        </span>
+        <h2 class="modal-title" style="font-size:1.15rem;">Mengenang Jasa K.H. As'ad Humam</h2>
+      </div>
+      <button type="button"
+              class="icon-btn"
+              style="min-height:32px; padding:0.2rem 0.55rem;"
+              hx-post="/hx/tribute/ack"
+              hx-target="#modal-root"
+              hx-swap="innerHTML"
+              title="Tutup">
+        ✕
+      </button>
+    </div>
+
+    <div class="tribute-hero">
+      <div class="arabic-inline" style="font-size:1.55rem; font-weight:700; color:var(--accent);">
+        بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+      </div>
+      <p style="margin:0.35rem 0 0; font-size:0.95rem; font-weight:700;">
+        Alm. K.H. As'ad Humam <span style="font-weight:500; color:var(--text-muted);">(Yogyakarta, 1933 – 2 Februari 1996)</span>
+      </p>
+      <p style="margin:0.2rem 0 0; font-size:0.82rem; color:var(--text-muted);">
+        Penyusun Metode Iqro' &amp; Pendiri Team Tadarus AMM Yogyakarta
+      </p>
+    </div>
+
+    <p style="margin:0 0 0.6rem; font-size:0.88rem; line-height:1.6;">
+      Aplikasi Digital Mushaf ini disusun sebagai bentuk penghormatan dan pelestarian terhadap kurikulum pembelajaran Al-Qur'an yang dirintis oleh <strong>K.H. As'ad Humam</strong> bersama <strong>Team Tadarus Angkatan Muda Masjid dan Musholla (AMM) Yogyakarta</strong>.
+    </p>
+
+    <div class="tribute-list">
+      <div class="tribute-item">
+        <strong>1. Lahirnya Terobosan Metode Iqro' (Akhir 1980-an):</strong>
+        Sebelum metode ini hadir, santri pemula umumnya belajar dengan mengeja huruf demi huruf. K.H. As'ad Humam memperkenalkan pendekatan <em>CBSA (Cara Belajar Siswa Aktif)</em>: membaca huruf berharakat pendek secara langsung, tegas, dan bertahap sistematis dalam 6 jilid.
+      </div>
+      <div class="tribute-item">
+        <strong>2. Keteladanan di Tengah Keterbatasan:</strong>
+        Meski mengalami gangguan tulang belakang yang membatasi gerak fisiknya, beliau tetap tekun meneliti cara tercepat agar anak-anak hingga orang tua dapat membaca Al-Qur'an dengan mudah, benar makhrajnya, dan tepat panjang-pendeknya.
+      </div>
+      <div class="tribute-item">
+        <strong>3. Cahaya Dakwah Lintas Generasi:</strong>
+        Dari ruang tadarus sederhana di Yogyakarta, Metode Iqro' menyebar ke ribuan TK/TPA/TPQ di seluruh Indonesia, Malaysia, Singapura, Brunei Darussalam, hingga mancanegara sebagai warisan amal jariyah yang terus mengalir pahalanya.
+      </div>
+    </div>
+
+    <div class="tribute-dua">
+      <strong>Doa &amp; Penghormatan:</strong><br>
+      <em>Allahummaghfirlahu warhamhu wa'afihi wa'fu 'anhu.</em> Semoga Allah SWT menerima seluruh amal jariyah Alm. K.H. As'ad Humam dan para pengajar Team Tadarus AMM Yogyakarta, serta menjadikan setiap huruf yang dipelajari melalui aplikasi ini sebagai keberkahan bagi kita semua.<br>
+      <span style="display:block; margin-top:0.45rem; font-size:0.78rem; color:var(--text-muted);">
+        * Mari tetap mendukung dan memiliki <strong>Buku Iqro' fisik resmi</strong> terbitan Team Tadarus AMM Yogyakarta.
+      </span>
+    </div>
+
+    <div style="display:flex; justify-content:flex-end; gap:0.5rem; margin-top:1.15rem;">
+      <button type="button"
+              class="pill-btn pill-btn-primary"
+              style="width:100%;"
+              hx-post="/hx/tribute/ack"
+              hx-target="#modal-root"
+              hx-swap="innerHTML">
+        Bismillah, Mulai Belajar →
+      </button>
+    </div>
+  </div>
+</div>

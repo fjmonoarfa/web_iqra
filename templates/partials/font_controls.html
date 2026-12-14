@@ -1,0 +1,22 @@
+<div id="font-controls" class="toolbar-group">
+  <button type="button"
+          class="icon-btn"
+          title="Perkecil Huruf Arab"
+          hx-post="/hx/font-scale"
+          hx-vals='{"delta": -1}'
+          hx-target="#font-controls"
+          hx-swap="outerHTML"
+          {% if settings.font_scale <= 1 %}disabled style="opacity:0.5;cursor:not-allowed"{% endif %}>
+    A-
+  </button>
+  <button type="button"
+          class="icon-btn"
+          title="Perbesar Huruf Arab"
+          hx-post="/hx/font-scale"
+          hx-vals='{"delta": 1}'
+          hx-target="#font-controls"
+          hx-swap="outerHTML"
+          {% if settings.font_scale >= 4 %}disabled style="opacity:0.5;cursor:not-allowed"{% endif %}>
+    A+
+  </button>
+</div>

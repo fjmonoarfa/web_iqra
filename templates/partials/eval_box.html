@@ -1,0 +1,15 @@
+<div id="eval-box" class="eval-box">
+  <p class="eval-box-title">Catatan Evaluasi &amp; Pendampingan</p>
+  <p class="eval-box-text">{{ page.catatan_bawah }}</p>
+  <form class="note-form"
+        hx-post="/hx/page-note/{{ current_jilid }}/{{ current_halaman }}"
+        hx-target="#eval-box"
+        hx-swap="outerHTML">
+    <input type="text"
+           name="note"
+           class="note-input"
+           value="{{ page_note }}"
+           placeholder="Tulis catatan guru / orang tua untuk halaman ini (misal: ulang makhraj Tsa)...">
+    <button type="submit" class="pill-btn pill-btn-primary">Simpan Catatan</button>
+  </form>
+</div>

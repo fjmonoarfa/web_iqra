@@ -1,0 +1,52 @@
+<div class="drawer-backdrop"
+     onclick="if(event.target===this) htmx.ajax('GET','/hx/close-modal',{target:'#modal-root',swap:'innerHTML'})">
+  <aside class="drawer-panel" role="dialog" aria-label="Daftar Halaman">
+    <div class="modal-header">
+      <h2 class="modal-title">Daftar Halaman — {{ meta.judul }}</h2>
+      <button type="button"
+              class="icon-btn"
+              style="min-height:32px; padding:0.2rem 0.55rem;"
+              hx-get="/hx/close-modal"
+              hx-target="#modal-root"
+              hx-swap="innerHTML">
+        ✕
+      </button>
+    </div>
+
+    <div style="display:flex; gap:0.35rem; flex-wrap:wrap; margin-bottom:0.85rem;">
+      {% for m in all_metas %}
+        <button type="button"
+                class="pill-btn"
+                style="min-height:32px; padding:0.25rem 0.6rem; font-size:0.78rem; {% if m.jilid == meta.jilid %}background:{{ m.warna }}; color:#fff; border-color:{{ m.warna }};{% endif %}"
+                hx-get="/hx/drawer/{{ m.jilid }}?current={{ current_hal if m.jilid == meta.jilid else 0 }}"
+                hx-target="#modal-root"
+                hx-swap="innerHTML">
+          J{{ m.jilid }}
+        </button>
+      {% endfor %}
+    </div>
+
+    <p style="margin:0 0 0.5rem; font-size:0.82rem; color:var(--text-muted);">{{ meta.subjudul }}</p>
+
+    <div class="legend-row">
+      <span><span class="legend-dot" style="background:var(--lulus-bg);"></span>Lulus</span>
+      <span><span class="legend-dot" style="background:var(--highlight-bg); border:1px solid var(--highlight-border);"></span>Dipilih/Belajar</span>
+      <span><span class="legend-dot" style="background:var(--repeat-bg); border:1px solid var(--repeat-border);"></span>Perlu Ulang</span>
+      <span><span class="legend-dot" style="background:var(--bg-canvas); border:1px solid var(--border-subtle);"></span>Belum</span>
+    </div>
+
+    <div class="page-grid">
+      {% for t in tiles %}
+        <a href="/belajar/{{ meta.jilid }}/{{ t.halaman }}"
+           hx-get="/belajar/{{ meta.jilid }}/{{ t.halaman }}"
+           hx-target="#app-main"
+           hx-push-url="true"
+           hx-on::after-request="document.getElementById('modal-root').innerHTML=''"
+           class="page-tile status-{{ t.status }} {% if t.is_current %}current{% endif %}"
+           title="{{ t.judul }}">
+          <span>{{ t.halaman }}</span>
+        </a>
+      {% endfor %}
+    </div>
+  </aside>
+</div>

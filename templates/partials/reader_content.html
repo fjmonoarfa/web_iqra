@@ -1,0 +1,185 @@
+<header class="top-bar">
+  <div class="top-bar-inner">
+    <div class="toolbar-group">
+      <a href="/"
+         hx-get="/"
+         hx-target="#app-main"
+         hx-push-url="true"
+         class="icon-btn"
+         title="Kembali ke Beranda">
+        🏠
+      </a>
+      <button type="button"
+              class="pill-btn"
+              hx-get="/hx/drawer/{{ current_jilid }}?current={{ current_halaman }}"
+              hx-target="#modal-root"
+              hx-swap="innerHTML">
+        <span>☰</span>
+        <span>{{ meta.judul }} • Hal. {{ current_halaman }}</span>
+        <span>▾</span>
+      </button>
+    </div>
+
+    <div class="toolbar-group" style="flex:1; max-width: 190px;">
+      <div style="width:100%;">
+        <div class="progress-row" style="font-size:0.7rem; margin-bottom:2px;">
+          <span>Jilid {{ current_jilid }}</span>
+          <span>{{ progress_pct }}%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" style="width: {{ progress_pct }}%; background-color: {{ meta.warna }};"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="toolbar-group">
+      {% include "partials/font_controls.html" %}
+      {% include "partials/theme_button.html" %}
+      <button type="button"
+              class="icon-btn"
+              title="Mode Layar Penuh (Kelas)"
+              onclick="iqraToggleFullscreen()">
+        ⛶
+      </button>
+      <button type="button"
+              class="icon-btn"
+              title="Pengaturan Baca"
+              hx-get="/hx/settings?current_jilid={{ current_jilid }}&current_halaman={{ current_halaman }}"
+              hx-target="#modal-root"
+              hx-swap="innerHTML">
+        ⚙
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="reader-wrapper">
+  <div class="mushaf-canvas">
+    <div class="mushaf-meta-bar">
+      <div>
+        <span class="jilid-badge" style="background-color: {{ meta.warna }}; font-size:0.72rem; padding:0.18rem 0.55rem;">
+          {{ meta.judul }}
+        </span>
+        <span style="margin-left:0.4rem;">{{ page.judul_materi }}</span>
+      </div>
+      <div class="toolbar-group">
+        <button type="button"
+                class="mode-badge {% if settings.interaction_mode == 'pointer' %}ustadz{% endif %}"
+                hx-get="/hx/settings?current_jilid={{ current_jilid }}&current_halaman={{ current_halaman }}"
+                hx-target="#modal-root"
+                hx-swap="innerHTML"
+                title="Klik untuk ubah mode interaksi">
+          {% if settings.interaction_mode == 'pointer' %}
+            👆 Mode Ustadz (Simak)
+          {% else %}
+            🔊 Mode Santri (Audio)
+          {% endif %}
+        </button>
+        {% if page_status == 'lulus' %}
+          <span class="mode-badge" style="background: var(--lulus-bg); color: var(--lulus-text);">✓ Lulus</span>
+        {% elif page_status == 'repeat' %}
+          <span class="mode-badge ustadz">↻ Perlu Ulang</span>
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="instruction-box">
+      <div class="instruction-top">
+        <span class="instruction-label">Kotak Instruksi • Halaman {{ current_halaman }} / {{ meta.total_halaman }}</span>
+        {% if page.instruksi.tts %}
+          <button type="button"
+                  class="pill-btn"
+                  style="min-height:32px; padding:0.25rem 0.65rem; font-size:0.78rem;"
+                  onclick="iqraPlaySingle('{{ page.instruksi.audio_url }}?style={{ settings.audio_style }}', '{{ (page.instruksi.latin or page.instruksi.tts)|lower|e if settings.audio_style != 'ar_qari' else page.instruksi.tts|e }}', this)">
+            🔊 Dengar Contoh
+          </button>
+        {% endif %}
+      </div>
+      {% if page.instruksi.teks_arab %}
+        <div class="arabic-text instruction-arabic">{{ page.instruksi.teks_arab }}</div>
+      {% endif %}
+      <p class="instruction-guru">{{ page.instruksi.catatan_guru }}</p>
+    </div>
+
+    <div class="iqra-rows" role="region" aria-label="Baris Latihan Bacaan">
+      {% for row in page.baris %}
+        {% set row_len = row|length %}
+        {% set is_long = (row_len <= 2 and (row[0].ar|length > 18)) %}
+        <div class="iqra-row {% if is_long %}long-row{% endif %}"
+             dir="rtl"
+             data-cols="{{ row_len }}"
+             style="--cols: {{ row_len }};">
+          {% for block in row %}
+            {% set jilid = current_jilid %}
+            {% set halaman = current_halaman %}
+            {% set is_repeat = (block.id in flagged_blocks) %}
+            {% set is_active = false %}
+            {% include "partials/block.html" %}
+          {% endfor %}
+        </div>
+      {% endfor %}
+    </div>
+
+    {% include "partials/eval_box.html" %}
+  </div>
+</section>
+
+<footer class="bottom-bar">
+  <div class="bottom-bar-inner">
+    {% if next_link %}
+      <a href="/belajar/{{ next_link[0] }}/{{ next_link[1] }}"
+         hx-get="/belajar/{{ next_link[0] }}/{{ next_link[1] }}"
+         hx-target="#app-main"
+         hx-push-url="true"
+         class="pill-btn"
+         title="Halaman Berikutnya">
+        <span>←</span>
+        <span class="btn-label-hide-sm">Hal. Berikutnya</span>
+      </a>
+    {% else %}
+      <span class="pill-btn" style="opacity:0.45; cursor:default;">← Tamat</span>
+    {% endif %}
+
+    <div class="bottom-bar-center">
+      <button type="button"
+              id="btn-autoplay-page"
+              class="pill-btn"
+              onclick="iqraToggleAutoPlay()">
+        <span>▶</span> <span class="btn-label-hide-sm">Putar 1 Halaman</span>
+      </button>
+
+      <button type="button"
+              class="pill-btn {% if page_status == 'lulus' %}pill-btn-lulus{% endif %}"
+              hx-post="/hx/page-status/{{ current_jilid }}/{{ current_halaman }}"
+              hx-vals='{"status": "lulus"}'
+              hx-target="#app-main"
+              hx-swap="innerHTML">
+        <span>✓</span> <span>Lulus</span>
+      </button>
+
+      <button type="button"
+              class="pill-btn {% if page_status == 'repeat' %}pill-btn-repeat{% endif %}"
+              hx-post="/hx/page-status/{{ current_jilid }}/{{ current_halaman }}"
+              hx-vals='{"status": "repeat"}'
+              hx-target="#app-main"
+              hx-swap="innerHTML"
+              title="Tandai Perlu Latihan Ulang">
+        <span>↻</span> <span class="btn-label-hide-sm">Ulang</span>
+      </button>
+    </div>
+
+    {% if prev_link %}
+      <a href="/belajar/{{ prev_link[0] }}/{{ prev_link[1] }}"
+         hx-get="/belajar/{{ prev_link[0] }}/{{ prev_link[1] }}"
+         hx-target="#app-main"
+         hx-push-url="true"
+         class="pill-btn"
+         title="Halaman Sebelumnya">
+        <span class="btn-label-hide-sm">Hal. Seb.</span>
+        <span>→</span>
+      </a>
+    {% else %}
+      <span class="pill-btn" style="opacity:0.45; cursor:default;">Awal →</span>
+    {% endif %}
+  </div>
+</footer>

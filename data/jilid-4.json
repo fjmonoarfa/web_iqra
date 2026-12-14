@@ -1,0 +1,4993 @@
+{
+  "meta": {
+    "jilid": 4,
+    "judul": "Iqra 4",
+    "subjudul": "Tanwin, Huruf Sukun, Nun/Mim Sukun & Qalqalah",
+    "warna": "#D4AC0D",
+    "warna_soft": "#FEF9E7",
+    "deskripsi": "Pengenalan tanda Tanwin (an, in, un), huruf bertanda Sukun, Nun Sukun/Mim Sukun, serta pantulan Qalqalah.",
+    "total_halaman": 30,
+    "default_catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+  },
+  "halaman": [
+    {
+      "id": "iqra-4-hal-01",
+      "jilid": 4,
+      "halaman": 1,
+      "judul_materi": "Materi BISMILLAAHIRROHMAANIRROHIIM (بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ)",
+      "instruksi": {
+        "teks_arab": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+        "latin": "BISMILLAAHIRROHMAANIRROHIIM",
+        "catatan_guru": "Ban = بًا an = tanda tanwin fathah. BAN DIBACA PENDEK! ا = dianggap tidak ada",
+        "tts": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+        "audio_url": "/api/audio/4/1/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "بَبًا",
+            "latin": "BABAN",
+            "tts": "بَبًا",
+            "audio": "/api/audio/4/1/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "تَتًا",
+            "latin": "TATAN",
+            "tts": "تَتًا",
+            "audio": "/api/audio/4/1/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "ثَثًا",
+            "latin": "TSATSAN",
+            "tts": "ثَثًا",
+            "audio": "/api/audio/4/1/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "جَجًا",
+            "latin": "JAJAN",
+            "tts": "جَجًا",
+            "audio": "/api/audio/4/1/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "ذَذًا",
+            "latin": "DZADZAN",
+            "tts": "ذَذًا",
+            "audio": "/api/audio/4/1/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "زَزًا",
+            "latin": "ZAZAN",
+            "tts": "زَزًا",
+            "audio": "/api/audio/4/1/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "فَفًا",
+            "latin": "FAFAN",
+            "tts": "فَفًا",
+            "audio": "/api/audio/4/1/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "كَكًا",
+            "latin": "KAKAN",
+            "tts": "كَكًا",
+            "audio": "/api/audio/4/1/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "عَغًا",
+            "latin": "'AGHON",
+            "tts": "عَغًا",
+            "audio": "/api/audio/4/1/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "ظَظًا",
+            "latin": "ZHOZHON",
+            "tts": "ظَظًا",
+            "audio": "/api/audio/4/1/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "يَيًا",
+            "latin": "YAYAN",
+            "tts": "يَيًا",
+            "audio": "/api/audio/4/1/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "لَلًا",
+            "latin": "LALAN",
+            "tts": "لَلًا",
+            "audio": "/api/audio/4/1/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "أَحَدَ",
+            "latin": "AHADA",
+            "tts": "أَحَدَ",
+            "audio": "/api/audio/4/1/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "أَحَدًا",
+            "latin": "AHADAN",
+            "tts": "أَحَدًا",
+            "audio": "/api/audio/4/1/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "عَمَلَ",
+            "latin": "'AMALA",
+            "tts": "عَمَلَ",
+            "audio": "/api/audio/4/1/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "عَمَلًا",
+            "latin": "'AMALAN",
+            "tts": "عَمَلًا",
+            "audio": "/api/audio/4/1/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "حَسَنَ",
+            "latin": "HASANA",
+            "tts": "حَسَنَ",
+            "audio": "/api/audio/4/1/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "حَسَنًا",
+            "latin": "HASANAN",
+            "tts": "حَسَنًا",
+            "audio": "/api/audio/4/1/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "صَالِحَ",
+            "latin": "SHOOLIHA",
+            "tts": "صَالِحَ",
+            "audio": "/api/audio/4/1/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "صَالِحًا",
+            "latin": "SHOOLIHAN",
+            "tts": "صَالِحًا",
+            "audio": "/api/audio/4/1/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "نَذِيرًا",
+            "latin": "NADZIIRON",
+            "tts": "نَذِيرًا",
+            "audio": "/api/audio/4/1/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "بَشِيرًا",
+            "latin": "BASYIIRON",
+            "tts": "بَشِيرًا",
+            "audio": "/api/audio/4/1/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "جُوعًا",
+            "latin": "JUU'AN",
+            "tts": "جُوعًا",
+            "audio": "/api/audio/4/1/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "نُوحًا",
+            "latin": "NUUHAN",
+            "tts": "نُوحًا",
+            "audio": "/api/audio/4/1/b6-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-02",
+      "jilid": 4,
+      "halaman": 2,
+      "judul_materi": "Harus selalu diperhatikan : - Bacaan mad (panjang) - dan yang bu",
+      "instruksi": {
+        "teks_arab": "وَهُدَى",
+        "latin": "",
+        "catatan_guru": "Harus selalu diperhatikan : - Bacaan mad (panjang) - dan yang bukan mad (pendek)",
+        "tts": "وَهُدَى",
+        "audio_url": "/api/audio/4/2/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَهُدَى",
+            "latin": "WAHUDAN",
+            "tts": "وَهُدَى",
+            "audio": "/api/audio/4/2/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "قَعْدًا",
+            "latin": "QO'DAN",
+            "tts": "قَعْدًا",
+            "audio": "/api/audio/4/2/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "مُبَارَكًا",
+            "latin": "MUBAAROKAN",
+            "tts": "مُبَارَكًا",
+            "audio": "/api/audio/4/2/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "شَهَادَةً",
+            "latin": "SYAHAADATAN",
+            "tts": "شَهَادَةً",
+            "audio": "/api/audio/4/2/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "جَمِيعًا",
+            "latin": "JAMII'AN",
+            "tts": "جَمِيعًا",
+            "audio": "/api/audio/4/2/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "قُرُونًا",
+            "latin": "QURUUNAN",
+            "tts": "قُرُونًا",
+            "audio": "/api/audio/4/2/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "عَضْدًا",
+            "latin": "'ADHUDAN",
+            "tts": "عَضْدًا",
+            "audio": "/api/audio/4/2/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "سَبِيلَهَا",
+            "latin": "SABIILAHAA",
+            "tts": "سَبِيلَهَا",
+            "audio": "/api/audio/4/2/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "زَلْقًا",
+            "latin": "ZALQON",
+            "tts": "زَلْقًا",
+            "audio": "/api/audio/4/2/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "رَغَدًا",
+            "latin": "ROGHODAN",
+            "tts": "رَغَدًا",
+            "audio": "/api/audio/4/2/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "طَعَامًا",
+            "latin": "THO'AAMAN",
+            "tts": "طَعَامًا",
+            "audio": "/api/audio/4/2/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "ضَلَالًا",
+            "latin": "DHOLAALAN",
+            "tts": "ضَلَالًا",
+            "audio": "/api/audio/4/2/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "سَمِيعًا",
+            "latin": "SAMII'AN",
+            "tts": "سَمِيعًا",
+            "audio": "/api/audio/4/2/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "عَلِيمًا",
+            "latin": "'ALIIMAN",
+            "tts": "عَلِيمًا",
+            "audio": "/api/audio/4/2/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "عَزِيزًا",
+            "latin": "'AZIIZAN",
+            "tts": "عَزِيزًا",
+            "audio": "/api/audio/4/2/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "حَكِيمًا",
+            "latin": "HAKIIMAN",
+            "tts": "حَكِيمًا",
+            "audio": "/api/audio/4/2/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "عَذَابًا",
+            "latin": "'ADZAABAN",
+            "tts": "عَذَابًا",
+            "audio": "/api/audio/4/2/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "أَلِيمًا",
+            "latin": "ALIIMAN",
+            "tts": "أَلِيمًا",
+            "audio": "/api/audio/4/2/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "وَأَصِيلًا",
+            "latin": "WA'ASHIILAN",
+            "tts": "وَأَصِيلًا",
+            "audio": "/api/audio/4/2/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "ظَالِمًا",
+            "latin": "ZHOOLIMAN",
+            "tts": "ظَالِمًا",
+            "audio": "/api/audio/4/2/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "يَتِيمًا",
+            "latin": "YATIIMAN",
+            "tts": "يَتِيمًا",
+            "audio": "/api/audio/4/2/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "فَقِيرًا",
+            "latin": "FAQIIRON",
+            "tts": "فَقِيرًا",
+            "audio": "/api/audio/4/2/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "صَعِيدًا",
+            "latin": "SHO'IIDAN",
+            "tts": "صَعِيدًا",
+            "audio": "/api/audio/4/2/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "جُرُزًا",
+            "latin": "JURUZAN",
+            "tts": "جُرُزًا",
+            "audio": "/api/audio/4/2/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "رَسُولًا",
+            "latin": "ROSUULAN",
+            "tts": "رَسُولًا",
+            "audio": "/api/audio/4/2/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "طَهُورًا",
+            "latin": "THOHUURON",
+            "tts": "طَهُورًا",
+            "audio": "/api/audio/4/2/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "حَلِيمًا",
+            "latin": "HALIIMAN",
+            "tts": "حَلِيمًا",
+            "audio": "/api/audio/4/2/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "غَفُورًا",
+            "latin": "GHOFUURON",
+            "tts": "غَفُورًا",
+            "audio": "/api/audio/4/2/b7-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-03",
+      "jilid": 4,
+      "halaman": 3,
+      "judul_materi": "Bin = بٍ in = tanda tanwin kasrah",
+      "instruksi": {
+        "teks_arab": "تَتٍ",
+        "latin": "",
+        "catatan_guru": "Bin = بٍ in = tanda tanwin kasrah",
+        "tts": "تَتٍ",
+        "audio_url": "/api/audio/4/3/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "تَتٍ",
+            "latin": "TATIN",
+            "tts": "تَتٍ",
+            "audio": "/api/audio/4/3/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "تِتٍ",
+            "latin": "TITIN",
+            "tts": "تِتٍ",
+            "audio": "/api/audio/4/3/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "دَدِ",
+            "latin": "DADI",
+            "tts": "دَدِ",
+            "audio": "/api/audio/4/3/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "دِدٍ",
+            "latin": "DIDIN",
+            "tts": "دِدٍ",
+            "audio": "/api/audio/4/3/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "مَمَا",
+            "latin": "MAMAA",
+            "tts": "مَمَا",
+            "audio": "/api/audio/4/3/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "مِمٍ",
+            "latin": "MIMIN",
+            "tts": "مِمٍ",
+            "audio": "/api/audio/4/3/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "وَقَا",
+            "latin": "WAQOO",
+            "tts": "وَقَا",
+            "audio": "/api/audio/4/3/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "وِوٍ",
+            "latin": "WIWIN",
+            "tts": "وِوٍ",
+            "audio": "/api/audio/4/3/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "حَاسِدًا",
+            "latin": "HAASIDAN",
+            "tts": "حَاسِدًا",
+            "audio": "/api/audio/4/3/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "حَاسِدٍ",
+            "latin": "HAASIDIN",
+            "tts": "حَاسِدٍ",
+            "audio": "/api/audio/4/3/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "غَاسِقًا",
+            "latin": "GHOOSIQON",
+            "tts": "غَاسِقًا",
+            "audio": "/api/audio/4/3/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "غَاسِقٍ",
+            "latin": "GHOOSIQIN",
+            "tts": "غَاسِقٍ",
+            "audio": "/api/audio/4/3/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "ذَلِكَ",
+            "latin": "DZAALIKA",
+            "tts": "ذَلِكَ",
+            "audio": "/api/audio/4/3/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "لَهَبٍ",
+            "latin": "LAHABIN",
+            "tts": "لَهَبٍ",
+            "audio": "/api/audio/4/3/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "لَأَعَادٍ",
+            "latin": "LA'A'AADIN",
+            "tts": "لَأَعَادٍ",
+            "audio": "/api/audio/4/3/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "حِجَارَةٍ",
+            "latin": "HIJAAROTIN",
+            "tts": "حِجَارَةٍ",
+            "audio": "/api/audio/4/3/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "مَرَضٍ",
+            "latin": "MARODHIN",
+            "tts": "مَرَضٍ",
+            "audio": "/api/audio/4/3/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "كُفُوًا",
+            "latin": "KUFUWAN",
+            "tts": "كُفُوًا",
+            "audio": "/api/audio/4/3/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "مَفَازًا",
+            "latin": "MAFAAZAN",
+            "tts": "مَفَازًا",
+            "audio": "/api/audio/4/3/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "لِسَانِي",
+            "latin": "LISAANII",
+            "tts": "لِسَانِي",
+            "audio": "/api/audio/4/3/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "عِيشَةٍ",
+            "latin": "'IISYATIN",
+            "tts": "عِيشَةٍ",
+            "audio": "/api/audio/4/3/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "فِي دِينٍ",
+            "latin": "FII DIININ",
+            "tts": "فِي دِينٍ",
+            "audio": "/api/audio/4/3/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "مِيزَانٍ",
+            "latin": "MIIZAANIN",
+            "tts": "مِيزَانٍ",
+            "audio": "/api/audio/4/3/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "أَلِيمًا",
+            "latin": "ALIIMAN",
+            "tts": "أَلِيمًا",
+            "audio": "/api/audio/4/3/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "نَاصِيَةٍ",
+            "latin": "NAASHIYATIN",
+            "tts": "نَاصِيَةٍ",
+            "audio": "/api/audio/4/3/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "كَاذِبَةٍ",
+            "latin": "KAADZIBATIN",
+            "tts": "كَاذِبَةٍ",
+            "audio": "/api/audio/4/3/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "خَاطِئَةٍ",
+            "latin": "KHOOTHI'ATIN",
+            "tts": "خَاطِئَةٍ",
+            "audio": "/api/audio/4/3/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "جَحِيمًا",
+            "latin": "JAHIIMAN",
+            "tts": "جَحِيمًا",
+            "audio": "/api/audio/4/3/b7-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-04",
+      "jilid": 4,
+      "halaman": 4,
+      "judul_materi": "Latihan Terpadu Jilid 4 Halaman 4",
+      "instruksi": {
+        "teks_arab": "عَمَدٍ",
+        "latin": "",
+        "catatan_guru": "Tanwin, Huruf Sukun, Nun/Mim Sukun & Qalqalah",
+        "tts": "عَمَدٍ",
+        "audio_url": "/api/audio/4/4/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "عَمَدٍ",
+            "latin": "'AMADIN",
+            "tts": "عَمَدٍ",
+            "audio": "/api/audio/4/4/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "عِنَبًا",
+            "latin": "'INABAN",
+            "tts": "عِنَبًا",
+            "audio": "/api/audio/4/4/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "قَفَصٍ",
+            "latin": "QOFASHIN",
+            "tts": "قَفَصٍ",
+            "audio": "/api/audio/4/4/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "قَالَمَا",
+            "latin": "QOOLAMAA",
+            "tts": "قَالَمَا",
+            "audio": "/api/audio/4/4/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "عَلَقٍ",
+            "latin": "'ALAQIN",
+            "tts": "عَلَقٍ",
+            "audio": "/api/audio/4/4/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "غَنَمٍ",
+            "latin": "GHONAMIN",
+            "tts": "غَنَمٍ",
+            "audio": "/api/audio/4/4/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "رَسُولُهُ",
+            "latin": "ROSUULUHU",
+            "tts": "رَسُولُهُ",
+            "audio": "/api/audio/4/4/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "كِتَابِهِ",
+            "latin": "KITAABIHI",
+            "tts": "كِتَابِهِ",
+            "audio": "/api/audio/4/4/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "هَزُوًا",
+            "latin": "HAZUWAN",
+            "tts": "هَزُوًا",
+            "audio": "/api/audio/4/4/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "هَشِيمًا",
+            "latin": "HASYIIMAN",
+            "tts": "هَشِيمًا",
+            "audio": "/api/audio/4/4/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "كَذِبٍ",
+            "latin": "KADZIBIN",
+            "tts": "كَذِبٍ",
+            "audio": "/api/audio/4/4/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "طُهُورٍ",
+            "latin": "THUHUURIN",
+            "tts": "طُهُورٍ",
+            "audio": "/api/audio/4/4/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "غَضَبٍ",
+            "latin": "GHODHOBIN",
+            "tts": "غَضَبٍ",
+            "audio": "/api/audio/4/4/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "وَاحِدَةٍ",
+            "latin": "WAAHIDATIN",
+            "tts": "وَاحِدَةٍ",
+            "audio": "/api/audio/4/4/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "مِائَةٍ",
+            "latin": "MI'ATIN",
+            "tts": "مِائَةٍ",
+            "audio": "/api/audio/4/4/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "ضَاحِكَةٍ",
+            "latin": "DHOOHIKATIN",
+            "tts": "ضَاحِكَةٍ",
+            "audio": "/api/audio/4/4/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "كَلِمَةٍ",
+            "latin": "KALIMATIN",
+            "tts": "كَلِمَةٍ",
+            "audio": "/api/audio/4/4/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "بَقَرَةٍ",
+            "latin": "BAQOROTIN",
+            "tts": "بَقَرَةٍ",
+            "audio": "/api/audio/4/4/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "لَأَعَادٍ",
+            "latin": "LA'A'AADIN",
+            "tts": "لَأَعَادٍ",
+            "audio": "/api/audio/4/4/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "طَاغُوتٍ",
+            "latin": "THOOGHUUTIN",
+            "tts": "طَاغُوتٍ",
+            "audio": "/api/audio/4/4/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "خِطَابٍ",
+            "latin": "KHITHOOBIN",
+            "tts": "خِطَابٍ",
+            "audio": "/api/audio/4/4/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "رَقَبَةٍ",
+            "latin": "ROQOBATIN",
+            "tts": "رَقَبَةٍ",
+            "audio": "/api/audio/4/4/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "شُهُودٍ",
+            "latin": "SYUHUUDIN",
+            "tts": "شُهُودٍ",
+            "audio": "/api/audio/4/4/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "هَاوِيَةٍ",
+            "latin": "HAAWIYATIN",
+            "tts": "هَاوِيَةٍ",
+            "audio": "/api/audio/4/4/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "مَفَازًا",
+            "latin": "MAFAAZAN",
+            "tts": "مَفَازًا",
+            "audio": "/api/audio/4/4/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "مُبَارَكًا",
+            "latin": "MUBAAROKAN",
+            "tts": "مُبَارَكًا",
+            "audio": "/api/audio/4/4/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "شُعُوبٍ",
+            "latin": "SYU'UUBIN",
+            "tts": "شُعُوبٍ",
+            "audio": "/api/audio/4/4/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "لَحَافِظٍ",
+            "latin": "LAHAAFIZHIN",
+            "tts": "لَحَافِظٍ",
+            "audio": "/api/audio/4/4/b7-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "نُورِهِ",
+            "latin": "NUURIHI",
+            "tts": "نُورِهِ",
+            "audio": "/api/audio/4/4/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "فَجْرِهِ",
+            "latin": "FAJRIHI",
+            "tts": "فَجْرِهِ",
+            "audio": "/api/audio/4/4/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "صَالِحًا",
+            "latin": "SHOOLIHAN",
+            "tts": "صَالِحًا",
+            "audio": "/api/audio/4/4/b8-k3.mp3"
+          },
+          {
+            "id": "b8-k4",
+            "ar": "عَلِيمًا",
+            "latin": "'ALIIMAN",
+            "tts": "عَلِيمًا",
+            "audio": "/api/audio/4/4/b8-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-05",
+      "jilid": 4,
+      "halaman": 5,
+      "judul_materi": "Bun = بٌ un = tanda tanwin dammah",
+      "instruksi": {
+        "teks_arab": "بَبَبٌ",
+        "latin": "",
+        "catatan_guru": "Bun = بٌ un = tanda tanwin dammah",
+        "tts": "بَبَبٌ",
+        "audio_url": "/api/audio/4/5/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "بَبَبٌ",
+            "latin": "BABABUN",
+            "tts": "بَبَبٌ",
+            "audio": "/api/audio/4/5/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "بَابٌ",
+            "latin": "BAABUN",
+            "tts": "بَابٌ",
+            "audio": "/api/audio/4/5/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "سَسَسٌ",
+            "latin": "SASASUN",
+            "tts": "سَسَسٌ",
+            "audio": "/api/audio/4/5/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "سَاسٌ",
+            "latin": "SAASUN",
+            "tts": "سَاسٌ",
+            "audio": "/api/audio/4/5/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "عَامِلٌ",
+            "latin": "'AAMILUN",
+            "tts": "عَامِلٌ",
+            "audio": "/api/audio/4/5/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "عَامِلٌ",
+            "latin": "'AAMILUN",
+            "tts": "عَامِلٌ",
+            "audio": "/api/audio/4/5/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "بَشِيرٌ",
+            "latin": "BASYIIRUN",
+            "tts": "بَشِيرٌ",
+            "audio": "/api/audio/4/5/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "نَذِيرٌ",
+            "latin": "NADZIIRUN",
+            "tts": "نَذِيرٌ",
+            "audio": "/api/audio/4/5/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "قَادِرٌ",
+            "latin": "QOODIRUN",
+            "tts": "قَادِرٌ",
+            "audio": "/api/audio/4/5/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "قَادِرٌ",
+            "latin": "QOODIRUN",
+            "tts": "قَادِرٌ",
+            "audio": "/api/audio/4/5/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "نَاصِحٌ",
+            "latin": "NAASHIHUN",
+            "tts": "نَاصِحٌ",
+            "audio": "/api/audio/4/5/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "نَاصِحٌ",
+            "latin": "NAASHIHUN",
+            "tts": "نَاصِحٌ",
+            "audio": "/api/audio/4/5/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "رَحِيمًا",
+            "latin": "ROHIIMAN",
+            "tts": "رَحِيمًا",
+            "audio": "/api/audio/4/5/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "رَحِيمٌ",
+            "latin": "ROHIIMUN",
+            "tts": "رَحِيمٌ",
+            "audio": "/api/audio/4/5/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "غَفُورًا",
+            "latin": "GHOFUURON",
+            "tts": "غَفُورًا",
+            "audio": "/api/audio/4/5/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "غَفُورٌ",
+            "latin": "GHOFUURUN",
+            "tts": "غَفُورٌ",
+            "audio": "/api/audio/4/5/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "ذَهَابٌ",
+            "latin": "DZAHAABUN",
+            "tts": "ذَهَابٌ",
+            "audio": "/api/audio/4/5/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "فُرَاتٌ",
+            "latin": "FUROOTUN",
+            "tts": "فُرَاتٌ",
+            "audio": "/api/audio/4/5/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "ظُلْمَةٌ",
+            "latin": "ZHULMATUN",
+            "tts": "ظُلْمَةٌ",
+            "audio": "/api/audio/4/5/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "صَلَاوَةٌ",
+            "latin": "SHOLAAWATUN",
+            "tts": "صَلَاوَةٌ",
+            "audio": "/api/audio/4/5/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "عَلَقَةٍ",
+            "latin": "'ALAQOTIN",
+            "tts": "عَلَقَةٍ",
+            "audio": "/api/audio/4/5/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "هُمَزَةٍ",
+            "latin": "HUMAZATIN",
+            "tts": "هُمَزَةٍ",
+            "audio": "/api/audio/4/5/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "غِشَاوَةٍ",
+            "latin": "GHISYAAWATIN",
+            "tts": "غِشَاوَةٍ",
+            "audio": "/api/audio/4/5/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "شَفَاعَةٍ",
+            "latin": "SYAFAA'ATIN",
+            "tts": "شَفَاعَةٍ",
+            "audio": "/api/audio/4/5/b7-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-06",
+      "jilid": 4,
+      "halaman": 6,
+      "judul_materi": "Harus jelas beda : MANA BACAAN YANG PANJANG DAN MANA YANG PENDEK",
+      "instruksi": {
+        "teks_arab": "حَدِيثَ مُوسَى",
+        "latin": "",
+        "catatan_guru": "Harus jelas beda : MANA BACAAN YANG PANJANG DAN MANA YANG PENDEK",
+        "tts": "حَدِيثَ مُوسَى",
+        "audio_url": "/api/audio/4/6/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "حَدِيثَ مُوسَى",
+            "latin": "HADIITSA MUUSAA",
+            "tts": "حَدِيثَ مُوسَى",
+            "audio": "/api/audio/4/6/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "قِرَدَةً خَاسِئِينَ",
+            "latin": "QIRODATAN KHOOSI'IINA",
+            "tts": "قِرَدَةً خَاسِئِينَ",
+            "audio": "/api/audio/4/6/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "تِجَارَةً حَاضِرَةً",
+            "latin": "TIJAAROTAN HAADHIROTAN",
+            "tts": "تِجَارَةً حَاضِرَةً",
+            "audio": "/api/audio/4/6/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "مُنفِقِينَ مُنفَقَتِ",
+            "latin": "MUNFIQIINA MUNFAQOTI",
+            "tts": "مُنفِقِينَ مُنفَقَتِ",
+            "audio": "/api/audio/4/6/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "فَقَالَ لِصَاحِبِهِ",
+            "latin": "FAQOOLA LISHOO HIBIHI",
+            "tts": "فَقَالَ لِصَاحِبِهِ",
+            "audio": "/api/audio/4/6/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَعَذَابٌ عَظِيمٌ",
+            "latin": "WA'ADZAABUN 'AZHIIMUN",
+            "tts": "وَعَذَابٌ عَظِيمٌ",
+            "audio": "/api/audio/4/6/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "عَذَابٌ غَلِيظٌ",
+            "latin": "'ADZAABUN GHOLIIZHUN",
+            "tts": "عَذَابٌ غَلِيظٌ",
+            "audio": "/api/audio/4/6/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "سَمِيعٌ عَلِيمٌ",
+            "latin": "SAMII'UN 'ALIIMUN",
+            "tts": "سَمِيعٌ عَلِيمٌ",
+            "audio": "/api/audio/4/6/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "لَطِيفًا خَبِيرًا",
+            "latin": "LATHIIFAN KHOBIIRON",
+            "tts": "لَطِيفًا خَبِيرًا",
+            "audio": "/api/audio/4/6/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "غَفُورٌ حَلِيمٌ",
+            "latin": "GHOFUURUN HALIIMUN",
+            "tts": "غَفُورٌ حَلِيمٌ",
+            "audio": "/api/audio/4/6/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "عَلِيمًا حَكِيمًا",
+            "latin": "'ALIIMAN HAKIIMAN",
+            "tts": "عَلِيمًا حَكِيمًا",
+            "audio": "/api/audio/4/6/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "إِلَى عَذَابٍ غَلِيظٍ",
+            "latin": "ILAA 'ADZAABIN GHOLIIZHIN",
+            "tts": "إِلَى عَذَابٍ غَلِيظٍ",
+            "audio": "/api/audio/4/6/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "قَنَتَتْ حَفِظَتْ",
+            "latin": "QONATAT HAFIZHOT",
+            "tts": "قَنَتَتْ حَفِظَتْ",
+            "audio": "/api/audio/4/6/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "وَكُتُبِهِ وَرُسُلِهِ",
+            "latin": "WAKUTUBIHI WARUSULIHI",
+            "tts": "وَكُتُبِهِ وَرُسُلِهِ",
+            "audio": "/api/audio/4/6/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-07",
+      "jilid": 4,
+      "halaman": 7,
+      "judul_materi": "Baina = بَينَ Biina = بِينَ i = tanda ya sukun/mad",
+      "instruksi": {
+        "teks_arab": "دَينٍ",
+        "latin": "",
+        "catatan_guru": "Baina = بَينَ Biina = بِينَ i = tanda ya sukun/mad",
+        "tts": "دَينٍ",
+        "audio_url": "/api/audio/4/7/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "دَينٍ",
+            "latin": "DAININ",
+            "tts": "دَينٍ",
+            "audio": "/api/audio/4/7/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "دِينٍ",
+            "latin": "DIININ",
+            "tts": "دِينٍ",
+            "audio": "/api/audio/4/7/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "عَينٍ",
+            "latin": "'AININ",
+            "tts": "عَينٍ",
+            "audio": "/api/audio/4/7/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "عِينٍ",
+            "latin": "'IININ",
+            "tts": "عِينٍ",
+            "audio": "/api/audio/4/7/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "كَيفٍ",
+            "latin": "KAIFIN",
+            "tts": "كَيفٍ",
+            "audio": "/api/audio/4/7/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "كِيفٍ",
+            "latin": "KIIFIN",
+            "tts": "كِيفٍ",
+            "audio": "/api/audio/4/7/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "حَيثٍ",
+            "latin": "HAITSIN",
+            "tts": "حَيثٍ",
+            "audio": "/api/audio/4/7/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "حِيثٍ",
+            "latin": "HIITSIN",
+            "tts": "حِيثٍ",
+            "audio": "/api/audio/4/7/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "لَيسٍ",
+            "latin": "LAISIN",
+            "tts": "لَيسٍ",
+            "audio": "/api/audio/4/7/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "لِيسٍ",
+            "latin": "LIISIN",
+            "tts": "لِيسٍ",
+            "audio": "/api/audio/4/7/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "غَيرٍ",
+            "latin": "GHOIRIN",
+            "tts": "غَيرٍ",
+            "audio": "/api/audio/4/7/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "غِيرٍ",
+            "latin": "GHIIRIN",
+            "tts": "غِيرٍ",
+            "audio": "/api/audio/4/7/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "خَيرًا",
+            "latin": "KHOIRON",
+            "tts": "خَيرًا",
+            "audio": "/api/audio/4/7/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "خِيرًا",
+            "latin": "KHIIRON",
+            "tts": "خِيرًا",
+            "audio": "/api/audio/4/7/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "غَيبٌ",
+            "latin": "GHOIBUN",
+            "tts": "غَيبٌ",
+            "audio": "/api/audio/4/7/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "غِيبٌ",
+            "latin": "GHIIBUN",
+            "tts": "غِيبٌ",
+            "audio": "/api/audio/4/7/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَرَأَيتَ",
+            "latin": "WARO'AITA",
+            "tts": "وَرَأَيتَ",
+            "audio": "/api/audio/4/7/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "لَغَيظُ",
+            "latin": "LAGHOIZHU",
+            "tts": "لَغَيظُ",
+            "audio": "/api/audio/4/7/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "مَيمَنَةٌ",
+            "latin": "MAIMANATUN",
+            "tts": "مَيمَنَةٌ",
+            "audio": "/api/audio/4/7/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "لَهُ شَيءٌ",
+            "latin": "LAHU SYAI'UN",
+            "tts": "لَهُ شَيءٌ",
+            "audio": "/api/audio/4/7/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "زَيتُونٍ",
+            "latin": "ZAITUUNIN",
+            "tts": "زَيتُونٍ",
+            "audio": "/api/audio/4/7/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "عَينَكَ",
+            "latin": "'AINAKA",
+            "tts": "عَينَكَ",
+            "audio": "/api/audio/4/7/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "جَزَينَا",
+            "latin": "JAZAINAA",
+            "tts": "جَزَينَا",
+            "audio": "/api/audio/4/7/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "بِمُصَيطِرٍ",
+            "latin": "BIMUSHAITHIRIN",
+            "tts": "بِمُصَيطِرٍ",
+            "audio": "/api/audio/4/7/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "فَدَينَهُ",
+            "latin": "FADAINAHU",
+            "tts": "فَدَينَهُ",
+            "audio": "/api/audio/4/7/b7-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-08",
+      "jilid": 4,
+      "halaman": 8,
+      "judul_materi": "ULANG-ULANGILAH ! sampai tiada keliru lagi",
+      "instruksi": {
+        "teks_arab": "لِآدَمَ فَسَجَدُوا",
+        "latin": "",
+        "catatan_guru": "ULANG-ULANGILAH ! sampai tiada keliru lagi",
+        "tts": "لِآدَمَ فَسَجَدُوا",
+        "audio_url": "/api/audio/4/8/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "لِآدَمَ فَسَجَدُوا",
+            "latin": "LI'AADAMA FASAJADUU",
+            "tts": "لِآدَمَ فَسَجَدُوا",
+            "audio": "/api/audio/4/8/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "لَا تَرَى فِيهَا عِوَجًا",
+            "latin": "LAA TAROO FIIHAA 'IWAJAN",
+            "tts": "لَا تَرَى فِيهَا عِوَجًا",
+            "audio": "/api/audio/4/8/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "فَجَمَعَ كَيْدَهُ",
+            "latin": "FAJAMA'A KAIDAHU",
+            "tts": "فَجَمَعَ كَيْدَهُ",
+            "audio": "/api/audio/4/8/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "لِغُلَامَيْنِ يَتِيمَيْنِ",
+            "latin": "LIGHULAAMAINI YATIIMAINI",
+            "tts": "لِغُلَامَيْنِ يَتِيمَيْنِ",
+            "audio": "/api/audio/4/8/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "بَيْنَهُمَا لَعِبِينَ",
+            "latin": "BAINAHUMAA LA'IBIINA",
+            "tts": "بَيْنَهُمَا لَعِبِينَ",
+            "audio": "/api/audio/4/8/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "يَكِيدُونَ كَيْدًا",
+            "latin": "YAKIIDUUNA KAIDAN",
+            "tts": "يَكِيدُونَ كَيْدًا",
+            "audio": "/api/audio/4/8/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "بِمَا تُفِيضُونَ فِيهِ",
+            "latin": "BIMAA TUFIIDHUUNA FIIHI",
+            "tts": "بِمَا تُفِيضُونَ فِيهِ",
+            "audio": "/api/audio/4/8/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "بِأَيْدِي سَفَرَةٍ",
+            "latin": "BI'AIDII SAFAROTIN",
+            "tts": "بِأَيْدِي سَفَرَةٍ",
+            "audio": "/api/audio/4/8/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "لِإِيلَافِ قُرَيْشٍ",
+            "latin": "LI'IILAAFI QUROISYIN",
+            "tts": "لِإِيلَافِ قُرَيْشٍ",
+            "audio": "/api/audio/4/8/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "وَقَالُوا يَوَيْلَنَا",
+            "latin": "WAQOOLUU YAWAILANAA",
+            "tts": "وَقَالُوا يَوَيْلَنَا",
+            "audio": "/api/audio/4/8/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "يَقُولُ يَا لَيْتَنِي",
+            "latin": "YAQUULU YAA LAITANII",
+            "tts": "يَقُولُ يَا لَيْتَنِي",
+            "audio": "/api/audio/4/8/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "طَيْرًا أَبَابِيلَ",
+            "latin": "THOIRON ABAABIILA",
+            "tts": "طَيْرًا أَبَابِيلَ",
+            "audio": "/api/audio/4/8/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "فَكَيْفَ كَانَ نَكِيرِ",
+            "latin": "FAKAIFA KAANA NAKIIRI",
+            "tts": "فَكَيْفَ كَانَ نَكِيرِ",
+            "audio": "/api/audio/4/8/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "لَا رَيْبَ فِيهِ هُدَى",
+            "latin": "LAA ROIBA FIIHI HUDAN",
+            "tts": "لَا رَيْبَ فِيهِ هُدَى",
+            "audio": "/api/audio/4/8/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-09",
+      "jilid": 4,
+      "halaman": 9,
+      "judul_materi": "Bau = بَوَ Buu = بُو u = tanda wau sukun/mad",
+      "instruksi": {
+        "teks_arab": "تُوبَ",
+        "latin": "",
+        "catatan_guru": "Bau = بَوَ Buu = بُو u = tanda wau sukun/mad",
+        "tts": "تُوبَ",
+        "audio_url": "/api/audio/4/9/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "تُوبَ",
+            "latin": "TUUBA",
+            "tts": "تُوبَ",
+            "audio": "/api/audio/4/9/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "تَوبَ",
+            "latin": "TAWBA",
+            "tts": "تَوبَ",
+            "audio": "/api/audio/4/9/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "سُوفَ",
+            "latin": "SUUFA",
+            "tts": "سُوفَ",
+            "audio": "/api/audio/4/9/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "سَوفَ",
+            "latin": "SAWFA",
+            "tts": "سَوفَ",
+            "audio": "/api/audio/4/9/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "جَوفَ",
+            "latin": "JAWFA",
+            "tts": "جَوفَ",
+            "audio": "/api/audio/4/9/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "جُوفَ",
+            "latin": "JUUFA",
+            "tts": "جُوفَ",
+            "audio": "/api/audio/4/9/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "لَوحَ",
+            "latin": "LAWHA",
+            "tts": "لَوحَ",
+            "audio": "/api/audio/4/9/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "لُوحَ",
+            "latin": "LUUHA",
+            "tts": "لُوحَ",
+            "audio": "/api/audio/4/9/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "صَامَ",
+            "latin": "SHOOMA",
+            "tts": "صَامَ",
+            "audio": "/api/audio/4/9/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "صُومَ",
+            "latin": "SHUUMA",
+            "tts": "صُومَ",
+            "audio": "/api/audio/4/9/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "رَيبَ",
+            "latin": "ROIBA",
+            "tts": "رَيبَ",
+            "audio": "/api/audio/4/9/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "رِيبَ",
+            "latin": "RIIBA",
+            "tts": "رِيبَ",
+            "audio": "/api/audio/4/9/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "مَاتَ",
+            "latin": "MAATA",
+            "tts": "مَاتَ",
+            "audio": "/api/audio/4/9/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "مُوتَ",
+            "latin": "MUUTA",
+            "tts": "مُوتَ",
+            "audio": "/api/audio/4/9/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "لَيلَ",
+            "latin": "LAILA",
+            "tts": "لَيلَ",
+            "audio": "/api/audio/4/9/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "لِيلَ",
+            "latin": "LIILA",
+            "tts": "لِيلَ",
+            "audio": "/api/audio/4/9/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "عَانَ",
+            "latin": "'AANA",
+            "tts": "عَانَ",
+            "audio": "/api/audio/4/9/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "عَونَ",
+            "latin": "'AWNA",
+            "tts": "عَونَ",
+            "audio": "/api/audio/4/9/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "عَينَ",
+            "latin": "'AINA",
+            "tts": "عَينَ",
+            "audio": "/api/audio/4/9/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "عِينَ",
+            "latin": "'IINA",
+            "tts": "عِينَ",
+            "audio": "/api/audio/4/9/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "مَوعِظَةٍ",
+            "latin": "MAW'IZHOTIN",
+            "tts": "مَوعِظَةٍ",
+            "audio": "/api/audio/4/9/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "لِزَوجِكَ",
+            "latin": "LIZAWJIKA",
+            "tts": "لِزَوجِكَ",
+            "audio": "/api/audio/4/9/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "أَوحَى لَهَا",
+            "latin": "AW HAA LAHAA",
+            "tts": "أَوحَى لَهَا",
+            "audio": "/api/audio/4/9/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "مَشَوافِيهِ",
+            "latin": "MASYWAAFIIHI",
+            "tts": "مَشَوافِيهِ",
+            "audio": "/api/audio/4/9/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "أَخُوبِكَ",
+            "latin": "AKHUUBIKA",
+            "tts": "أَخُوبِكَ",
+            "audio": "/api/audio/4/9/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "مَوعُودَةٌ",
+            "latin": "MAW'UUDATUN",
+            "tts": "مَوعُودَةٌ",
+            "audio": "/api/audio/4/9/b7-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-10",
+      "jilid": 4,
+      "halaman": 10,
+      "judul_materi": "Bila keliru, mengulangnya tidak harus dari awal, cukup di lafadz",
+      "instruksi": {
+        "teks_arab": "وَكَذَلِكَ أَوحَينَا",
+        "latin": "",
+        "catatan_guru": "Bila keliru, mengulangnya tidak harus dari awal, cukup di lafadz yang keliru itu saja.",
+        "tts": "وَكَذَلِكَ أَوحَينَا",
+        "audio_url": "/api/audio/4/10/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَكَذَلِكَ أَوحَينَا",
+            "latin": "WAKADZAALIKA AWHAINAA",
+            "tts": "وَكَذَلِكَ أَوحَينَا",
+            "audio": "/api/audio/4/10/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "سَمِيعٌ عَلِيمٌ",
+            "latin": "SAMII'UN 'ALIIMUN",
+            "tts": "سَمِيعٌ عَلِيمٌ",
+            "audio": "/api/audio/4/10/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "فِيهَا خَالِدُونَ",
+            "latin": "FIIHAA KHOOLIDUUNA",
+            "tts": "فِيهَا خَالِدُونَ",
+            "audio": "/api/audio/4/10/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "مَا بَينَ أَيدِيهِمَا",
+            "latin": "MAA BAINA AIDIIHIMAA",
+            "tts": "مَا بَينَ أَيدِيهِمَا",
+            "audio": "/api/audio/4/10/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَكَانُوا قَومًا عَالِينَ",
+            "latin": "WAKAANUU QOUMAN 'AALIINA",
+            "tts": "وَكَانُوا قَومًا عَالِينَ",
+            "audio": "/api/audio/4/10/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَكَفَى بِنَا حَاسِبِينَ",
+            "latin": "WAKAFAA BINAA HAASIBIINA",
+            "tts": "وَكَفَى بِنَا حَاسِبِينَ",
+            "audio": "/api/audio/4/10/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "لِشَيءٍ عَجِيبٌ",
+            "latin": "LISYAI'IN 'AJIIBUN",
+            "tts": "لِشَيءٍ عَجِيبٌ",
+            "audio": "/api/audio/4/10/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "مَتَاعًا إِلَى حِينٍ",
+            "latin": "MATAA'AN ILAA HIININ",
+            "tts": "مَتَاعًا إِلَى حِينٍ",
+            "audio": "/api/audio/4/10/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "أُوتِيَ مُوسَى وَعِيسَى",
+            "latin": "UUTIYA MUUSAA WA'IISAA",
+            "tts": "أُوتِيَ مُوسَى وَعِيسَى",
+            "audio": "/api/audio/4/10/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "أَوَعَلَى لَكَ فَأَولَى",
+            "latin": "AWA'ALAA LAKA FA'AWLAA",
+            "tts": "أَوَعَلَى لَكَ فَأَولَى",
+            "audio": "/api/audio/4/10/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "كَانَ عَلِيمًا خَبِيرًا",
+            "latin": "KAANA 'ALIIMAN KHOBIIRON",
+            "tts": "كَانَ عَلِيمًا خَبِيرًا",
+            "audio": "/api/audio/4/10/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "يَومَئِذٍ خَاشِعَةٌ",
+            "latin": "YAWMA'IDZIN KHOOSYI'ATUN",
+            "tts": "يَومَئِذٍ خَاشِعَةٌ",
+            "audio": "/api/audio/4/10/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَصُحبَتِهِ وَبَنِيهِ",
+            "latin": "WASHUHBATIHI WABANIIHI",
+            "tts": "وَصُحبَتِهِ وَبَنِيهِ",
+            "audio": "/api/audio/4/10/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "رَضِيَ لَهُ قَولًا",
+            "latin": "RODHIYA LAHU QOULAN",
+            "tts": "رَضِيَ لَهُ قَولًا",
+            "audio": "/api/audio/4/10/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-11",
+      "jilid": 4,
+      "halaman": 11,
+      "judul_materi": "Lam = لَمَ m = tanda mim sukun",
+      "instruksi": {
+        "teks_arab": "آمَ",
+        "latin": "",
+        "catatan_guru": "Lam = لَمَ m = tanda mim sukun",
+        "tts": "آمَ",
+        "audio_url": "/api/audio/4/11/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "آمَ",
+            "latin": "AAM",
+            "tts": "آمَ",
+            "audio": "/api/audio/4/11/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "إِمَ",
+            "latin": "IM",
+            "tts": "إِمَ",
+            "audio": "/api/audio/4/11/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "أَمَ",
+            "latin": "AM",
+            "tts": "أَمَ",
+            "audio": "/api/audio/4/11/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "لَمَ",
+            "latin": "LAM",
+            "tts": "لَمَ",
+            "audio": "/api/audio/4/11/b1-k4.mp3"
+          },
+          {
+            "id": "b1-k5",
+            "ar": "لِمَ",
+            "latin": "LIM",
+            "tts": "لِمَ",
+            "audio": "/api/audio/4/11/b1-k5.mp3"
+          },
+          {
+            "id": "b1-k6",
+            "ar": "لُمَ",
+            "latin": "LUM",
+            "tts": "لُمَ",
+            "audio": "/api/audio/4/11/b1-k6.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "كَمَ",
+            "latin": "KAM",
+            "tts": "كَمَ",
+            "audio": "/api/audio/4/11/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "كِمَ",
+            "latin": "KIM",
+            "tts": "كِمَ",
+            "audio": "/api/audio/4/11/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "كُمَ",
+            "latin": "KUM",
+            "tts": "كُمَ",
+            "audio": "/api/audio/4/11/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "هَمَ",
+            "latin": "HAM",
+            "tts": "هَمَ",
+            "audio": "/api/audio/4/11/b2-k4.mp3"
+          },
+          {
+            "id": "b2-k5",
+            "ar": "هِمَ",
+            "latin": "HIM",
+            "tts": "هِمَ",
+            "audio": "/api/audio/4/11/b2-k5.mp3"
+          },
+          {
+            "id": "b2-k6",
+            "ar": "هُمَ",
+            "latin": "HUM",
+            "tts": "هُمَ",
+            "audio": "/api/audio/4/11/b2-k6.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "أَوَلَمَ",
+            "latin": "AWALAMA",
+            "tts": "أَوَلَمَ",
+            "audio": "/api/audio/4/11/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "أَمْرَهُ",
+            "latin": "AMROHU",
+            "tts": "أَمْرَهُ",
+            "audio": "/api/audio/4/11/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "عَلَيكُمُ",
+            "latin": "'ALAIKUMU",
+            "tts": "عَلَيكُمُ",
+            "audio": "/api/audio/4/11/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "عَلَيهِمُ",
+            "latin": "'ALAIHIMU",
+            "tts": "عَلَيهِمُ",
+            "audio": "/api/audio/4/11/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "ذَلِكُمُ",
+            "latin": "DZAALIKUMU",
+            "tts": "ذَلِكُمُ",
+            "audio": "/api/audio/4/11/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "رَأَوهُمُ",
+            "latin": "RO'AWHUMU",
+            "tts": "رَأَوهُمُ",
+            "audio": "/api/audio/4/11/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "هَمَسَا",
+            "latin": "HAMASAA",
+            "tts": "هَمَسَا",
+            "audio": "/api/audio/4/11/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "جَمَعَا",
+            "latin": "JAMA'AA",
+            "tts": "جَمَعَا",
+            "audio": "/api/audio/4/11/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "غَضَبِي",
+            "latin": "GHODHOBII",
+            "tts": "غَضَبِي",
+            "audio": "/api/audio/4/11/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "فَوقَكُمُ",
+            "latin": "FAWQOKUMU",
+            "tts": "فَوقَكُمُ",
+            "audio": "/api/audio/4/11/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "حَمَلَا",
+            "latin": "HAMALAA",
+            "tts": "حَمَلَا",
+            "audio": "/api/audio/4/11/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "كَيدَهُمُ",
+            "latin": "KAIDAHUMU",
+            "tts": "كَيدَهُمُ",
+            "audio": "/api/audio/4/11/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "خَمسَةٍ",
+            "latin": "KHOMSATIN",
+            "tts": "خَمسَةٍ",
+            "audio": "/api/audio/4/11/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "بَينَكُمُ",
+            "latin": "BAINAKUMU",
+            "tts": "بَينَكُمُ",
+            "audio": "/api/audio/4/11/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "عَظِيمٌ",
+            "latin": "'AZHIIMUN",
+            "tts": "عَظِيمٌ",
+            "audio": "/api/audio/4/11/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "فَلَهُمُ",
+            "latin": "FALAHUMU",
+            "tts": "فَلَهُمُ",
+            "audio": "/api/audio/4/11/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "سُورَةٌ",
+            "latin": "SUUROTUN",
+            "tts": "سُورَةٌ",
+            "audio": "/api/audio/4/11/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "حَولَكُمُ",
+            "latin": "HAWLAKUMU",
+            "tts": "حَولَكُمُ",
+            "audio": "/api/audio/4/11/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "حَيَوةٌ",
+            "latin": "HAYWATUN",
+            "tts": "حَيَوةٌ",
+            "audio": "/api/audio/4/11/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "إِمرِي",
+            "latin": "IMRII",
+            "tts": "إِمرِي",
+            "audio": "/api/audio/4/11/b7-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-12",
+      "jilid": 4,
+      "halaman": 12,
+      "judul_materi": "Latihan Terpadu Jilid 4 Halaman 12",
+      "instruksi": {
+        "teks_arab": "وَأَشَارِهِمُ",
+        "latin": "",
+        "catatan_guru": "Tanwin, Huruf Sukun, Nun/Mim Sukun & Qalqalah",
+        "tts": "وَأَشَارِهِمُ",
+        "audio_url": "/api/audio/4/12/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَأَشَارِهِمُ",
+            "latin": "WA'ASYAARIHIMU",
+            "tts": "وَأَشَارِهِمُ",
+            "audio": "/api/audio/4/12/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "زَمهَرِيرًا",
+            "latin": "ZAMHARIIRON",
+            "tts": "زَمهَرِيرًا",
+            "audio": "/api/audio/4/12/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "فَغَشِيَهُمُ",
+            "latin": "FAGHOSYIIHUMU",
+            "tts": "فَغَشِيَهُمُ",
+            "audio": "/api/audio/4/12/b1-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "رَأَيتَهُمُ",
+            "latin": "RO'AITAHUMU",
+            "tts": "رَأَيتَهُمُ",
+            "audio": "/api/audio/4/12/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "صَلَاتِهِمُ",
+            "latin": "SHOLAATIHIMU",
+            "tts": "صَلَاتِهِمُ",
+            "audio": "/api/audio/4/12/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "خَاشِعُونَ",
+            "latin": "KHOOSYI'UUNA",
+            "tts": "خَاشِعُونَ",
+            "audio": "/api/audio/4/12/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَأَيدِيكُمُ",
+            "latin": "WA'AIDIIKUMU",
+            "tts": "وَأَيدِيكُمُ",
+            "audio": "/api/audio/4/12/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "قِمَطرِيرًا",
+            "latin": "QIMTHIRIIRON",
+            "tts": "قِمَطرِيرًا",
+            "audio": "/api/audio/4/12/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "رَاوِيَةً",
+            "latin": "ROOWIYATAN",
+            "tts": "رَاوِيَةً",
+            "audio": "/api/audio/4/12/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "يَمِيتَكُمُ",
+            "latin": "YAMIITAKUMU",
+            "tts": "يَمِيتَكُمُ",
+            "audio": "/api/audio/4/12/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "صَلَوتِهِمُ",
+            "latin": "SHOLAWTIHIMU",
+            "tts": "صَلَوتِهِمُ",
+            "audio": "/api/audio/4/12/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "سَمِعَهُ",
+            "latin": "SAMI'AHU",
+            "tts": "سَمِعَهُ",
+            "audio": "/api/audio/4/12/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "مُمطِرُنَا",
+            "latin": "MUMTHIRUNAA",
+            "tts": "مُمطِرُنَا",
+            "audio": "/api/audio/4/12/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "أَخُوبِكَ",
+            "latin": "AKHUUBIKA",
+            "tts": "أَخُوبِكَ",
+            "audio": "/api/audio/4/12/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "غَيرِكُمُ",
+            "latin": "GHOIRIKUMU",
+            "tts": "غَيرِكُمُ",
+            "audio": "/api/audio/4/12/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَظَمَانٌ",
+            "latin": "WAZHOMAANUN",
+            "tts": "وَظَمَانٌ",
+            "audio": "/api/audio/4/12/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "مَمدُودًا",
+            "latin": "MAMDUUDAN",
+            "tts": "مَمدُودًا",
+            "audio": "/api/audio/4/12/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "إِيمَانِهِمُ",
+            "latin": "IIMAANIHIMU",
+            "tts": "إِيمَانِهِمُ",
+            "audio": "/api/audio/4/12/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "فِي قُلُوبِكُمُ",
+            "latin": "FII QULUUBIKUMU",
+            "tts": "فِي قُلُوبِكُمُ",
+            "audio": "/api/audio/4/12/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "مَيمَنَةٍ",
+            "latin": "MAIMANATIN",
+            "tts": "مَيمَنَةٍ",
+            "audio": "/api/audio/4/12/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "بِأَموَالِهِمُ",
+            "latin": "BI'AMWAALIHIMU",
+            "tts": "بِأَموَالِهِمُ",
+            "audio": "/api/audio/4/12/b7-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "تَمَارِفِيهِمُ",
+            "latin": "TAMAARIIFIIHIMU",
+            "tts": "تَمَارِفِيهِمُ",
+            "audio": "/api/audio/4/12/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "زَعَمتُمُ",
+            "latin": "ZA'AMTUMU",
+            "tts": "زَعَمتُمُ",
+            "audio": "/api/audio/4/12/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "فَدَعُوهُمُ",
+            "latin": "FADA'UUHUMU",
+            "tts": "فَدَعُوهُمُ",
+            "audio": "/api/audio/4/12/b8-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-13",
+      "jilid": 4,
+      "halaman": 13,
+      "judul_materi": "Maaf, ULANGILAH Sampai benar semuanya",
+      "instruksi": {
+        "teks_arab": "يَتَنَازَعُونَ بَيْنَهُمُ",
+        "latin": "",
+        "catatan_guru": "Maaf, ULANGILAH Sampai benar semuanya.",
+        "tts": "يَتَنَازَعُونَ بَيْنَهُمُ",
+        "audio_url": "/api/audio/4/13/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "يَتَنَازَعُونَ بَيْنَهُمُ",
+            "latin": "YATANAAZA'UUNA BAINAHUMU",
+            "tts": "يَتَنَازَعُونَ بَيْنَهُمُ",
+            "audio": "/api/audio/4/13/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "قُلُوبِهِم فِي غَمرَةٍ",
+            "latin": "QULUUBIHIM FII GHOMROTIN",
+            "tts": "قُلُوبِهِم فِي غَمرَةٍ",
+            "audio": "/api/audio/4/13/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "لَكُم دِينُكُم وَلِيَ دِينِ",
+            "latin": "LAKUM DIINUKUM WALIYA DIINI",
+            "tts": "لَكُم دِينُكُم وَلِيَ دِينِ",
+            "audio": "/api/audio/4/13/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "فَدَمدَمَ عَلَيهِمُ",
+            "latin": "FADAMDAMA 'ALAIHIMU",
+            "tts": "فَدَمدَمَ عَلَيهِمُ",
+            "audio": "/api/audio/4/13/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "إِذَا رَأَوهُم قَالُوا",
+            "latin": "IDZAA RO'AWHUM QOOLUU",
+            "tts": "إِذَا رَأَوهُم قَالُوا",
+            "audio": "/api/audio/4/13/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "حَيثُ لَا تَرَونَهُمُ",
+            "latin": "HAITSU LAA TAROWNAHUMU",
+            "tts": "حَيثُ لَا تَرَونَهُمُ",
+            "audio": "/api/audio/4/13/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "لِبَاسُهُم فِيهِ حَرِيرٌ",
+            "latin": "LIBAASUHUM FIIHI HARIIRUN",
+            "tts": "لِبَاسُهُم فِيهِ حَرِيرٌ",
+            "audio": "/api/audio/4/13/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "يَومَئِذٍ خَاشِعَةٌ",
+            "latin": "YAWMA'IDZIN KHOOSYI'ATUN",
+            "tts": "يَومَئِذٍ خَاشِعَةٌ",
+            "audio": "/api/audio/4/13/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "جَاهَدُوا بِأَموَالِهِمُ",
+            "latin": "JAAHADUU BI'AMWAALIHIMU",
+            "tts": "جَاهَدُوا بِأَموَالِهِمُ",
+            "audio": "/api/audio/4/13/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "لَيسَ لَهُم طَعَامٌ",
+            "latin": "LAISA LAHUM THO'AAMUN",
+            "tts": "لَيسَ لَهُم طَعَامٌ",
+            "audio": "/api/audio/4/13/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "أَفَحَصِيتَ أَمرِي",
+            "latin": "AFAHASHIITA AMRII",
+            "tts": "أَفَحَصِيتَ أَمرِي",
+            "audio": "/api/audio/4/13/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "صَلَوتِهِم يُحَافِظُونَ",
+            "latin": "SHOLAWTIHIM YUHAAFIZHUUNA",
+            "tts": "صَلَوتِهِم يُحَافِظُونَ",
+            "audio": "/api/audio/4/13/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "يَتَخَافَتُونَ بَينَهُمُ",
+            "latin": "YATAKHOOFATUUNA BAINAHUMU",
+            "tts": "يَتَخَافَتُونَ بَينَهُمُ",
+            "audio": "/api/audio/4/13/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "عَلَينَا حِسَابَهُمُ",
+            "latin": "'ALAINAA HISAABAHUMU",
+            "tts": "عَلَينَا حِسَابَهُمُ",
+            "audio": "/api/audio/4/13/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-14",
+      "jilid": 4,
+      "halaman": 14,
+      "judul_materi": "Man = مَنَ n = tanda nun sukun",
+      "instruksi": {
+        "teks_arab": "أَنَ",
+        "latin": "",
+        "catatan_guru": "Man = مَنَ n = tanda nun sukun",
+        "tts": "أَنَ",
+        "audio_url": "/api/audio/4/14/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "أَنَ",
+            "latin": "ANA",
+            "tts": "أَنَ",
+            "audio": "/api/audio/4/14/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "إِنَ",
+            "latin": "INA",
+            "tts": "إِنَ",
+            "audio": "/api/audio/4/14/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "هَنَ",
+            "latin": "HANA",
+            "tts": "هَنَ",
+            "audio": "/api/audio/4/14/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "هِنَ",
+            "latin": "HINA",
+            "tts": "هِنَ",
+            "audio": "/api/audio/4/14/b1-k4.mp3"
+          },
+          {
+            "id": "b1-k5",
+            "ar": "عَنَ",
+            "latin": "'ANA",
+            "tts": "عَنَ",
+            "audio": "/api/audio/4/14/b1-k5.mp3"
+          },
+          {
+            "id": "b1-k6",
+            "ar": "عِنَ",
+            "latin": "'INA",
+            "tts": "عِنَ",
+            "audio": "/api/audio/4/14/b1-k6.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "إِنَّهُوَ",
+            "latin": "INNAHUWA",
+            "tts": "إِنَّهُوَ",
+            "audio": "/api/audio/4/14/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "مَنَ أَمَنَ",
+            "latin": "MANA AMANA",
+            "tts": "مَنَ أَمَنَ",
+            "audio": "/api/audio/4/14/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "عَنَ عِبَادٍ",
+            "latin": "'ANA 'IBAADIN",
+            "tts": "عَنَ عِبَادٍ",
+            "audio": "/api/audio/4/14/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "فَإِنَ أَصَابَهُ",
+            "latin": "FA'INA ASHOOBAHU",
+            "tts": "فَإِنَ أَصَابَهُ",
+            "audio": "/api/audio/4/14/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "مَنَ خَشِيَ",
+            "latin": "MANA KHOSYIYA",
+            "tts": "مَنَ خَشِيَ",
+            "audio": "/api/audio/4/14/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "أَنَهَارًا",
+            "latin": "ANAHAARON",
+            "tts": "أَنَهَارًا",
+            "audio": "/api/audio/4/14/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَمِنَهُ",
+            "latin": "WAMINAHU",
+            "tts": "وَمِنَهُ",
+            "audio": "/api/audio/4/14/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "مَنَ أُوتِيَ",
+            "latin": "MANA UUTIYA",
+            "tts": "مَنَ أُوتِيَ",
+            "audio": "/api/audio/4/14/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "مِنَ خَيرٍ",
+            "latin": "MINA KHOIRIN",
+            "tts": "مِنَ خَيرٍ",
+            "audio": "/api/audio/4/14/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "إِنَ هَذَا",
+            "latin": "INA HAADZAA",
+            "tts": "إِنَ هَذَا",
+            "audio": "/api/audio/4/14/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "مِنَ حَيثُ",
+            "latin": "MINA HAITSU",
+            "tts": "مِنَ حَيثُ",
+            "audio": "/api/audio/4/14/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "عَنهُمَا",
+            "latin": "'ANHUMAA",
+            "tts": "عَنهُمَا",
+            "audio": "/api/audio/4/14/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "مِنَ غَيرٍ",
+            "latin": "MINA GHOIRIN",
+            "tts": "مِنَ غَيرٍ",
+            "audio": "/api/audio/4/14/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "أَنَعَمتَ",
+            "latin": "ANA'AMTA",
+            "tts": "أَنَعَمتَ",
+            "audio": "/api/audio/4/14/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "أَنَ هَدَاكُمُ",
+            "latin": "ANA HADAAKUMU",
+            "tts": "أَنَ هَدَاكُمُ",
+            "audio": "/api/audio/4/14/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "بُنيَانٌ",
+            "latin": "BUNYAANUN",
+            "tts": "بُنيَانٌ",
+            "audio": "/api/audio/4/14/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "دُنيَايَ",
+            "latin": "DUNYAAYA",
+            "tts": "دُنيَايَ",
+            "audio": "/api/audio/4/14/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "صِنوَانٌ",
+            "latin": "SHINWAANUN",
+            "tts": "صِنوَانٌ",
+            "audio": "/api/audio/4/14/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "قِنوَانٌ",
+            "latin": "QINWAANUN",
+            "tts": "قِنوَانٌ",
+            "audio": "/api/audio/4/14/b7-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-15",
+      "jilid": 4,
+      "halaman": 15,
+      "judul_materi": "Latihan Terpadu Jilid 4 Halaman 15",
+      "instruksi": {
+        "teks_arab": "لَمَّا أَخَذْتَهُ",
+        "latin": "",
+        "catatan_guru": "Tanwin, Huruf Sukun, Nun/Mim Sukun & Qalqalah",
+        "tts": "لَمَّا أَخَذْتَهُ",
+        "audio_url": "/api/audio/4/15/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "لَمَّا أَخَذْتَهُ",
+            "latin": "LAMMAA AKHODZTAHU",
+            "tts": "لَمَّا أَخَذْتَهُ",
+            "audio": "/api/audio/4/15/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "أَولَادِهِمُ",
+            "latin": "AWLAADIHIMU",
+            "tts": "أَولَادِهِمُ",
+            "audio": "/api/audio/4/15/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "وَيَمنَعَهُ",
+            "latin": "WAYAMNA'AHU",
+            "tts": "وَيَمنَعَهُ",
+            "audio": "/api/audio/4/15/b1-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "تَرهَقُهَا قَتَرَةٌ",
+            "latin": "TARHAQUHAA QOTAROTUN",
+            "tts": "تَرهَقُهَا قَتَرَةٌ",
+            "audio": "/api/audio/4/15/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "عَلِمَتَ",
+            "latin": "'ALIMTA",
+            "tts": "عَلِمَتَ",
+            "audio": "/api/audio/4/15/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "إِنَ عِصِيَتَهُ",
+            "latin": "INA 'ISHIYATAHU",
+            "tts": "إِنَ عِصِيَتَهُ",
+            "audio": "/api/audio/4/15/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "كَانَ عَلِيمًا خَبِيرًا",
+            "latin": "KAANA 'ALIIMAN KHOBIIRON",
+            "tts": "كَانَ عَلِيمًا خَبِيرًا",
+            "audio": "/api/audio/4/15/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "مِنَ عَذَابٍ غَلِيظٍ",
+            "latin": "MINA 'ADZAABIN GHOLIIZHIN",
+            "tts": "مِنَ عَذَابٍ غَلِيظٍ",
+            "audio": "/api/audio/4/15/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "فَأَوجَسَ مِنهُمُ",
+            "latin": "FA'AWJASA MINHUMU",
+            "tts": "فَأَوجَسَ مِنهُمُ",
+            "audio": "/api/audio/4/15/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "سَمِيعٌ عَلِيمٌ",
+            "latin": "SAMII'UN 'ALIIMUN",
+            "tts": "سَمِيعٌ عَلِيمٌ",
+            "audio": "/api/audio/4/15/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "لَا يَنَالُ بُنيَانَهُمُ",
+            "latin": "LAA YANAALU BUNYAANAHUMU",
+            "tts": "لَا يَنَالُ بُنيَانَهُمُ",
+            "audio": "/api/audio/4/15/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "فَمَالَهُ مِنَ هَادٍ",
+            "latin": "FAMAALAHU MIN HAADIN",
+            "tts": "فَمَالَهُ مِنَ هَادٍ",
+            "audio": "/api/audio/4/15/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "لَأَوَضَعُوا خِلَالَكُمُ",
+            "latin": "LA'AWDHO'UU KHILAALAKUMU",
+            "tts": "لَأَوَضَعُوا خِلَالَكُمُ",
+            "audio": "/api/audio/4/15/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَإِلَى ثَمُودَ أَخَاهُمُ",
+            "latin": "WA'ILAA TSAMUUDA AKHOOHUMU",
+            "tts": "وَإِلَى ثَمُودَ أَخَاهُمُ",
+            "audio": "/api/audio/4/15/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "مِنَ اللَّهِ غَيرِهِ",
+            "latin": "MINA ALLAAHI GHOIRIHI",
+            "tts": "مِنَ اللَّهِ غَيرِهِ",
+            "audio": "/api/audio/4/15/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "خَلَوا إِلَى شَيَاطِينِهِمُ",
+            "latin": "KHOLAW ILAA SYAYAATHIINIHIMU",
+            "tts": "خَلَوا إِلَى شَيَاطِينِهِمُ",
+            "audio": "/api/audio/4/15/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "وَهُم يَنهَونَ عَنهُ",
+            "latin": "WAHUM YANHAWNA 'ANHU",
+            "tts": "وَهُم يَنهَونَ عَنهُ",
+            "audio": "/api/audio/4/15/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "وَيَنئَونَ عَنهُ",
+            "latin": "WAYAN'AWNA 'ANHU",
+            "tts": "وَيَنئَونَ عَنهُ",
+            "audio": "/api/audio/4/15/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-16",
+      "jilid": 4,
+      "halaman": 16,
+      "judul_materi": "أَبْ أَجْ أَدْ أَطْ أَقْ Harus jelas terdengar qalqalahnya",
+      "instruksi": {
+        "teks_arab": "أَبْ",
+        "latin": "",
+        "catatan_guru": "أَبْ أَجْ أَدْ أَطْ أَقْ Harus jelas terdengar qalqalahnya",
+        "tts": "أَبْ",
+        "audio_url": "/api/audio/4/16/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "أَبْ",
+            "latin": "AB",
+            "tts": "أَبْ",
+            "audio": "/api/audio/4/16/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "وَأَبْقَى",
+            "latin": "WA'ABQOO",
+            "tts": "وَأَبْقَى",
+            "audio": "/api/audio/4/16/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "تَبْدُوا",
+            "latin": "TABDUU",
+            "tts": "تَبْدُوا",
+            "audio": "/api/audio/4/16/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "حَسِبْتُمُ",
+            "latin": "HASIBTUMU",
+            "tts": "حَسِبْتُمُ",
+            "audio": "/api/audio/4/16/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "أَجْ",
+            "latin": "AJ",
+            "tts": "أَجْ",
+            "audio": "/api/audio/4/16/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "يَجْعَلْ",
+            "latin": "YAJ'AL",
+            "tts": "يَجْعَلْ",
+            "audio": "/api/audio/4/16/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "تُجزَونَ",
+            "latin": "TUJZAWNA",
+            "tts": "تُجزَونَ",
+            "audio": "/api/audio/4/16/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "وَجهِهِ",
+            "latin": "WAJHIHI",
+            "tts": "وَجهِهِ",
+            "audio": "/api/audio/4/16/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "أَدْ",
+            "latin": "AD",
+            "tts": "أَدْ",
+            "audio": "/api/audio/4/16/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "تَدخُلُوا",
+            "latin": "TADKHULUU",
+            "tts": "تَدخُلُوا",
+            "audio": "/api/audio/4/16/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "قَدحًا",
+            "latin": "QODHAN",
+            "tts": "قَدحًا",
+            "audio": "/api/audio/4/16/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "وَجَدنَا",
+            "latin": "WAJADNAA",
+            "tts": "وَجَدنَا",
+            "audio": "/api/audio/4/16/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "أَطْ",
+            "latin": "ATH",
+            "tts": "أَطْ",
+            "audio": "/api/audio/4/16/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "أَطعَمَهُمُ",
+            "latin": "ATH'AMAHUMU",
+            "tts": "أَطعَمَهُمُ",
+            "audio": "/api/audio/4/16/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "لِيُطفِئَ",
+            "latin": "LIYUTHFI'A",
+            "tts": "لِيُطفِئَ",
+            "audio": "/api/audio/4/16/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "مَطلَعٌ",
+            "latin": "MATHLA'UN",
+            "tts": "مَطلَعٌ",
+            "audio": "/api/audio/4/16/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "أَقْ",
+            "latin": "AQ",
+            "tts": "أَقْ",
+            "audio": "/api/audio/4/16/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "أَقلَامٍ",
+            "latin": "AQLAAMIN",
+            "tts": "أَقلَامٍ",
+            "audio": "/api/audio/4/16/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "يَقرَأُ",
+            "latin": "YAQRO'U",
+            "tts": "يَقرَأُ",
+            "audio": "/api/audio/4/16/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "مُقتَحِمٌ",
+            "latin": "MUQTAHIMUN",
+            "tts": "مُقتَحِمٌ",
+            "audio": "/api/audio/4/16/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "يَبعَثُكَ",
+            "latin": "YAB'ATSUKA",
+            "tts": "يَبعَثُكَ",
+            "audio": "/api/audio/4/16/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "أَجَمَعِينَ",
+            "latin": "AJMA'IINA",
+            "tts": "أَجَمَعِينَ",
+            "audio": "/api/audio/4/16/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "يَمدُدكُمُ",
+            "latin": "YAMDUDKUMU",
+            "tts": "يَمدُدكُمُ",
+            "audio": "/api/audio/4/16/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "خَلَقنَا",
+            "latin": "KHOLAQNAA",
+            "tts": "خَلَقنَا",
+            "audio": "/api/audio/4/16/b6-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-17",
+      "jilid": 4,
+      "halaman": 17,
+      "judul_materi": "BIARLAH PELAN, ASAL BENAR",
+      "instruksi": {
+        "teks_arab": "أَجرٌ غَيرُ مَمنُونٍ",
+        "latin": "",
+        "catatan_guru": "BIARLAH PELAN, ASAL BENAR",
+        "tts": "أَجرٌ غَيرُ مَمنُونٍ",
+        "audio_url": "/api/audio/4/17/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "أَجرٌ غَيرُ مَمنُونٍ",
+            "latin": "AJRUN GHOIRU MAMNUUNIN",
+            "tts": "أَجرٌ غَيرُ مَمنُونٍ",
+            "audio": "/api/audio/4/17/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "إِلَى يَومِ يُبعَثُونَ",
+            "latin": "ILAA YAWMI YUB'ATSUUNA",
+            "tts": "إِلَى يَومِ يُبعَثُونَ",
+            "audio": "/api/audio/4/17/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "فِي جِيدِهَا حَبلٌ",
+            "latin": "FII JIIDIHAA HABLUN",
+            "tts": "فِي جِيدِهَا حَبلٌ",
+            "audio": "/api/audio/4/17/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "عَلَى ذَلِكَ لَشَهِيدٌ",
+            "latin": "'ALAA DZAALIKA LASYAHIIDUN",
+            "tts": "عَلَى ذَلِكَ لَشَهِيدٌ",
+            "audio": "/api/audio/4/17/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "يَمشِي عَلَى بَطنِهِ",
+            "latin": "YAMSYII 'ALAA BATHNIHI",
+            "tts": "يَمشِي عَلَى بَطنِهِ",
+            "audio": "/api/audio/4/17/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "هَذَا الشَّيءُ عَجَابٌ",
+            "latin": "HAADZAA ASYSYAI'U 'AJAABUN",
+            "tts": "هَذَا الشَّيءُ عَجَابٌ",
+            "audio": "/api/audio/4/17/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "يَجعَلُونَ أَصَابِعَهُمُ",
+            "latin": "YAJ'ALUUNA ASHOOBI'AHUMU",
+            "tts": "يَجعَلُونَ أَصَابِعَهُمُ",
+            "audio": "/api/audio/4/17/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "وَجَعَلَ فِيهَا رَوَاسِيَ",
+            "latin": "WAJA'ALA FIIHAA ROWAASIYA",
+            "tts": "وَجَعَلَ فِيهَا رَوَاسِيَ",
+            "audio": "/api/audio/4/17/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَأَقبَلَ بَعضُهُمُ",
+            "latin": "WA'AQBALA BA'DHUHUMU",
+            "tts": "وَأَقبَلَ بَعضُهُمُ",
+            "audio": "/api/audio/4/17/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "أَلَم يَجعَلَ كَيدَهُمُ",
+            "latin": "ALAM YAJ'AL KAIDAHUMU",
+            "tts": "أَلَم يَجعَلَ كَيدَهُمُ",
+            "audio": "/api/audio/4/17/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "فَوَسطَنَ بِهِ جَمعًا",
+            "latin": "FAWASATHNA BIHI JAM'AN",
+            "tts": "فَوَسطَنَ بِهِ جَمعًا",
+            "audio": "/api/audio/4/17/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَلَا يَخَافُ عُقبَاهَا",
+            "latin": "WALAA YAKHOOFU 'UQBAAHAA",
+            "tts": "وَلَا يَخَافُ عُقبَاهَا",
+            "audio": "/api/audio/4/17/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَقَد خَلَقكُم أَطوَارًا",
+            "latin": "WAQOD KHOLAQOKUM ATHWAARON",
+            "tts": "وَقَد خَلَقكُم أَطوَارًا",
+            "audio": "/api/audio/4/17/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "لَم يَلِدَ وَلَم يُولَدَ",
+            "latin": "LAM YALIDA WALAM YUULADA",
+            "tts": "لَم يَلِدَ وَلَم يُولَدَ",
+            "audio": "/api/audio/4/17/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-18",
+      "jilid": 4,
+      "halaman": 18,
+      "judul_materi": "Latihan Terpadu Jilid 4 Halaman 18",
+      "instruksi": {
+        "teks_arab": "أَتْ - غَلَبَتْ",
+        "latin": "",
+        "catatan_guru": "Tanwin, Huruf Sukun, Nun/Mim Sukun & Qalqalah",
+        "tts": "أَتْ ، غَلَبَتْ",
+        "audio_url": "/api/audio/4/18/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "أَتْ - غَلَبَتْ",
+            "latin": "AT - GHOLABAT",
+            "tts": "أَتْ ، غَلَبَتْ",
+            "audio": "/api/audio/4/18/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "وَمَا مَلَكَتْ أَيمَانُهُمُ",
+            "latin": "WAMAA MALAKAT AIMAANUHUMU",
+            "tts": "وَمَا مَلَكَتْ أَيمَانُهُمُ",
+            "audio": "/api/audio/4/18/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "إِثْ - مِثقَالَ",
+            "latin": "ITS - MITSQOOLA",
+            "tts": "إِثْ ، مِثقَالَ",
+            "audio": "/api/audio/4/18/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "مَثنَى وَثُلَاثَ",
+            "latin": "MATSNAA WATSULAATSA",
+            "tts": "مَثنَى وَثُلَاثَ",
+            "audio": "/api/audio/4/18/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "أَحَ - يُحسِنُونَ",
+            "latin": "AHA - YUHSINUUNA",
+            "tts": "أَحَ ، يُحسِنُونَ",
+            "audio": "/api/audio/4/18/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "هُوَ يُحيِي وَيُمِيتُ",
+            "latin": "HUWA YUHYII WAYUMIITU",
+            "tts": "هُوَ يُحيِي وَيُمِيتُ",
+            "audio": "/api/audio/4/18/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "أَخَ - أَخلَدَهُ",
+            "latin": "AKHO - AKHLADAHU",
+            "tts": "أَخَ ، أَخلَدَهُ",
+            "audio": "/api/audio/4/18/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "يَخطَفُ أَبصَارَهُمُ",
+            "latin": "YAKHTHOFU ABSHOOROHUMU",
+            "tts": "يَخطَفُ أَبصَارَهُمُ",
+            "audio": "/api/audio/4/18/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "إِذَ - بِأَذنِهِ",
+            "latin": "IDZA - BI'ADZNIHI",
+            "tts": "إِذَ ، بِأَذنِهِ",
+            "audio": "/api/audio/4/18/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "إِذهَمَ عَلَيهَا قُعُودٌ",
+            "latin": "IDZHAMA 'ALAIHAA QU'UUDUN",
+            "tts": "إِذهَمَ عَلَيهَا قُعُودٌ",
+            "audio": "/api/audio/4/18/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "أَرَ - أَرضٌ",
+            "latin": "ARO - ARDHUN",
+            "tts": "أَرَ ، أَرضٌ",
+            "audio": "/api/audio/4/18/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَأَرسَلَ عَلَيهِم طَيرًا",
+            "latin": "WA'ARSALA 'ALAIHIM THOIRON",
+            "tts": "وَأَرسَلَ عَلَيهِم طَيرًا",
+            "audio": "/api/audio/4/18/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "إِذَ - رِزقًا",
+            "latin": "IDZA - RIZQON",
+            "tts": "إِذَ ، رِزقًا",
+            "audio": "/api/audio/4/18/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "وَخَلَقنَاكُم أَزوَاجًا",
+            "latin": "WAKHOLAQNAAKUM AZWAAJAN",
+            "tts": "وَخَلَقنَاكُم أَزوَاجًا",
+            "audio": "/api/audio/4/18/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "أَسَ - نَستَعِينُ",
+            "latin": "ASA - NASTA'IINU",
+            "tts": "أَسَ ، نَستَعِينُ",
+            "audio": "/api/audio/4/18/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "يُوَسوِسُ فِي صُدُورِ",
+            "latin": "YUWASWISU FII SHUDUURI",
+            "tts": "يُوَسوِسُ فِي صُدُورِ",
+            "audio": "/api/audio/4/18/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-19",
+      "jilid": 4,
+      "halaman": 19,
+      "judul_materi": "Latihan Terpadu Jilid 4 Halaman 19",
+      "instruksi": {
+        "teks_arab": "أَشْ - أَشتَاتًا",
+        "latin": "",
+        "catatan_guru": "Tanwin, Huruf Sukun, Nun/Mim Sukun & Qalqalah",
+        "tts": "أَشْ ، أَشتَاتًا",
+        "audio_url": "/api/audio/4/19/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "أَشْ - أَشتَاتًا",
+            "latin": "ASY - ASYTAATAN",
+            "tts": "أَشْ ، أَشتَاتًا",
+            "audio": "/api/audio/4/19/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "أَلَم نَشرَح لَكَ",
+            "latin": "ALAM NASYROH LAKA",
+            "tts": "أَلَم نَشرَح لَكَ",
+            "audio": "/api/audio/4/19/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "أَصْ - يَصلَونَهَا",
+            "latin": "ASH - YASHLAWNAHAA",
+            "tts": "أَصْ ، يَصلَونَهَا",
+            "audio": "/api/audio/4/19/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "تَصلَى نَارًا حَامِيَةً",
+            "latin": "TASHLAA NAARON HAAMIYATAN",
+            "tts": "تَصلَى نَارًا حَامِيَةً",
+            "audio": "/api/audio/4/19/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "أَضْ - أَضعَافًا",
+            "latin": "ADH - ADH'AAFAAN",
+            "tts": "أَضْ ، أَضعَافًا",
+            "audio": "/api/audio/4/19/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "كَيدَهُم فِي تَضلِيلٍ",
+            "latin": "KAIDAHUM FII TADHLIILIN",
+            "tts": "كَيدَهُم فِي تَضلِيلٍ",
+            "audio": "/api/audio/4/19/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "أَظْ - يَظْهَرُ",
+            "latin": "AZH - YAZHHARU",
+            "tts": "أَظْ ، يَظْهَرُ",
+            "audio": "/api/audio/4/19/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "أَظْلَمَ عَلَيهِم قَامُوا",
+            "latin": "AZHLAMA 'ALAIHIM QOOMUU",
+            "tts": "أَظْلَمَ عَلَيهِم قَامُوا",
+            "audio": "/api/audio/4/19/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "أَغْ - مَغفِرَةٌ",
+            "latin": "AGH - MAGHFIROTUN",
+            "tts": "أَغْ ، مَغفِرَةٌ",
+            "audio": "/api/audio/4/19/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "لَا يُسمِنُ وَلَا يُغنِي",
+            "latin": "LAA YUSMINU WALAA YUGHNII",
+            "tts": "لَا يُسمِنُ وَلَا يُغنِي",
+            "audio": "/api/audio/4/19/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "أَفْ - أَفِيدَةٌ",
+            "latin": "AF - AFIIDATUN",
+            "tts": "أَفْ ، أَفِيدَةٌ",
+            "audio": "/api/audio/4/19/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "لَا يَئُودُهُ حِفظُهُمَا",
+            "latin": "LAA YA'UUDUHU HIFZHUHUMAA",
+            "tts": "لَا يَئُودُهُ حِفظُهُمَا",
+            "audio": "/api/audio/4/19/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "أَهْ - أَهلَكَ",
+            "latin": "AH - AHLAKA",
+            "tts": "أَهْ ، أَهلَكَ",
+            "audio": "/api/audio/4/19/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "وَعَهِدَهُم رَاعُونَ",
+            "latin": "WA'AHIDAHUM ROO'UUNA",
+            "tts": "وَعَهِدَهُم رَاعُونَ",
+            "audio": "/api/audio/4/19/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "أَلْ - أَلَقِ",
+            "latin": "AL - ALAQI",
+            "tts": "أَلْ ، أَلَقِ",
+            "audio": "/api/audio/4/19/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "فَأَلهَمَهَا فُجُورَهَا",
+            "latin": "FA'ALHAMAHAA FUJUUROHAA",
+            "tts": "فَأَلهَمَهَا فُجُورَهَا",
+            "audio": "/api/audio/4/19/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-20",
+      "jilid": 4,
+      "halaman": 20,
+      "judul_materi": "Latihan Terpadu Jilid 4 Halaman 20",
+      "instruksi": {
+        "teks_arab": "فَلْيَضْحَكُوا قَلِيلًا",
+        "latin": "",
+        "catatan_guru": "Tanwin, Huruf Sukun, Nun/Mim Sukun & Qalqalah",
+        "tts": "فَلْيَضْحَكُوا قَلِيلًا",
+        "audio_url": "/api/audio/4/20/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "فَلْيَضْحَكُوا قَلِيلًا",
+            "latin": "FALYADHHAKUU QOLIILAA",
+            "tts": "فَلْيَضْحَكُوا قَلِيلًا",
+            "audio": "/api/audio/4/20/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "وَلْيَبْكُوا كَثِيرًا",
+            "latin": "WALYABKUU KATSIIRON",
+            "tts": "وَلْيَبْكُوا كَثِيرًا",
+            "audio": "/api/audio/4/20/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "هُوَ أَغنَى وَأَقنَى",
+            "latin": "HUWA AGHNA WAQNA",
+            "tts": "هُوَ أَغنَى وَأَقنَى",
+            "audio": "/api/audio/4/20/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "هُمَ أَظلَمَ وَأَطغَى",
+            "latin": "HUMA AZHLAMA WA'ATHGHOO",
+            "tts": "هُمَ أَظلَمَ وَأَطغَى",
+            "audio": "/api/audio/4/20/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَيَقبِضُونَ أَيدِيَهُمُ",
+            "latin": "WAYAQBIDHUUNA AIDIIHUMU",
+            "tts": "وَيَقبِضُونَ أَيدِيَهُمُ",
+            "audio": "/api/audio/4/20/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَمَنَ أَوفَى بِعَهدِهِ",
+            "latin": "WAMANA AWFAA BI'AHDIHI",
+            "tts": "وَمَنَ أَوفَى بِعَهدِهِ",
+            "audio": "/api/audio/4/20/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "لَا تَجعَلنَا فِتنَةً",
+            "latin": "LAA TAJ'ALNAA FITNATAN",
+            "tts": "لَا تَجعَلنَا فِتنَةً",
+            "audio": "/api/audio/4/20/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "يَشنُونَ صَدَوَرَهُمُ",
+            "latin": "YASYNUUNA SHODUWAROHUMU",
+            "tts": "يَشنُونَ صَدَوَرَهُمُ",
+            "audio": "/api/audio/4/20/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "إِذهَمَ عَلَيهَا قُعُودٌ",
+            "latin": "IDZHAMA 'ALAIHAA QU'UUDUN",
+            "tts": "إِذهَمَ عَلَيهَا قُعُودٌ",
+            "audio": "/api/audio/4/20/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "فَقَدَ أَبَلَغتُكُمُ",
+            "latin": "FAQODA ABLAGHTUKUMU",
+            "tts": "فَقَدَ أَبَلَغتُكُمُ",
+            "audio": "/api/audio/4/20/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَمِنَ خِزيِ يَومِئِذٍ",
+            "latin": "WAMINA KHIZYI YAWMA'IDZIN",
+            "tts": "وَمِنَ خِزيِ يَومِئِذٍ",
+            "audio": "/api/audio/4/20/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "فَقَالَ لِصَاحِبِهِ",
+            "latin": "FAQOOLA LISHOO HIBIHI",
+            "tts": "فَقَالَ لِصَاحِبِهِ",
+            "audio": "/api/audio/4/20/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "أَضغَاثُ أَحلَامٍ",
+            "latin": "ADHGHOOTSU AHLAAMIN",
+            "tts": "أَضغَاثُ أَحلَامٍ",
+            "audio": "/api/audio/4/20/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "أَستَخلِصُهُ لِنَفسِي",
+            "latin": "ASTAKHLISHUHU LINAFSII",
+            "tts": "أَستَخلِصُهُ لِنَفسِي",
+            "audio": "/api/audio/4/20/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "وَلَا تَحزَنَ عَلَيهِمُ",
+            "latin": "WALAA TAHZANA 'ALAIHIMU",
+            "tts": "وَلَا تَحزَنَ عَلَيهِمُ",
+            "audio": "/api/audio/4/20/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "وَاخفِضَ جَنَاحَكَ",
+            "latin": "WAKHFIDH JANAAHAKA",
+            "tts": "وَاخفِضَ جَنَاحَكَ",
+            "audio": "/api/audio/4/20/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-21",
+      "jilid": 4,
+      "halaman": 21,
+      "judul_materi": "HARUS JELAS PERBEDAANNYA تَأْ تَعْ تَكْ تَقْ",
+      "instruksi": {
+        "teks_arab": "تَأْكُلُ",
+        "latin": "",
+        "catatan_guru": "HARUS JELAS PERBEDAANNYA تَأْ تَعْ تَكْ تَقْ",
+        "tts": "تَأْكُلُ",
+        "audio_url": "/api/audio/4/21/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "تَأْكُلُ",
+            "latin": "TA'KULU",
+            "tts": "تَأْكُلُ",
+            "audio": "/api/audio/4/21/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "أَعمَى",
+            "latin": "A'MAA",
+            "tts": "أَعمَى",
+            "audio": "/api/audio/4/21/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "أَكرَمَ",
+            "latin": "AKROMA",
+            "tts": "أَكرَمَ",
+            "audio": "/api/audio/4/21/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "أَقوَامَ",
+            "latin": "AQWAAMA",
+            "tts": "أَقوَامَ",
+            "audio": "/api/audio/4/21/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "رَأفَةٌ",
+            "latin": "RO'FATUN",
+            "tts": "رَأفَةٌ",
+            "audio": "/api/audio/4/21/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "لَعنَتِي",
+            "latin": "LA'NATII",
+            "tts": "لَعنَتِي",
+            "audio": "/api/audio/4/21/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "سَكرَةٌ",
+            "latin": "SAKROTUN",
+            "tts": "سَكرَةٌ",
+            "audio": "/api/audio/4/21/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "تَقهَر",
+            "latin": "TAQHARO",
+            "tts": "تَقهَر",
+            "audio": "/api/audio/4/21/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "أَخطَأَنَا",
+            "latin": "AKHTHO'ANAA",
+            "tts": "أَخطَأَنَا",
+            "audio": "/api/audio/4/21/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "بَعدِهِ",
+            "latin": "BA'DIHI",
+            "tts": "بَعدِهِ",
+            "audio": "/api/audio/4/21/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "لَذِكرِي",
+            "latin": "LADZIKRII",
+            "tts": "لَذِكرِي",
+            "audio": "/api/audio/4/21/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "رِزقَنَا",
+            "latin": "RIZQONAA",
+            "tts": "رِزقَنَا",
+            "audio": "/api/audio/4/21/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "إِمتَلَأَتَ",
+            "latin": "IMTALA'ATA",
+            "tts": "إِمتَلَأَتَ",
+            "audio": "/api/audio/4/21/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "أَعطَينَا",
+            "latin": "A'THOINAA",
+            "tts": "أَعطَينَا",
+            "audio": "/api/audio/4/21/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "يَكثُر",
+            "latin": "YAKTSURU",
+            "tts": "يَكثُر",
+            "audio": "/api/audio/4/21/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "سَقَيهَا",
+            "latin": "SAQOIHAA",
+            "tts": "سَقَيهَا",
+            "audio": "/api/audio/4/21/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "مُؤمِنٌ",
+            "latin": "MU'MINUN",
+            "tts": "مُؤمِنٌ",
+            "audio": "/api/audio/4/21/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "مُعتَدٍ",
+            "latin": "MU'TADIN",
+            "tts": "مُعتَدٍ",
+            "audio": "/api/audio/4/21/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "مُكرَمٌ",
+            "latin": "MUKROMUN",
+            "tts": "مُكرَمٌ",
+            "audio": "/api/audio/4/21/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "يَقرَأُ",
+            "latin": "YAQRO'U",
+            "tts": "يَقرَأُ",
+            "audio": "/api/audio/4/21/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "يُؤتِيهِ",
+            "latin": "YU'TIIHI",
+            "tts": "يُؤتِيهِ",
+            "audio": "/api/audio/4/21/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "نِعمَتِي",
+            "latin": "NI'MATII",
+            "tts": "نِعمَتِي",
+            "audio": "/api/audio/4/21/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "بِحُكمٍ",
+            "latin": "BIHUKMIN",
+            "tts": "بِحُكمٍ",
+            "audio": "/api/audio/4/21/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "عُمِي",
+            "latin": "'UMII",
+            "tts": "عُمِي",
+            "audio": "/api/audio/4/21/b6-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-22",
+      "jilid": 4,
+      "halaman": 22,
+      "judul_materi": "Sebaiknya diulang-ulang sampai lancar benar",
+      "instruksi": {
+        "teks_arab": "فَلْيَأْتِ مُستَمِعُهُمُ",
+        "latin": "",
+        "catatan_guru": "Sebaiknya diulang-ulang sampai lancar benar.",
+        "tts": "فَلْيَأْتِ مُستَمِعُهُمُ",
+        "audio_url": "/api/audio/4/22/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "فَلْيَأْتِ مُستَمِعُهُمُ",
+            "latin": "FALYA'TI MUSTAMI'UHUMU",
+            "tts": "فَلْيَأْتِ مُستَمِعُهُمُ",
+            "audio": "/api/audio/4/22/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "هُوَ أَغنَى وَأَقنَى",
+            "latin": "HUWA AGHNA WAQNA",
+            "tts": "هُوَ أَغنَى وَأَقنَى",
+            "audio": "/api/audio/4/22/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "وَرَفَعنَا لَكَ ذِكرَكَ",
+            "latin": "WAROFA'NAA LAKA DZIKROKA",
+            "tts": "وَرَفَعنَا لَكَ ذِكرَكَ",
+            "audio": "/api/audio/4/22/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "أَحسَنِ تَقوِيمٍ",
+            "latin": "AHSANI TAQWIIMIN",
+            "tts": "أَحسَنِ تَقوِيمٍ",
+            "audio": "/api/audio/4/22/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "خَصمَينِ بَغَى بَعضُنَا",
+            "latin": "KHOSHMAINI BAGHOO BA'DHUNAA",
+            "tts": "خَصمَينِ بَغَى بَعضُنَا",
+            "audio": "/api/audio/4/22/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "أَمهِلَهُم رُوَيدًا",
+            "latin": "AMHILHUM RUWAIDAN",
+            "tts": "أَمهِلَهُم رُوَيدًا",
+            "audio": "/api/audio/4/22/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "يَتَنَازَعُونَ فِيهَا كَأسًا",
+            "latin": "YATANAAZA'UUNA FIIHAA KA'SAN",
+            "tts": "يَتَنَازَعُونَ فِيهَا كَأسًا",
+            "audio": "/api/audio/4/22/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "مِنَ أَعمَالِهِم شَيئًا",
+            "latin": "MINA A'MAALIHIM SYAI'AN",
+            "tts": "مِنَ أَعمَالِهِم شَيئًا",
+            "audio": "/api/audio/4/22/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "نَبَأَهُ بَعدَ حِينٍ",
+            "latin": "NABA'AHU BA'DA HIININ",
+            "tts": "نَبَأَهُ بَعدَ حِينٍ",
+            "audio": "/api/audio/4/22/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "لَا تَهِنُوا وَلَا تَحزَنُوا",
+            "latin": "LAA TAHINUU WALAA TAHZANUU",
+            "tts": "لَا تَهِنُوا وَلَا تَحزَنُوا",
+            "audio": "/api/audio/4/22/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "فَأَثَرنَ بِهِ نَقعًا",
+            "latin": "FA'ATSARNA BIHI NAQ'AN",
+            "tts": "فَأَثَرنَ بِهِ نَقعًا",
+            "audio": "/api/audio/4/22/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "لَسَعِيهَا رَاضِيَةٌ",
+            "latin": "LASA'IIHAA ROODHIYATUN",
+            "tts": "لَسَعِيهَا رَاضِيَةٌ",
+            "audio": "/api/audio/4/22/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "يَقُولُ أَهلَكتُ مَالًا",
+            "latin": "YAQUULU AHLAKTU MAALAN",
+            "tts": "يَقُولُ أَهلَكتُ مَالًا",
+            "audio": "/api/audio/4/22/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "خَلَقنَا زَوجَينِ",
+            "latin": "KHOLAQNAA ZAWJAINI",
+            "tts": "خَلَقنَا زَوجَينِ",
+            "audio": "/api/audio/4/22/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-23",
+      "jilid": 4,
+      "halaman": 23,
+      "judul_materi": "KELIRU PANJANG PENDEK BISA MERUSAK ARTI Maka hati-hatilah !",
+      "instruksi": {
+        "teks_arab": "مَاكِثِينَ فِيهِ أَبَدًا",
+        "latin": "",
+        "catatan_guru": "KELIRU PANJANG PENDEK BISA MERUSAK ARTI Maka hati-hatilah !",
+        "tts": "مَاكِثِينَ فِيهِ أَبَدًا",
+        "audio_url": "/api/audio/4/23/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "مَاكِثِينَ فِيهِ أَبَدًا",
+            "latin": "MAAKITSIINA FIIHI ABADAN",
+            "tts": "مَاكِثِينَ فِيهِ أَبَدًا",
+            "audio": "/api/audio/4/23/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "لِسَعِيهَا رَاضِيَةٌ",
+            "latin": "LISA'IIHAA ROODHIYATUN",
+            "tts": "لِسَعِيهَا رَاضِيَةٌ",
+            "audio": "/api/audio/4/23/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "فَلْيَذُوقُوا حَمِيمَهُ",
+            "latin": "FALYADZUUQUU HAMIIMAHU",
+            "tts": "فَلْيَذُوقُوا حَمِيمَهُ",
+            "audio": "/api/audio/4/23/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "بِعَجَلٍ حَنِيذٍ",
+            "latin": "BI'AJALIN HANIIDZIN",
+            "tts": "بِعَجَلٍ حَنِيذٍ",
+            "audio": "/api/audio/4/23/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "لَا تَقُولُوا رَاعِنَا",
+            "latin": "LAA TAQUULUU ROO'INAA",
+            "tts": "لَا تَقُولُوا رَاعِنَا",
+            "audio": "/api/audio/4/23/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَأَوفُوا بِعَهدِي",
+            "latin": "WA'AWFUU BI'AHDII",
+            "tts": "وَأَوفُوا بِعَهدِي",
+            "audio": "/api/audio/4/23/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "لَكُمَ كَيفَ تَحكُمُونَ",
+            "latin": "LAKUMA KAIFA TAHKUMUUNA",
+            "tts": "لَكُمَ كَيفَ تَحكُمُونَ",
+            "audio": "/api/audio/4/23/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "خُذَ بِيَدِكَ ضِغثًا",
+            "latin": "KHUDZ BIYADIKA DHIGHTSAN",
+            "tts": "خُذَ بِيَدِكَ ضِغثًا",
+            "audio": "/api/audio/4/23/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَلَوَ كَانَ ذَا قُربَى",
+            "latin": "WALAW KAANA DZAA QURBAA",
+            "tts": "وَلَوَ كَانَ ذَا قُربَى",
+            "audio": "/api/audio/4/23/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "وَلَوَ أَلقَى مَعَاذِيرَهُ",
+            "latin": "WALAW ALQOO MA'AADZIIROHU",
+            "tts": "وَلَوَ أَلقَى مَعَاذِيرَهُ",
+            "audio": "/api/audio/4/23/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "أَسفَلَ سَافِلِينَ",
+            "latin": "ASFALA SAAFILIINA",
+            "tts": "أَسفَلَ سَافِلِينَ",
+            "audio": "/api/audio/4/23/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "فَمَالَهُ مِنَ هَادٍ",
+            "latin": "FAMAALAHU MIN HAADIN",
+            "tts": "فَمَالَهُ مِنَ هَادٍ",
+            "audio": "/api/audio/4/23/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "هَدَنَا سُبُلَنَا",
+            "latin": "HADAANAA SUBULANAA",
+            "tts": "هَدَنَا سُبُلَنَا",
+            "audio": "/api/audio/4/23/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "وَنَمَارِقُ مَصفُوفَةٌ",
+            "latin": "WANAMAARIQU MASHFUUFATUN",
+            "tts": "وَنَمَارِقُ مَصفُوفَةٌ",
+            "audio": "/api/audio/4/23/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-24",
+      "jilid": 4,
+      "halaman": 24,
+      "judul_materi": "Latihan Terpadu Jilid 4 Halaman 24",
+      "instruksi": {
+        "teks_arab": "يَقرَءُونَ كِتَابَهُمُ",
+        "latin": "",
+        "catatan_guru": "Tanwin, Huruf Sukun, Nun/Mim Sukun & Qalqalah",
+        "tts": "يَقرَءُونَ كِتَابَهُمُ",
+        "audio_url": "/api/audio/4/24/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "يَقرَءُونَ كِتَابَهُمُ",
+            "latin": "YAQRO'UUNA KITAABAHUMU",
+            "tts": "يَقرَءُونَ كِتَابَهُمُ",
+            "audio": "/api/audio/4/24/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "لَا يَظلِمُونَ فَتِيلًا",
+            "latin": "LAA YAZHLIMUUNA FATIILAN",
+            "tts": "لَا يَظلِمُونَ فَتِيلًا",
+            "audio": "/api/audio/4/24/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "تَجِدُوا لَكُم وَكِيلًا",
+            "latin": "TAJIDUU LAKUM WAKIILAN",
+            "tts": "تَجِدُوا لَكُم وَكِيلًا",
+            "audio": "/api/audio/4/24/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "أَظلَمَ عَلَيهِم قَامُوا",
+            "latin": "AZHLAMA 'ALAIHIM QOOMUU",
+            "tts": "أَظلَمَ عَلَيهِم قَامُوا",
+            "audio": "/api/audio/4/24/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "نَسِيَ حُوتَهُمَا",
+            "latin": "NASIYA HUUTAHUMAA",
+            "tts": "نَسِيَ حُوتَهُمَا",
+            "audio": "/api/audio/4/24/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "لِمَنَ خَلَقَتَ طِينًا",
+            "latin": "LIMAN KHOLAQTA THIINAN",
+            "tts": "لِمَنَ خَلَقَتَ طِينًا",
+            "audio": "/api/audio/4/24/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "يُرسَلُ عَلَيكُمَا شُوَاظٌ",
+            "latin": "YURSALU 'ALAIKUMAA SYUWAAZHUN",
+            "tts": "يُرسَلُ عَلَيكُمَا شُوَاظٌ",
+            "audio": "/api/audio/4/24/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "لِبَاسَهُمَا لَيُرِيهِمَا",
+            "latin": "LIBAASAHUMAA LAYURIIHIMAA",
+            "tts": "لِبَاسَهُمَا لَيُرِيهِمَا",
+            "audio": "/api/audio/4/24/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "يَومَ لَا يُغنِي عَنهُمُ",
+            "latin": "YAWMA LAA YUGHNII 'ANHUMU",
+            "tts": "يَومَ لَا يُغنِي عَنهُمُ",
+            "audio": "/api/audio/4/24/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "لَا يَلبَثُونَ خِلَافَكَ",
+            "latin": "LAA YALBATSUUNA KHILAAFAKA",
+            "tts": "لَا يَلبَثُونَ خِلَافَكَ",
+            "audio": "/api/audio/4/24/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "هُمَ أَظلَمَ وَأَطغَى",
+            "latin": "HUMA AZHLAMA WA'ATHGHOO",
+            "tts": "هُمَ أَظلَمَ وَأَطغَى",
+            "audio": "/api/audio/4/24/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَلَا يَخَافُ عُقبَاهَا",
+            "latin": "WALAA YAKHOOFU 'UQBAAHAA",
+            "tts": "وَلَا يَخَافُ عُقبَاهَا",
+            "audio": "/api/audio/4/24/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "خَلَقُوا مِنَ غَيرِ شَيءٍ",
+            "latin": "KHOLAQUU MINA GHOIRI SYAI'IN",
+            "tts": "خَلَقُوا مِنَ غَيرِ شَيءٍ",
+            "audio": "/api/audio/4/24/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "هُوَ أَضحَكَ وَأَبكَى",
+            "latin": "HUWA ADHHAKA WAABKAA",
+            "tts": "هُوَ أَضحَكَ وَأَبكَى",
+            "audio": "/api/audio/4/24/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "تَأمُرَهُم أَحلَامُهُمُ",
+            "latin": "TA'MURUHUM AHLAAMUHUMU",
+            "tts": "تَأمُرَهُم أَحلَامُهُمُ",
+            "audio": "/api/audio/4/24/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "لَكُم دِينُكُم وَلِيَ دِينِ",
+            "latin": "LAKUM DIINUKUM WALIYA DIINI",
+            "tts": "لَكُم دِينُكُم وَلِيَ دِينِ",
+            "audio": "/api/audio/4/24/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-25",
+      "jilid": 4,
+      "halaman": 25,
+      "judul_materi": "SABAR-ULANGILAH LAGI ! sampai tak ada yang keliru",
+      "instruksi": {
+        "teks_arab": "مَنَ أَحسَنُ دِينًا",
+        "latin": "",
+        "catatan_guru": "SABAR-ULANGILAH LAGI ! sampai tak ada yang keliru.",
+        "tts": "مَنَ أَحسَنُ دِينًا",
+        "audio_url": "/api/audio/4/25/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "مَنَ أَحسَنُ دِينًا",
+            "latin": "MANA AHSANU DIINAN",
+            "tts": "مَنَ أَحسَنُ دِينًا",
+            "audio": "/api/audio/4/25/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "ذُو فَضلٍ عَظِيمٍ",
+            "latin": "DZUU FADHLIN 'AZHIIMIN",
+            "tts": "ذُو فَضلٍ عَظِيمٍ",
+            "audio": "/api/audio/4/25/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "قَالُوا سَمِعنَا وَأَطَعنَا",
+            "latin": "QOOLUU SAMI'NAA WA'ATHO'NAA",
+            "tts": "قَالُوا سَمِعنَا وَأَطَعنَا",
+            "audio": "/api/audio/4/25/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "نَحنُ لَهُ مُسلِمُونَ",
+            "latin": "NAHNU LAHU MUSLIMUUNA",
+            "tts": "نَحنُ لَهُ مُسلِمُونَ",
+            "audio": "/api/audio/4/25/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "مَا يُغنِي عَنهُ مَالُهُ",
+            "latin": "MAA YUGHNII 'ANHU MAALUHU",
+            "tts": "مَا يُغنِي عَنهُ مَالُهُ",
+            "audio": "/api/audio/4/25/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَيَهدِي بِهِ كَثِيرًا",
+            "latin": "WAYAHDII BIHI KATSIIRON",
+            "tts": "وَيَهدِي بِهِ كَثِيرًا",
+            "audio": "/api/audio/4/25/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "أَحسَنِ تَقوِيمٍ",
+            "latin": "AHSANI TAQWIIMIN",
+            "tts": "أَحسَنِ تَقوِيمٍ",
+            "audio": "/api/audio/4/25/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "فَجَعَلَهُم كَعَصفٍ",
+            "latin": "FAJA'ALAHUM KA'ASHFIN",
+            "tts": "فَجَعَلَهُم كَعَصفٍ",
+            "audio": "/api/audio/4/25/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "يَعلَمُ إِذَا بُعثِرَ",
+            "latin": "YA'LAMU IDZAA BU'TSIRO",
+            "tts": "يَعلَمُ إِذَا بُعثِرَ",
+            "audio": "/api/audio/4/25/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "إِلَى يَومِ يُبعَثُونَ",
+            "latin": "ILAA YAWMI YUB'ATSUUNA",
+            "tts": "إِلَى يَومِ يُبعَثُونَ",
+            "audio": "/api/audio/4/25/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "تَحسَبُهُم أَيقَاظًا",
+            "latin": "TAHSABUHUM AIQOOZHON",
+            "tts": "تَحسَبُهُم أَيقَاظًا",
+            "audio": "/api/audio/4/25/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "فَلْيَدعُ نَادِيَهُ",
+            "latin": "FALYAD'U NAADIYAHU",
+            "tts": "فَلْيَدعُ نَادِيَهُ",
+            "audio": "/api/audio/4/25/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "هُوَ أَغنَى وَأَقنَى",
+            "latin": "HUWA AGHNA WAQNA",
+            "tts": "هُوَ أَغنَى وَأَقنَى",
+            "audio": "/api/audio/4/25/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "مِنَ أَلفِ شَهرٍ",
+            "latin": "MINA ALFI SYAHRIN",
+            "tts": "مِنَ أَلفِ شَهرٍ",
+            "audio": "/api/audio/4/25/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-26",
+      "jilid": 4,
+      "halaman": 26,
+      "judul_materi": "Latihan Terpadu Jilid 4 Halaman 26",
+      "instruksi": {
+        "teks_arab": "وَلَا خَوفٌ عَلَيهِمُ",
+        "latin": "",
+        "catatan_guru": "Tanwin, Huruf Sukun, Nun/Mim Sukun & Qalqalah",
+        "tts": "وَلَا خَوفٌ عَلَيهِمُ",
+        "audio_url": "/api/audio/4/26/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَلَا خَوفٌ عَلَيهِمُ",
+            "latin": "WALAA KHOUFUN 'ALAIHIMU",
+            "tts": "وَلَا خَوفٌ عَلَيهِمُ",
+            "audio": "/api/audio/4/26/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "وَلَا هُم يَحزَنُونَ",
+            "latin": "WALAA HUM YAHZANUUNA",
+            "tts": "وَلَا هُم يَحزَنُونَ",
+            "audio": "/api/audio/4/26/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "وَلَا يُئُودُهُ حِفظُهُمَا",
+            "latin": "WALAA YU'UUDUHU HIFZHUHUMAA",
+            "tts": "وَلَا يُئُودُهُ حِفظُهُمَا",
+            "audio": "/api/audio/4/26/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "وَلَا يُحِيطُونَ بِشَيءٍ",
+            "latin": "WALAA YUHIITHUUNA BISYAI'IN",
+            "tts": "وَلَا يُحِيطُونَ بِشَيءٍ",
+            "audio": "/api/audio/4/26/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "يَعلَمُ مَا بَينَ أَيدِيهِمُ",
+            "latin": "YA'LAMU MAA BAINA AIDIIHIMU",
+            "tts": "يَعلَمُ مَا بَينَ أَيدِيهِمُ",
+            "audio": "/api/audio/4/26/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَأتُونِي مُسلِمِينَ",
+            "latin": "WA'ATUUNII MUSLIMIINA",
+            "tts": "وَأتُونِي مُسلِمِينَ",
+            "audio": "/api/audio/4/26/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَبَشِّرِ المُحسِنِينَ",
+            "latin": "WABASYSYIRI ALMUHSINIINA",
+            "tts": "وَبَشِّرِ المُحسِنِينَ",
+            "audio": "/api/audio/4/26/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "وَمَا نَحنُ بِمُستَيقِنِينَ",
+            "latin": "WAMAA NAHNU BIMUSTAIQINIINA",
+            "tts": "وَمَا نَحنُ بِمُستَيقِنِينَ",
+            "audio": "/api/audio/4/26/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "إِذهَمَ عَلَيهَا قُعُودٌ",
+            "latin": "IDZHAMA 'ALAIHAA QU'UUDUN",
+            "tts": "إِذهَمَ عَلَيهَا قُعُودٌ",
+            "audio": "/api/audio/4/26/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "فَسَيُحِيطُ أَعمَالَكُمُ",
+            "latin": "FASAYUHIITHU A'MAALAKUMU",
+            "tts": "فَسَيُحِيطُ أَعمَالَكُمُ",
+            "audio": "/api/audio/4/26/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَكَانَ عَلَيكُم رَقِيبًا",
+            "latin": "WAKAANA 'ALAIKUM ROQIIBAN",
+            "tts": "وَكَانَ عَلَيكُم رَقِيبًا",
+            "audio": "/api/audio/4/26/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "إِلَيهِ مَرجِعُكُم جَمِيعًا",
+            "latin": "ILAIHI MARJI'UKUM JAMII'AN",
+            "tts": "إِلَيهِ مَرجِعُكُم جَمِيعًا",
+            "audio": "/api/audio/4/26/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "إِذَ نَادَى وَهُوَ مَكظُومٌ",
+            "latin": "IDZ NAADAA WAHUWA MAKZHUUMUN",
+            "tts": "إِذَ نَادَى وَهُوَ مَكظُومٌ",
+            "audio": "/api/audio/4/26/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "هَذَا الشَّيءُ عَجِيبٌ",
+            "latin": "HAADZAA ASYSYAI'U 'AJIIBUN",
+            "tts": "هَذَا الشَّيءُ عَجِيبٌ",
+            "audio": "/api/audio/4/26/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "كَانُوا عَنهُ مُعرِضِينَ",
+            "latin": "KAANUU 'ANHU MU'RIDHIINA",
+            "tts": "كَانُوا عَنهُ مُعرِضِينَ",
+            "audio": "/api/audio/4/26/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "أَفَرِغَ عَلَينَا صَبرًا",
+            "latin": "AFRIGH 'ALAINAA SHOBRON",
+            "tts": "أَفَرِغَ عَلَينَا صَبرًا",
+            "audio": "/api/audio/4/26/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-27",
+      "jilid": 4,
+      "halaman": 27,
+      "judul_materi": "Latihan Terpadu Jilid 4 Halaman 27",
+      "instruksi": {
+        "teks_arab": "بَعضُنَا بِبَعضٍ",
+        "latin": "",
+        "catatan_guru": "Tanwin, Huruf Sukun, Nun/Mim Sukun & Qalqalah",
+        "tts": "بَعضُنَا بِبَعضٍ",
+        "audio_url": "/api/audio/4/27/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "بَعضُنَا بِبَعضٍ",
+            "latin": "BA'DHUNAA BIBA'DHIN",
+            "tts": "بَعضُنَا بِبَعضٍ",
+            "audio": "/api/audio/4/27/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "إِعمَلُوا مَا شِئتُمُ",
+            "latin": "I'MALUU MAA SYI'TUMU",
+            "tts": "إِعمَلُوا مَا شِئتُمُ",
+            "audio": "/api/audio/4/27/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "وَلَقَد جِئتُمُونَا",
+            "latin": "WALAQOD JI'TUMUUNAA",
+            "tts": "وَلَقَد جِئتُمُونَا",
+            "audio": "/api/audio/4/27/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "فِي طُغيَانِهِم يَعمَهُونَ",
+            "latin": "FII THUGHYANIHIM YA'MAHUUNA",
+            "tts": "فِي طُغيَانِهِم يَعمَهُونَ",
+            "audio": "/api/audio/4/27/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "إِذَا رَجَعتُم إِلَيهِمُ",
+            "latin": "IDZAA ROJA'TUM ILAIHIMU",
+            "tts": "إِذَا رَجَعتُم إِلَيهِمُ",
+            "audio": "/api/audio/4/27/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "فَأَكثَرتَ جِدَالَنَا",
+            "latin": "FA'AKTSARTA JIDAALANAA",
+            "tts": "فَأَكثَرتَ جِدَالَنَا",
+            "audio": "/api/audio/4/27/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "فَارْتَقِب يَومَ تَأتِي",
+            "latin": "FAARTAQIB YAWMA TA'TII",
+            "tts": "فَارْتَقِب يَومَ تَأتِي",
+            "audio": "/api/audio/4/27/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "إِعمَلُوا عَلَى مَكَانَتِكُمُ",
+            "latin": "I'MALUU 'ALAA MAKAANATIKUMU",
+            "tts": "إِعمَلُوا عَلَى مَكَانَتِكُمُ",
+            "audio": "/api/audio/4/27/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَلَسَوفَ يُعطِيكَ",
+            "latin": "WALASAWFA YU'THIIKA",
+            "tts": "وَلَسَوفَ يُعطِيكَ",
+            "audio": "/api/audio/4/27/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "أَحمِلُ فَوقَ رَأَسِي",
+            "latin": "AHMILU FAWQO RO'SII",
+            "tts": "أَحمِلُ فَوقَ رَأَسِي",
+            "audio": "/api/audio/4/27/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَكَرِهُوا رِضوَانَهُ",
+            "latin": "WAKARIHUU RIDHWAANAHU",
+            "tts": "وَكَرِهُوا رِضوَانَهُ",
+            "audio": "/api/audio/4/27/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "فَأَحبَطَ أَعمَالَهُمُ",
+            "latin": "FA'AHBATHO A'MAALAHUMU",
+            "tts": "فَأَحبَطَ أَعمَالَهُمُ",
+            "audio": "/api/audio/4/27/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "فَيُحفِكُم تَبخَلُوا وَيُخرِجَ أَضغَانَكُمُ",
+            "latin": "FAYUHFIKUM TABKHALUU WAYUKHRIJU ADHGHOONAKUMU",
+            "tts": "فَيُحفِكُم تَبخَلُوا وَيُخرِجَ أَضغَانَكُمُ",
+            "audio": "/api/audio/4/27/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "لَقَد كَانَ لَكُم فِيهِم أُسوَةٌ حَسَنَةٌ",
+            "latin": "LAQOD KAANA LAKUM FIIHIM USWATUN HASANATUN",
+            "tts": "لَقَد كَانَ لَكُم فِيهِم أُسوَةٌ حَسَنَةٌ",
+            "audio": "/api/audio/4/27/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-28",
+      "jilid": 4,
+      "halaman": 28,
+      "judul_materi": "Evaluasi & Pemantapan (EBTA) Jilid 4",
+      "instruksi": {
+        "teks_arab": "إِنَ أَطَعتُمُوهُمُ",
+        "latin": "",
+        "catatan_guru": "Bagus, tetapi ulangilah. Sehingga tidak ada yang keliru lagi. Barulah EBTA.",
+        "tts": "إِنَ أَطَعتُمُوهُمُ",
+        "audio_url": "/api/audio/4/28/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "إِنَ أَطَعتُمُوهُمُ",
+            "latin": "INA ATHO'TUMUUHUMU",
+            "tts": "إِنَ أَطَعتُمُوهُمُ",
+            "audio": "/api/audio/4/28/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "وَيَقبِضُونَ أَيدِيَهُمُ",
+            "latin": "WAYAQBIDHUUNA AIDIIHUMU",
+            "tts": "وَيَقبِضُونَ أَيدِيَهُمُ",
+            "audio": "/api/audio/4/28/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "وَأَجلِبَ عَلَيهِمُ",
+            "latin": "WA'AJLIB 'ALAIHIMU",
+            "tts": "وَأَجلِبَ عَلَيهِمُ",
+            "audio": "/api/audio/4/28/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "وَخَيلِكَ وَرَجِلِكَ",
+            "latin": "WAKHOILIKA WAROJILIKA",
+            "tts": "وَخَيلِكَ وَرَجِلِكَ",
+            "audio": "/api/audio/4/28/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "قَوَسَينِ أَوَ أَدنَى",
+            "latin": "QOUSA INI AWA ADNAA",
+            "tts": "قَوَسَينِ أَوَ أَدنَى",
+            "audio": "/api/audio/4/28/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَلَقَدَ رَاهُ",
+            "latin": "WALAQODA ROOHU",
+            "tts": "وَلَقَدَ رَاهُ",
+            "audio": "/api/audio/4/28/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَأَنَ أَقِمَ وَجهَكَ",
+            "latin": "WA'ANA AQIM WAJHAKA",
+            "tts": "وَأَنَ أَقِمَ وَجهَكَ",
+            "audio": "/api/audio/4/28/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "بِعَجَلٍ حَنِيذٍ",
+            "latin": "BI'AJALIN HANIIDZIN",
+            "tts": "بِعَجَلٍ حَنِيذٍ",
+            "audio": "/api/audio/4/28/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَهُوَ يُطعِمُ وَلَا يُطعَمُ",
+            "latin": "WAHUWA YUTH'IMU WALAA YUTH'AMU",
+            "tts": "وَهُوَ يُطعِمُ وَلَا يُطعَمُ",
+            "audio": "/api/audio/4/28/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "إِجعَلُوا بِضَاعَتَهُمُ",
+            "latin": "IJ'ALUU BIDHOO'ATAHUMU",
+            "tts": "إِجعَلُوا بِضَاعَتَهُمُ",
+            "audio": "/api/audio/4/28/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "أَدخُلُوهَا بِسَلَامٍ",
+            "latin": "ADKHULUUHAA BISALAAMIN",
+            "tts": "أَدخُلُوهَا بِسَلَامٍ",
+            "audio": "/api/audio/4/28/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَلَا تَقفُ مَا لَيسَ لَكَ",
+            "latin": "WALAA TAQFU MAA LAISA LAKA",
+            "tts": "وَلَا تَقفُ مَا لَيسَ لَكَ",
+            "audio": "/api/audio/4/28/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "فَبَدَا بِأَوعِيَتِهِمُ",
+            "latin": "FABADAA BI'AW'IYATIHIMU",
+            "tts": "فَبَدَا بِأَوعِيَتِهِمُ",
+            "audio": "/api/audio/4/28/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "خَلَقنَا زَوجَينِ",
+            "latin": "KHOLAQNAA ZAWJAINI",
+            "tts": "خَلَقنَا زَوجَينِ",
+            "audio": "/api/audio/4/28/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-29",
+      "jilid": 4,
+      "halaman": 29,
+      "judul_materi": "Evaluasi & Pemantapan (EBTA) Jilid 4",
+      "instruksi": {
+        "teks_arab": "هُوَ يُبدِئُ وَيُعِيدُ",
+        "latin": "",
+        "catatan_guru": "EBTA • Makhrajnya • MAD (bacaan-bacaan yang panjang) • Qalqalahnya • Bedanya → أ ع ك ق Membacanya boleh pelan, asal betul semua.",
+        "tts": "هُوَ يُبدِئُ وَيُعِيدُ",
+        "audio_url": "/api/audio/4/29/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "هُوَ يُبدِئُ وَيُعِيدُ",
+            "latin": "HUWA YUBDI'U WAYU'IIDU",
+            "tts": "هُوَ يُبدِئُ وَيُعِيدُ",
+            "audio": "/api/audio/4/29/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "وَخَلَقنَاكُم أَزوَاجًا",
+            "latin": "WAKHOLAQNAAKUM AZWAAJAN",
+            "tts": "وَخَلَقنَاكُم أَزوَاجًا",
+            "audio": "/api/audio/4/29/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "لَلَبِثَ فِي بَطنِهِ",
+            "latin": "LALABITSA FII BATHNIHI",
+            "tts": "لَلَبِثَ فِي بَطنِهِ",
+            "audio": "/api/audio/4/29/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "وَلَمُلِئَتَ مِنهُم رُعبًا",
+            "latin": "WALAMULI'AT MINHUM RU'BAN",
+            "tts": "وَلَمُلِئَتَ مِنهُم رُعبًا",
+            "audio": "/api/audio/4/29/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "فِرَاقُ بَينِي وَبَينِكَ",
+            "latin": "FIROOQU BAINII WABAINIKA",
+            "tts": "فِرَاقُ بَينِي وَبَينِكَ",
+            "audio": "/api/audio/4/29/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَلَا تُحمِّلَ عَلَينَا",
+            "latin": "WALAA TUHAMMILA 'ALAINAA",
+            "tts": "وَلَا تُحمِّلَ عَلَينَا",
+            "audio": "/api/audio/4/29/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَلَسَوفَ يُعطِيكَ",
+            "latin": "WALASAWFA YU'THIIKA",
+            "tts": "وَلَسَوفَ يُعطِيكَ",
+            "audio": "/api/audio/4/29/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "خُذَ بِيَدِكَ ضِغثًا",
+            "latin": "KHUDZ BIYADIKA DHIGHTSAN",
+            "tts": "خُذَ بِيَدِكَ ضِغثًا",
+            "audio": "/api/audio/4/29/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "هَذَا بُهتَانٌ عَظِيمٌ",
+            "latin": "HAADZAA BUHTAANUN 'AZHIIMUN",
+            "tts": "هَذَا بُهتَانٌ عَظِيمٌ",
+            "audio": "/api/audio/4/29/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "فِي طُغيَانِهِم يَعمَهُونَ",
+            "latin": "FII THUGHYANIHIM YA'MAHUUNA",
+            "tts": "فِي طُغيَانِهِم يَعمَهُونَ",
+            "audio": "/api/audio/4/29/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "مَا يُغنِي عَنهُ مَالُهُ",
+            "latin": "MAA YUGHNII 'ANHU MAALUHU",
+            "tts": "مَا يُغنِي عَنهُ مَالُهُ",
+            "audio": "/api/audio/4/29/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "كَيدَهُم فِي تَضلِيلٍ",
+            "latin": "KAIDAHUM FII TADHLIILIN",
+            "tts": "كَيدَهُم فِي تَضلِيلٍ",
+            "audio": "/api/audio/4/29/b6-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    },
+    {
+      "id": "iqra-4-hal-30",
+      "jilid": 4,
+      "halaman": 30,
+      "judul_materi": "MAAF, bila belum betul semua, jangan naik dulu ke jilid berikutn",
+      "instruksi": {
+        "teks_arab": "وَإِذَا رَأَوا تِجَارَةً",
+        "latin": "",
+        "catatan_guru": "MAAF, bila belum betul semua, jangan naik dulu ke jilid berikutnya.",
+        "tts": "وَإِذَا رَأَوا تِجَارَةً",
+        "audio_url": "/api/audio/4/30/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَإِذَا رَأَوا تِجَارَةً",
+            "latin": "WA'IDZAA RO'AW TIJAAROTAN",
+            "tts": "وَإِذَا رَأَوا تِجَارَةً",
+            "audio": "/api/audio/4/30/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "يَمشِي عَلَى رِجلَينِ",
+            "latin": "YAMSYII 'ALAA RIJLAINI",
+            "tts": "يَمشِي عَلَى رِجلَينِ",
+            "audio": "/api/audio/4/30/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "وَإِسحَقَ وَيَعقُوبَ",
+            "latin": "WA'ISHAQO WAYA'QUUBA",
+            "tts": "وَإِسحَقَ وَيَعقُوبَ",
+            "audio": "/api/audio/4/30/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "حَفَفنَاهُمَا بِنَخلٍ",
+            "latin": "HAFAFNA AHUMAA BINAKHLIN",
+            "tts": "حَفَفنَاهُمَا بِنَخلٍ",
+            "audio": "/api/audio/4/30/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَهُم لَا يَشعُرُونَ",
+            "latin": "WAHUM LAA YASY'URUUNA",
+            "tts": "وَهُم لَا يَشعُرُونَ",
+            "audio": "/api/audio/4/30/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَأَكثَرُهُم لَا يَعلَمُونَ",
+            "latin": "WA'AKTSARUHUM LAA YA'LAMUUNA",
+            "tts": "وَأَكثَرُهُم لَا يَعلَمُونَ",
+            "audio": "/api/audio/4/30/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "يَا لَيتَنِي لَم أُشرِكَ",
+            "latin": "YAA LAITANII LAM USYRIK",
+            "tts": "يَا لَيتَنِي لَم أُشرِكَ",
+            "audio": "/api/audio/4/30/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "وَكَانَ أَمرُهُ فُرُطًا",
+            "latin": "WAKAANA AMRUHU FURUTHON",
+            "tts": "وَكَانَ أَمرُهُ فُرُطًا",
+            "audio": "/api/audio/4/30/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "لَقَدَ ظَلَمتَكَ بِسُؤَالِ نَعجَتِهِ إِلَى نِعَاجِهِ",
+            "latin": "LAQODA ZHOLAMTAKA BISU'AALI NA'JATIHI ILAA NI'AAJIHI",
+            "tts": "لَقَدَ ظَلَمتَكَ بِسُؤَالِ نَعجَتِهِ إِلَى نِعَاجِهِ",
+            "audio": "/api/audio/4/30/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "لَا تُؤَاخِذنِي بِمَا نَسِيتُ وَلَا تُرهِقنِي",
+            "latin": "LAA TU'AAKHIDZNII BIMAA NASIITU WALAA TURHIQNII",
+            "tts": "لَا تُؤَاخِذنِي بِمَا نَسِيتُ وَلَا تُرهِقنِي",
+            "audio": "/api/audio/4/30/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَأَرسَلنَهُ إِلَى مِائَةِ أَلفٍ أَوَ يَزِيدُونَ",
+            "latin": "WA'ARSALNAAHU ILAA MI'ATIN ALFIN AW YAZIIDUUNA",
+            "tts": "وَأَرسَلنَهُ إِلَى مِائَةِ أَلفٍ أَوَ يَزِيدُونَ",
+            "audio": "/api/audio/4/30/b7-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Pastikan pantulan Qalqalah terdengar jelas dan huruf bertanda sukun tidak memantul bila bukan huruf Qalqalah."
+    }
+  ]
+}

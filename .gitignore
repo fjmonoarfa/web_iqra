@@ -1,0 +1,7 @@
+.flask_secret
+iqra_progress.db*
+client_secret_*.json
+__pycache__/
+*.pyc
+.env
+reference/*.pdf

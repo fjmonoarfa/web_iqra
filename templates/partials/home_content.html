@@ -1,0 +1,152 @@
+<header class="top-bar">
+  <div class="top-bar-inner">
+    <a href="/" hx-get="/" hx-target="#app-main" hx-push-url="true" class="brand-link">
+      <span class="brand-badge">اقرأ</span>
+      <span>Iqra Digital Mushaf</span>
+    </a>
+    <div class="toolbar-group">
+      {% if current_user %}
+      <button type="button" class="pill-btn" title="{{ current_user.email }}" hx-get="/hx/account"
+        hx-target="#modal-root" hx-swap="innerHTML">
+        👤 {{ current_user.name.split(' ')[0] }}
+      </button>
+      {% else %}
+      {% set google_btn_label = 'Masuk' %}
+      {% include "partials/google_btn.html" %}
+      {% endif %}
+      {% include "partials/font_controls.html" %}
+      {% include "partials/theme_button.html" %}
+      <button type="button" class="icon-btn" title="Pengaturan" hx-get="/hx/settings?current_view=home"
+        hx-target="#modal-root" hx-swap="innerHTML">
+        ⚙
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="home-container">
+  <div class="hero-banner">
+    <div>
+      <h1 class="hero-title">Belajar Membaca Al-Qur'an Metode Iqra (Jilid 1–6)</h1>
+      <p class="hero-subtitle">
+        Kanvas Digital Mushaf kanan-ke-kiri dengan pelafalan audio per blok, mode simak Ustadz, dan pelacakan progres
+        halaman secara instan.
+      </p>
+    </div>
+    <div class="hero-actions">
+      <a href="/belajar/{{ settings.last_jilid }}/{{ settings.last_halaman }}"
+        hx-get="/belajar/{{ settings.last_jilid }}/{{ settings.last_halaman }}" hx-target="#app-main" hx-push-url="true"
+        class="pill-btn pill-btn-primary">
+        ▶ Lanjutkan Jilid {{ settings.last_jilid }} • Hal. {{ settings.last_halaman }}
+      </a>
+    </div>
+  </div>
+
+  <div class="quick-nav-strip">
+    <span class="stat-chip">
+      ✓ Progres Total: <strong>{{ total_lulus }} / {{ total_pages }}</strong> Halaman Lulus
+    </span>
+    <a href="/makhraj" hx-get="/makhraj" hx-target="#app-main" hx-push-url="true" class="stat-chip">
+      🗣 Panduan Makhraj Dasar (28 Huruf)
+    </a>
+    <a href="/ulang" hx-get="/ulang" hx-target="#app-main" hx-push-url="true" class="stat-chip">
+      ↻ Perlu Latihan Ulang ({{ repeat_count }})
+    </a>
+    <a href="/histori" hx-get="/histori" hx-target="#app-main" hx-push-url="true" class="stat-chip">
+      📜 Histori Belajar
+    </a>
+    <button type="button" class="stat-chip" hx-get="/hx/tribute" hx-target="#modal-root" hx-swap="innerHTML">
+      🕌 Histori &amp; Penghormatan
+    </button>
+  </div>
+
+  <div class="jilid-grid">
+    {% for card in cards %}
+    <article class="jilid-card">
+      <div class="jilid-stripe" style="background-color: {{ card.warna }};"></div>
+      <div class="jilid-body">
+        <div class="jilid-header">
+          <span class="jilid-badge" style="background-color: {{ card.warna }};">{{ card.judul }}</span>
+          <span class="jilid-pages-count">{{ card.total_halaman }} Halaman</span>
+        </div>
+        <h2 class="jilid-title">{{ card.subjudul }}</h2>
+        <p class="jilid-desc">{{ card.deskripsi }}</p>
+      </div>
+      <div class="jilid-footer">
+        <div class="progress-row">
+          <span>Kelulusan: {{ card.lulus_count }} / {{ card.total_halaman }}</span>
+          <span>{{ card.progress_pct }}%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" style="width: {{ card.progress_pct }}%; background-color: {{ card.warna }};"></div>
+        </div>
+        <div class="jilid-card-actions">
+          <a href="/belajar/{{ card.jilid }}/1" hx-get="/belajar/{{ card.jilid }}/1" hx-target="#app-main"
+            hx-push-url="true" class="pill-btn pill-btn-primary"
+            style="flex: 1; background-color: {{ card.warna }}; border-color: {{ card.warna }};">
+            {% if settings.last_jilid == card.jilid %}
+            Buka Hal. {{ settings.last_halaman }}
+            {% else %}
+            Mulai Jilid {{ card.jilid }}
+            {% endif %}
+          </a>
+          <button type="button" class="pill-btn" hx-get="/hx/drawer/{{ card.jilid }}" hx-target="#modal-root"
+            hx-swap="innerHTML">
+            Daftar Hal.
+          </button>
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+
+  <!-- Histori Belajar Terbaru (Selalu Tampil di Beranda) -->
+  <section class="eval-box" style="margin-top:1.75rem; padding:1.2rem;">
+    <div
+      style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.65rem; margin-bottom:0.85rem;">
+      <div>
+        <h2 style="margin:0; font-size:1.05rem; font-weight:700;">📜 Histori Belajar Terbaru</h2>
+        <p style="margin:0.15rem 0 0; font-size:0.82rem; color:var(--text-muted);">
+          {{ recent_history.total_events }} aktivitas tercatat • {{ recent_history.active_days }} hari aktif mengaji
+          {% if current_user %}
+          • Tersinkron ke <strong>{{ current_user.email }}</strong>
+          {% endif %}
+        </p>
+      </div>
+      <div class="toolbar-group">
+        {% if not current_user %}
+        {% set google_btn_label = 'Masuk dengan Google' %}
+        {% include "partials/google_btn.html" %}
+        {% endif %}
+        <a href="/histori" hx-get="/histori" hx-target="#app-main" hx-push-url="true" class="pill-btn pill-btn-primary"
+          style="min-height:34px; font-size:0.8rem;">
+          Lihat Semua →
+        </a>
+      </div>
+    </div>
+
+    {% if recent_history.events %}
+    {% set events = recent_history.events %}
+    {% include "partials/history_list.html" %}
+    {% else %}
+    <p style="margin:0; font-size:0.86rem; color:var(--text-muted);">
+      Belum ada aktivitas mengaji tercatat. Buka halaman Iqra mana saja untuk mulai merekam histori belajar Anda.
+    </p>
+    {% endif %}
+  </section>
+
+  <!-- Ringkasan Sejarah & Penghormatan Penyusun Metode Iqra' -->
+  <section class="tribute-dua"
+    style="margin-top:1.15rem; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:0.85rem;">
+    <div style="flex:1; min-width:240px;">
+      <strong>🕌 Mengenang Jasa Alm. K.H. As'ad Humam &amp; Team Tadarus AMM Yogyakarta</strong>
+      <p style="margin:0.25rem 0 0; color:var(--text-muted); font-size:0.82rem;">
+        Penyusun Metode Iqro' (1933–1996) — pelopor belajar Al-Qur'an langsung tanpa dieja dalam 6 jilid.
+        <em>Allahummaghfirlahu warhamhu wa'afihi wa'fu 'anhu.</em>
+      </p>
+    </div>
+    <button type="button" class="pill-btn" hx-get="/hx/tribute" hx-target="#modal-root" hx-swap="innerHTML">
+      Baca Sejarah Lengkap
+    </button>
+  </section>
+</section>
