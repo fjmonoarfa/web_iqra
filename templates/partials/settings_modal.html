@@ -1,0 +1,123 @@
+<div class="overlay-backdrop" data-backdrop-close="get">
+  <div class="modal-card" role="dialog" aria-label="Pengaturan Tampilan dan Belajar">
+    <div class="modal-header">
+      <h2 class="modal-title">Pengaturan Belajar &amp; Tampilan</h2>
+      <button type="button"
+              class="icon-btn"
+              style="min-height:32px; padding:0.2rem 0.55rem;"
+              hx-get="/hx/close-modal"
+              hx-target="#modal-root"
+              hx-swap="innerHTML">
+        ✕
+      </button>
+    </div>
+
+    <form hx-post="/hx/settings"
+          hx-target="#app-main"
+          hx-swap="innerHTML">
+      {% if current_jilid and current_halaman %}
+        <input type="hidden" name="current_jilid" value="{{ current_jilid }}">
+        <input type="hidden" name="current_halaman" value="{{ current_halaman }}">
+      {% else %}
+        <input type="hidden" name="current_view" value="{{ current_view }}">
+      {% endif %}
+
+      <div class="setting-group">
+        <span class="setting-label">Mode Interaksi Ketuk Blok</span>
+        <div class="segmented-grid">
+          <label class="seg-option">
+            <input type="radio" name="interaction_mode" value="audio" {% if settings.interaction_mode == 'audio' %}checked{% endif %}>
+            <span>🔊 Mode Santri (Putar Audio)</span>
+          </label>
+          <label class="seg-option">
+            <input type="radio" name="interaction_mode" value="pointer" {% if settings.interaction_mode == 'pointer' %}checked{% endif %}>
+            <span>👆 Mode Ustadz (Simak / Tandai)</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <span class="setting-label">Tema Warna Kertas</span>
+        <div class="segmented-grid">
+          <label class="seg-option">
+            <input type="radio" name="theme" value="cream" {% if settings.theme == 'cream' %}checked{% endif %}>
+            <span>☀ Kertas Cream</span>
+          </label>
+          <label class="seg-option">
+            <input type="radio" name="theme" value="dark" {% if settings.theme == 'dark' %}checked{% endif %}>
+            <span>☾ Mode Gelap</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <span class="setting-label">Ukuran Huruf Arab</span>
+        <div class="segmented-grid cols-4">
+          {% for lvl in [1, 2, 3, 4] %}
+            <label class="seg-option">
+              <input type="radio" name="font_scale" value="{{ lvl }}" {% if settings.font_scale == lvl %}checked{% endif %}>
+              <span>{% if lvl == 1 %}Kecil{% elif lvl == 2 %}Sedang{% elif lvl == 3 %}Besar{% else %}Kelas{% endif %}</span>
+            </label>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <span class="setting-label">Gaya Pelafalan Audio</span>
+        <div class="segmented-grid" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
+          <label class="seg-option">
+            <input type="radio" name="audio_style" value="id_male" {% if settings.audio_style == 'id_male' %}checked{% endif %}>
+            <span>🇮🇩 Ustadz ID</span>
+          </label>
+          <label class="seg-option">
+            <input type="radio" name="audio_style" value="id_female" {% if settings.audio_style == 'id_female' %}checked{% endif %}>
+            <span>🇮🇩 Ustadzah ID</span>
+          </label>
+          <label class="seg-option">
+            <input type="radio" name="audio_style" value="ar_qari" {% if settings.audio_style == 'ar_qari' %}checked{% endif %}>
+            <span>🕌 Qari Arab</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <span class="setting-label">Kecepatan Audio Pelafalan</span>
+        <div class="segmented-grid">
+          <label class="seg-option">
+            <input type="radio" name="audio_speed" value="0.75" {% if settings.audio_speed == '0.75' %}checked{% endif %}>
+            <span>0.75× (Pelan)</span>
+          </label>
+          <label class="seg-option">
+            <input type="radio" name="audio_speed" value="1.0" {% if settings.audio_speed == '1.0' %}checked{% endif %}>
+            <span>1.0× (Normal)</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <span class="setting-label">Tampilkan Bantuan Latin di Bawah Blok</span>
+        <div class="segmented-grid">
+          <label class="seg-option">
+            <input type="radio" name="show_latin" value="0" {% if not settings.show_latin %}checked{% endif %}>
+            <span>Mushaf Murni (Sembunyi)</span>
+          </label>
+          <label class="seg-option">
+            <input type="radio" name="show_latin" value="1" {% if settings.show_latin %}checked{% endif %}>
+            <span>Tampilkan Latin</span>
+          </label>
+        </div>
+      </div>
+
+      <div style="display:flex; justify-content:flex-end; gap:0.5rem; margin-top:1.25rem;">
+        <button type="button"
+                class="pill-btn"
+                hx-get="/hx/close-modal"
+                hx-target="#modal-root"
+                hx-swap="innerHTML">
+          Batal
+        </button>
+        <button type="submit" class="pill-btn pill-btn-primary">Simpan Pengaturan</button>
+      </div>
+    </form>
+  </div>
+</div>

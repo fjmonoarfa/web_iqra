@@ -1,0 +1,2979 @@
+{
+  "meta": {
+    "jilid": 6,
+    "judul": "Iqra 6",
+    "subjudul": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+    "warna": "#5D6D7E",
+    "warna_soft": "#EBEDEF",
+    "deskripsi": "Pengenalan Iqlab, Ikhfa Hakiki, tanda-tanda Waqaf Al-Qur'an, huruf Muqaththa'ah, dan latihan ayat-ayat pilihan.",
+    "total_halaman": 30,
+    "default_catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+  },
+  "halaman": [
+    {
+      "id": "iqra-6-hal-01",
+      "jilid": 6,
+      "halaman": 1,
+      "judul_materi": "Materi BISMILLAAHIRROHMAANIRROHIIM (بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ)",
+      "instruksi": {
+        "teks_arab": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+        "latin": "BISMILLAAHIRROHMAANIRROHIIM",
+        "catatan_guru": "Masuk dengan dengung. Ditekan & ditahan 2 harakat. (Nun sukun/tanwin menghadap huruf wawu)",
+        "tts": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+        "audio_url": "/api/audio/6/1/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "مِن - وَاحِدٍ ۝",
+            "latin": "MIN - WWAAHIDIN",
+            "tts": "مِن ، وَاحِدٍ",
+            "audio": "/api/audio/6/1/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "عَن - وَالِدَيم ۝",
+            "latin": "'AN - WAALIDAYM",
+            "tts": "عَن ، وَالِدَيم",
+            "audio": "/api/audio/6/1/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "حَبًّا وَنَبَاتًا - سِرَاجًا وَهَّاجًا - زُجَاجَةً وَاحِدَةً",
+            "latin": "HABBAN WANABAATAN - SIRAAJAN WAHHAAJAN - ZUJAAJATAN WWAAHIDATAN",
+            "tts": "حَبًّا وَنَبَاتًا ، سِرَاجًا وَهَّاجًا ، زُجَاجَةً وَاحِدَةً",
+            "audio": "/api/audio/6/1/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "رَحمَةً وَعِلمًا ۝",
+            "latin": "ROHMATAN WA'ILMAN",
+            "tts": "رَحمَةً وَعِلمًا",
+            "audio": "/api/audio/6/1/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "عَدُوًّا وَحَزَنًا ۝",
+            "latin": "ADUWWAN WAHAZANAN",
+            "tts": "عَدُوًّا وَحَزَنًا",
+            "audio": "/api/audio/6/1/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَإِلَهُكُم إِلَهٌ وَاحِدٌ ۝",
+            "latin": "WA'ILAAHUKUM ILAAHUN WWAAHIDUN",
+            "tts": "وَإِلَهُكُم إِلَهٌ وَاحِدٌ",
+            "audio": "/api/audio/6/1/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "مِن وَرَائِهِم مُّحِيطٌ ۝",
+            "latin": "MIN WWAROO'IHIM MMUHIITHUN",
+            "tts": "مِن وَرَائِهِم مُّحِيطٌ",
+            "audio": "/api/audio/6/1/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "أَحسَنُ ثَوَابًا ۝",
+            "latin": "AHSANU TSAWAABAN",
+            "tts": "أَحسَنُ ثَوَابًا",
+            "audio": "/api/audio/6/1/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "كَانَ فَاحِشَةً وَمَقتًا ۝",
+            "latin": "KAANA FAAHISYATAN WAMAQTAN",
+            "tts": "كَانَ فَاحِشَةً وَمَقتًا",
+            "audio": "/api/audio/6/1/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "إِلَّا حَمِيمًا وَغَسَّاقًا ۝",
+            "latin": "ILLAA HAMIIMAN WAGHOSSAAQON",
+            "tts": "إِلَّا حَمِيمًا وَغَسَّاقًا",
+            "audio": "/api/audio/6/1/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَالآخِرَةُ خَيرٌ وَأَبقَى ۝",
+            "latin": "WALAAKHIROTU KHOIRUN WA'ABQOO",
+            "tts": "وَالآخِرَةُ خَيرٌ وَأَبقَى",
+            "audio": "/api/audio/6/1/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "بُهتَانًا وَإِثمًا مُّبِينًا ۝",
+            "latin": "BUHTAANAN WA'ITSMAN MMUBIINAN",
+            "tts": "بُهتَانًا وَإِثمًا مُّبِينًا",
+            "audio": "/api/audio/6/1/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "مِن وَلِيٍّ وَلَا نَصِيرٍ ۝",
+            "latin": "MIN WWALIYYIN WALAA NASHIIRIN",
+            "tts": "مِن وَلِيٍّ وَلَا نَصِيرٍ",
+            "audio": "/api/audio/6/1/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-02",
+      "jilid": 6,
+      "halaman": 2,
+      "judul_materi": "Latihan Terpadu Jilid 6 Halaman 2",
+      "instruksi": {
+        "teks_arab": "وَوَالِدٍ وَمَا وَلَدَ ۝",
+        "latin": "",
+        "catatan_guru": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+        "tts": "وَوَالِدٍ وَمَا وَلَدَ",
+        "audio_url": "/api/audio/6/2/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَوَالِدٍ وَمَا وَلَدَ ۝",
+            "latin": "WAWAALIDIN WAMAA WALADA",
+            "tts": "وَوَالِدٍ وَمَا وَلَدَ",
+            "audio": "/api/audio/6/2/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "نُوحٌ وَعَادٌ وَثَمُودُ ۝",
+            "latin": "NUUHUN WA'AADUN WATSAMUUDU",
+            "tts": "نُوحٌ وَعَادٌ وَثَمُودُ",
+            "audio": "/api/audio/6/2/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "سَبعَةً وَثَامِنُهُم ۝",
+            "latin": "SAB'ATAN WATSAAMINUHUM",
+            "tts": "سَبعَةً وَثَامِنُهُم",
+            "audio": "/api/audio/6/2/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "هُدًى وَبُشرَى لِلمُؤمِنِينَ ۝",
+            "latin": "HUDAN WABUSYROO LILMU'MINIINA",
+            "tts": "هُدًى وَبُشرَى لِلمُؤمِنِينَ",
+            "audio": "/api/audio/6/2/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَفَرِحُوا بِالحَيَاةِ الدُّنيَا ۝",
+            "latin": "WAFARIHUU BILHAYAATI ADDUNYAA",
+            "tts": "وَفَرِحُوا بِالحَيَاةِ الدُّنيَا",
+            "audio": "/api/audio/6/2/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "ثَوَابًا وَخَيرٌ مَّرَدًّا ۝",
+            "latin": "TSAWAABAN WAKHOIRUN MMARODDAN",
+            "tts": "ثَوَابًا وَخَيرٌ مَّرَدًّا",
+            "audio": "/api/audio/6/2/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "الَّذِي جَمَعَ مَالًا وَعَدَّدَهُ ۝",
+            "latin": "ALLADZII JAMA'A MAALAN WA'ADDADAHU",
+            "tts": "الَّذِي جَمَعَ مَالًا وَعَدَّدَهُ",
+            "audio": "/api/audio/6/2/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "يَحسَبُ أَنَّ مَالَهُ أَخلَدَهُ ۝",
+            "latin": "YAHSABU ANNA MAALAHU AKHLADAHU",
+            "tts": "يَحسَبُ أَنَّ مَالَهُ أَخلَدَهُ",
+            "audio": "/api/audio/6/2/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "طَاعَةٌ وَقَولٌ مَّعرُوفٌ ۝",
+            "latin": "THOO'ATUN WAQOULUN MMA'RUUFUN",
+            "tts": "طَاعَةٌ وَقَولٌ مَّعرُوفٌ",
+            "audio": "/api/audio/6/2/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "وَجَنَّتٍ وَعُيُونٍ ۝",
+            "latin": "WAJANNATIN WA'UYUUNIN",
+            "tts": "وَجَنَّتٍ وَعُيُونٍ",
+            "audio": "/api/audio/6/2/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "نَضرَةً وَسُرُورًا ۝",
+            "latin": "NADHROTAN WASURUURON",
+            "tts": "نَضرَةً وَسُرُورًا",
+            "audio": "/api/audio/6/2/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَفَاكِهَةً وَأَبًّا ۝",
+            "latin": "WAFAAKIHATAN WA'ABBAN",
+            "tts": "وَفَاكِهَةً وَأَبًّا",
+            "audio": "/api/audio/6/2/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "لَا بَارِدٍ وَلَا كَرِيمٍ ۝",
+            "latin": "LAA BAARIDIN WALAA KARIIMIN",
+            "tts": "لَا بَارِدٍ وَلَا كَرِيمٍ",
+            "audio": "/api/audio/6/2/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "فِي سَمُومٍ وَحَمِيمٍ ۝",
+            "latin": "FII SAMUUMIN WAHAMIIMIN",
+            "tts": "فِي سَمُومٍ وَحَمِيمٍ",
+            "audio": "/api/audio/6/2/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "مِن وَرَائِهِ عَذَابٌ ۝",
+            "latin": "MIN WWAROO'IHI 'ADZAABUN",
+            "tts": "مِن وَرَائِهِ عَذَابٌ",
+            "audio": "/api/audio/6/2/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "مَغفِرَةٌ وَأَجرٌ عَظِيمٌ ۝",
+            "latin": "MAGHFIROTUN WA'AJRUN 'AZHIIMUN",
+            "tts": "مَغفِرَةٌ وَأَجرٌ عَظِيمٌ",
+            "audio": "/api/audio/6/2/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-03",
+      "jilid": 6,
+      "halaman": 3,
+      "judul_materi": "Latihan Terpadu Jilid 6 Halaman 3",
+      "instruksi": {
+        "teks_arab": "وَإِنَّ اللهَ قَد أَحَاطَ بِكُلِّ شَيءٍ عِلمًا ۝",
+        "latin": "",
+        "catatan_guru": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+        "tts": "وَإِنَّ اللهَ قَد أَحَاطَ بِكُلِّ شَيءٍ عِلمًا",
+        "audio_url": "/api/audio/6/3/intro.mp3"
+      },
+      "layout_kolom": 1,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَإِنَّ اللهَ قَد أَحَاطَ بِكُلِّ شَيءٍ عِلمًا ۝",
+            "latin": "WA'INNALLOHA QOD AHAATHO BIKULLI SYAI'IN 'ILMAN",
+            "tts": "وَإِنَّ اللهَ قَد أَحَاطَ بِكُلِّ شَيءٍ عِلمًا",
+            "audio": "/api/audio/6/3/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "لَوِ اطَّلَعتَ عَلَيهِم لَوَلَّيتَ مِنهُم فِرَارًا وَلَمُلِئتَ مِنهُم رُعبًا ۝",
+            "latin": "LAWITHTHOLA'TA 'ALAIHIM LAWALLAITA MINHUM FIROORON WALAMULI'TA MINHUM RU'BAN",
+            "tts": "لَوِ اطَّلَعتَ عَلَيهِم لَوَلَّيتَ مِنهُم فِرَارًا وَلَمُلِئتَ مِنهُم رُعبًا",
+            "audio": "/api/audio/6/3/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "فَلَنَقُصَّنَّ عَلَيهِم بِعِلمٍ وَمَا كُنَّا غَائِبِينَ ۝",
+            "latin": "FALANAQUSHSHONNA 'ALAIHIM BI'ILMIN WAMAA KUNNAA GHOO'IBIINA",
+            "tts": "فَلَنَقُصَّنَّ عَلَيهِم بِعِلمٍ وَمَا كُنَّا غَائِبِينَ",
+            "audio": "/api/audio/6/3/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "هَذَا بَيَانٌ لِّلنَّاسِ وَهُدًى وَمَوعِظَةٌ لِّلمُتَّقِينَ ۝",
+            "latin": "HAADZAA BAYAANUN LINNAASI WAHUDAN WAMAU'IZHOTUN LILMUTTAQIINA",
+            "tts": "هَذَا بَيَانٌ لِّلنَّاسِ وَهُدًى وَمَوعِظَةٌ لِّلمُتَّقِينَ",
+            "audio": "/api/audio/6/3/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَلَقَد جَعَلنَا فِي السَّمَاءِ بُرُوجًا وَزَيَّنَّاهَا لِلنَّاظِرِينَ ۝",
+            "latin": "WALAQOD JA'ALNAA FISSAMAAA'I BURUUJAN WAZAYYANNAAHAA LINNAAZHIRIINA",
+            "tts": "وَلَقَد جَعَلنَا فِي السَّمَاءِ بُرُوجًا وَزَيَّنَّاهَا لِلنَّاظِرِينَ",
+            "audio": "/api/audio/6/3/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "إِنَّ وَعدَ اللهِ حَقٌّ وَلَا يَستَخِفَّنَّكَ الَّذِينَ لَا يُوقِنُونَ ۝",
+            "latin": "INNA WA'DALLOHI HAQQUN WALAA YASTAKHIFFANNAKAL LADZIINA LAA YUUQINUUNA",
+            "tts": "إِنَّ وَعدَ اللهِ حَقٌّ وَلَا يَستَخِفَّنَّكَ الَّذِينَ لَا يُوقِنُونَ",
+            "audio": "/api/audio/6/3/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَلَهُم فِيهَا أَزوَاجٌ مُّطَهَّرَةٌ وَهُم فِيهَا خَالِدُونَ ۝",
+            "latin": "WALAHUM FIIHAA AZWAAJUN MMUTHOHHAROTUN WAHUM FIIHAA KHOOLIDUUNA",
+            "tts": "وَلَهُم فِيهَا أَزوَاجٌ مُّطَهَّرَةٌ وَهُم فِيهَا خَالِدُونَ",
+            "audio": "/api/audio/6/3/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "اتَّبِعُوا مَن لَّا يَسأَلُكُم أَجرًا وَهُم مُّهتَدُونَ ۝",
+            "latin": "ITTABI'UU MAN LLAA YAS'ALUKUM AJRON WAHUM MMUHTADUUNA",
+            "tts": "اتَّبِعُوا مَن لَّا يَسأَلُكُم أَجرًا وَهُم مُّهتَدُونَ",
+            "audio": "/api/audio/6/3/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-04",
+      "jilid": 6,
+      "halaman": 4,
+      "judul_materi": "Masuk dengan dengung",
+      "instruksi": {
+        "teks_arab": "أَن - يُوصَلَ",
+        "latin": "",
+        "catatan_guru": "Masuk dengan dengung. Ditekan & ditahan 2 harakat. (Nun sukun/tanwin menghadap huruf ya)",
+        "tts": "أَن ، يُوصَلَ",
+        "audio_url": "/api/audio/6/4/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "أَن - يُوصَلَ",
+            "latin": "AN - YYUUSHOLA",
+            "tts": "أَن ، يُوصَلَ",
+            "audio": "/api/audio/6/4/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "مِن - يَومَئِذٍ",
+            "latin": "MIN - YYAUMA'IDZIN",
+            "tts": "مِن ، يَومَئِذٍ",
+            "audio": "/api/audio/6/4/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "مَن يُؤمِن بِاللهِ ۝",
+            "latin": "MAN YYU'MIN BILLAHI",
+            "tts": "مَن يُؤمِن بِاللهِ",
+            "audio": "/api/audio/6/4/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "إِلَّا أَن يَشَاءَ اللهُ ۝",
+            "latin": "ILLAA AN YYASYAA'ALLOHU",
+            "tts": "إِلَّا أَن يَشَاءَ اللهُ",
+            "audio": "/api/audio/6/4/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "إِن يَقُولُونَ إِلَّا كَذِبًا ۝",
+            "latin": "IN YYAQUULUUNA ILLAA KADZIBAN",
+            "tts": "إِن يَقُولُونَ إِلَّا كَذِبًا",
+            "audio": "/api/audio/6/4/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "أَن يَأتِيَنِي بِهِم جَمِيعًا ۝",
+            "latin": "AN YYA'TIYANII BIHIM JAMII'AN",
+            "tts": "أَن يَأتِيَنِي بِهِم جَمِيعًا",
+            "audio": "/api/audio/6/4/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وُجُوهٌ يَومَئِذٍ مُّسفِرَةٌ ۝",
+            "latin": "WUJUUHUN YAUMA'IDZIN MMUSFIROTUN",
+            "tts": "وُجُوهٌ يَومَئِذٍ مُّسفِرَةٌ",
+            "audio": "/api/audio/6/4/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "ضَاحِكَةٌ مُّستَبشِرَةٌ ۝",
+            "latin": "DHAAHIKATUN MMUSTABSYIROTUN",
+            "tts": "ضَاحِكَةٌ مُّستَبشِرَةٌ",
+            "audio": "/api/audio/6/4/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "إِن هُوَ إِلَّا وَحيٌ يُوحَى ۝",
+            "latin": "IN HUWA ILLAA WAHYUN YUUHAA",
+            "tts": "إِن هُوَ إِلَّا وَحيٌ يُوحَى",
+            "audio": "/api/audio/6/4/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "عَلَّمَهُ شَدِيدُ القُوَى ۝",
+            "latin": "'ALLAMAHU SYADIIDU ALQUWAA",
+            "tts": "عَلَّمَهُ شَدِيدُ القُوَى",
+            "audio": "/api/audio/6/4/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "لَعِبرَةً لِّمَن يَخشَى ۝",
+            "latin": "LA'IBROTAN LLIMAN YYAKHSYAA",
+            "tts": "لَعِبرَةً لِّمَن يَخشَى",
+            "audio": "/api/audio/6/4/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "لِمَن يَشَاءُ وَيَرضَى ۝",
+            "latin": "LIMAN YYASYAA'U WAYARDHOO",
+            "tts": "لِمَن يَشَاءُ وَيَرضَى",
+            "audio": "/api/audio/6/4/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَيلٌ يَومَئِذٍ لِّلمُكَذِّبِينَ ۝",
+            "latin": "WAYLUN YAUMA'IDZIN LLILMUKADZDZIBIINA",
+            "tts": "وَيلٌ يَومَئِذٍ لِّلمُكَذِّبِينَ",
+            "audio": "/api/audio/6/4/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "فِي جَنَّتٍ يَتَسَاءَلُونَ ۝",
+            "latin": "FII JANNATIN YATASAA'ALUUNA",
+            "tts": "فِي جَنَّتٍ يَتَسَاءَلُونَ",
+            "audio": "/api/audio/6/4/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-05",
+      "jilid": 6,
+      "halaman": 5,
+      "judul_materi": "Latihan Terpadu Jilid 6 Halaman 5",
+      "instruksi": {
+        "teks_arab": "وَظِلٍّ مِن يَحْمُومٍ ۝",
+        "latin": "",
+        "catatan_guru": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+        "tts": "وَظِلٍّ مِن يَحْمُومٍ",
+        "audio_url": "/api/audio/6/5/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَظِلٍّ مِن يَحْمُومٍ ۝",
+            "latin": "WAZHILLIN MIN YAHMUUMIN",
+            "tts": "وَظِلٍّ مِن يَحْمُومٍ",
+            "audio": "/api/audio/6/5/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "أَوَآبَآؤُنَا الْأَوَّلُونَ ۝",
+            "latin": "'AWAA BAA'UNAL 'AWWALUUNA",
+            "tts": "أَوَآبَآؤُنَا الْأَوَّلُونَ",
+            "audio": "/api/audio/6/5/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "لَن يَغْفِرَ اللَّهُ لَهُمْ ۝",
+            "latin": "LAYYAGHFIRALLAAHU LAHUM",
+            "tts": "لَن يَغْفِرَ اللَّهُ لَهُمْ",
+            "audio": "/api/audio/6/5/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "إِلَّا أَن يَشَآءَ اللَّهُ ۝",
+            "latin": "'ILLAA 'AYYASYAAA'ALLAAHU",
+            "tts": "إِلَّا أَن يَشَآءَ اللَّهُ",
+            "audio": "/api/audio/6/5/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "مَا أُرِيدُ مِنْهُم مِن رِزْقٍ ۝",
+            "latin": "MAA 'URIIDU MINHUM MIN RIZQIN",
+            "tts": "مَا أُرِيدُ مِنْهُم مِن رِزْقٍ",
+            "audio": "/api/audio/6/5/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَمَا أُرِيدُ أَن يُطْعِمُونِ ۝",
+            "latin": "WAMAA 'URIIDU 'AYYUTH'IMUUNI",
+            "tts": "وَمَا أُرِيدُ أَن يُطْعِمُونِ",
+            "audio": "/api/audio/6/5/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "فَوَيْلٌ لِلَّذِينَ كَفَرُوا ۝",
+            "latin": "FAWAILUL LILLADZIINA KAFARUU",
+            "tts": "فَوَيْلٌ لِلَّذِينَ كَفَرُوا",
+            "audio": "/api/audio/6/5/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "مِن يَوْمِهِمُ الَّذِي يُوعَدُونَ ۝",
+            "latin": "MIY YAUMIHIMULLADZII YUU'ADUUNA",
+            "tts": "مِن يَوْمِهِمُ الَّذِي يُوعَدُونَ",
+            "audio": "/api/audio/6/5/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "فَمَا اسْطَاعُوا أَن يَظْهَرُوهُ ۝",
+            "latin": "FAMASTHAA'UU 'AY YAZH-HARUUHU",
+            "tts": "فَمَا اسْطَاعُوا أَن يَظْهَرُوهُ",
+            "audio": "/api/audio/6/5/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "وَمَا اسْتَطَاعُوا لَهُ نَقْبًا ۝",
+            "latin": "WAMASTATHAA'UU LAHUU NAQBAA",
+            "tts": "وَمَا اسْتَطَاعُوا لَهُ نَقْبًا",
+            "audio": "/api/audio/6/5/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَمَا تَشَآؤُونَ إِلَّا أَن ۝",
+            "latin": "WAMAA TASYAAA'UUNA 'ILLAA 'AN",
+            "tts": "وَمَا تَشَآؤُونَ إِلَّا أَن",
+            "audio": "/api/audio/6/5/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "يَشَآءَ اللَّهُ رَبُّ الْعَالَمِينَ ۝",
+            "latin": "YASYAAA'ALLAAHU RABBUL 'AALAMIINA",
+            "tts": "يَشَآءَ اللَّهُ رَبُّ الْعَالَمِينَ",
+            "audio": "/api/audio/6/5/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "كُلٌّ يَجْرِي لِأَجَلٍ مُسَمًّى ۝",
+            "latin": "KULLUY YAJRII LI'AJALIN MUSAMMAA",
+            "tts": "كُلٌّ يَجْرِي لِأَجَلٍ مُسَمًّى",
+            "audio": "/api/audio/6/5/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "لَآيَاتٍ لِقَوْمٍ يَتَفَكَّرُونَ ۝",
+            "latin": "LAAYAATIL LIQAUMIY YATAFAKKARUUNA",
+            "tts": "لَآيَاتٍ لِقَوْمٍ يَتَفَكَّرُونَ",
+            "audio": "/api/audio/6/5/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "مَن يُبَدِّلِ الْكُفْرَ بِالْإِيمَانِ ۝",
+            "latin": "MAY YUBADDILIL KUFRA BIL'IIMAANI",
+            "tts": "مَن يُبَدِّلِ الْكُفْرَ بِالْإِيمَانِ",
+            "audio": "/api/audio/6/5/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "فَقَدْ ضَلَّ سَوَآءَ السَّبِيلِ ۝",
+            "latin": "FAQAD DHALLA SAWAAA'AS SABIILI",
+            "tts": "فَقَدْ ضَلَّ سَوَآءَ السَّبِيلِ",
+            "audio": "/api/audio/6/5/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-06",
+      "jilid": 6,
+      "halaman": 6,
+      "judul_materi": "Latihan Terpadu Jilid 6 Halaman 6",
+      "instruksi": {
+        "teks_arab": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ ۝",
+        "latin": "",
+        "catatan_guru": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+        "tts": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ",
+        "audio_url": "/api/audio/6/6/intro.mp3"
+      },
+      "layout_kolom": 1,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ ۝",
+            "latin": "FAMAYYA'MAL MITSQAALA DZARRATIN KHAIRAY YARAHU",
+            "tts": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ",
+            "audio": "/api/audio/6/6/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "إِنَّ فِي السَّمَاوَاتِ وَالْأَرْضِ لَآيَاتٍ لِلْمُؤْمِنِينَ ۝",
+            "latin": "'INNA FIS SAMAAWAATI WAL'ARDHI LAAYAATIL LILMU'MINIINA",
+            "tts": "إِنَّ فِي السَّمَاوَاتِ وَالْأَرْضِ لَآيَاتٍ لِلْمُؤْمِنِينَ",
+            "audio": "/api/audio/6/6/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "قَالَ وَمَن يَقْنَطُ مِن رَحْمَةِ رَبِّهِ إِلَّا الضَّآلُّونَ ۝",
+            "latin": "QAALA WAMAYYAQNUTHU MIR RAHMATI RABBIHII 'ILLADH DHAALLUUNA",
+            "tts": "قَالَ وَمَن يَقْنَطُ مِن رَحْمَةِ رَبِّهِ إِلَّا الضَّآلُّونَ",
+            "audio": "/api/audio/6/6/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "يَوْمَئِذٍ يَصْدُرُ النَّاسُ أَشْتَاتًا لِيُرَوْا أَعْمَالَهُمْ ۝",
+            "latin": "YAUMA'IDZIY YASHDURUN NAASU ASYTAATAL LIYURAU 'A'MAALAHUM",
+            "tts": "يَوْمَئِذٍ يَصْدُرُ النَّاسُ أَشْتَاتًا لِيُرَوْا أَعْمَالَهُمْ",
+            "audio": "/api/audio/6/6/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "يَآأَيُّهَا النَّبِيُّ اتَّقِ اللَّهَ وَلَا تُطِعِ الْكَافِرِينَ ۝",
+            "latin": "YAA'AYYUHAN NABIYUTTAQILLAAHA WALAA TUTHI'IL KAAFIRIINA",
+            "tts": "يَآأَيُّهَا النَّبِيُّ اتَّقِ اللَّهَ وَلَا تُطِعِ الْكَافِرِينَ",
+            "audio": "/api/audio/6/6/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَأَقْرِضُوا اللَّهَ قَرْضًا حَسَنًا يُضْعَفُ لَهُمْ ۝",
+            "latin": "WA'AQRIDHULLAAHA QARDHAN HASANAY YUDH'AFU LAHUM",
+            "tts": "وَأَقْرِضُوا اللَّهَ قَرْضًا حَسَنًا يُضْعَفُ لَهُمْ",
+            "audio": "/api/audio/6/6/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "مَا أُرِيدُ مِنْهُم مِن رِزْقٍ وَمَا أُرِيدُ أَن يُطْعِمُونِ ۝",
+            "latin": "MAA 'URIIDU MINHUM MIN RIZQIN WAMAA 'URIIDU 'AYYUTH'IMUUNI",
+            "tts": "مَا أُرِيدُ مِنْهُم مِن رِزْقٍ وَمَا أُرِيدُ أَن يُطْعِمُونِ",
+            "audio": "/api/audio/6/6/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "فَيُضِلُّ اللَّهُ مَن يَشَآءُ وَيَهْدِي مَن يَشَآءُ ۝",
+            "latin": "FAYUDHILLULLAAHU MAYYASYAA'U WAYAHDII MAYYASYAA'U",
+            "tts": "فَيُضِلُّ اللَّهُ مَن يَشَآءُ وَيَهْدِي مَن يَشَآءُ",
+            "audio": "/api/audio/6/6/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-07",
+      "jilid": 6,
+      "halaman": 7,
+      "judul_materi": "Nun sukun / tanwin berubah menjadi mim (apabila bertemu huruf ba",
+      "instruksi": {
+        "teks_arab": "مِن - بَعْدِ",
+        "latin": "",
+        "catatan_guru": "Nun sukun / tanwin berubah menjadi mim (apabila bertemu huruf ba)",
+        "tts": "مِن ، بَعْدِ",
+        "audio_url": "/api/audio/6/7/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "مِن - بَعْدِ",
+            "latin": "MIM - BA'DI",
+            "tts": "مِن ، بَعْدِ",
+            "audio": "/api/audio/6/7/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "نُوْرٌ - بَيْتِي",
+            "latin": "NUURUM - BAITII",
+            "tts": "نُوْرٌ ، بَيْتِي",
+            "audio": "/api/audio/6/7/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "أَبْدَانِمَا - كَافِرِيْهِ - عَوَانٌ بَيْنَ",
+            "latin": "ABDAANIMAA - KAAFIRIIHI - 'AWAANUM BAINA",
+            "tts": "أَبْدَانِمَا ، كَافِرِيْهِ ، عَوَانٌ بَيْنَ",
+            "audio": "/api/audio/6/7/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "الْأَنْبِيَاءَ - وَضِيَافِيْهِ - مِن بَأْسٍ",
+            "latin": "AL-AMBIYAA'A - WADHIYAAFIIHI - MIM BA'SIN",
+            "tts": "الْأَنْبِيَاءَ ، وَضِيَافِيْهِ ، مِن بَأْسٍ",
+            "audio": "/api/audio/6/7/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "بِغَيَانِيْهِمْ - حِلٌّ بِهَذَا - لِجَنْبِهِ",
+            "latin": "BIGHAYAANIIHIM - HILLUM BIHAADZAA - LIJAMBIHI",
+            "tts": "بِغَيَانِيْهِمْ ، حِلٌّ بِهَذَا ، لِجَنْبِهِ",
+            "audio": "/api/audio/6/7/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "هَذَا مُغْتَسَلٌ بَارِدٌ ۝",
+            "latin": "HAADZAA MUGHTASALUM BAARIDUN",
+            "tts": "هَذَا مُغْتَسَلٌ بَارِدٌ",
+            "audio": "/api/audio/6/7/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "ذَلِكَ رَجْعٌ بَعِيْدٌ ۝",
+            "latin": "DZAALIKA RAJ'UM BA'IIDUN",
+            "tts": "ذَلِكَ رَجْعٌ بَعِيْدٌ",
+            "audio": "/api/audio/6/7/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "كُلُّ نَفْسٍ بِمَا كَسَبَتْ ۝",
+            "latin": "KULLU NAFSIM BIMAA KASABAT",
+            "tts": "كُلُّ نَفْسٍ بِمَا كَسَبَتْ",
+            "audio": "/api/audio/6/7/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "خَبِيْرًا بِمَا تَعْمَلُوْنَ ۝",
+            "latin": "KHABIIRAM BIMAA TA'MALUUNA",
+            "tts": "خَبِيْرًا بِمَا تَعْمَلُوْنَ",
+            "audio": "/api/audio/6/7/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "اللَّهُ لَطِيْفٌ بِعِبَادِهِ ۝",
+            "latin": "ALLAHU LATHIIFUM BI'IBAADIHI",
+            "tts": "اللَّهُ لَطِيْفٌ بِعِبَادِهِ",
+            "audio": "/api/audio/6/7/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "بِكُلِّ شَيْءٍ بَصِيْرٌ ۝",
+            "latin": "BIKULLI SYAI'IM BASHIIRUN",
+            "tts": "بِكُلِّ شَيْءٍ بَصِيْرٌ",
+            "audio": "/api/audio/6/7/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-08",
+      "jilid": 6,
+      "halaman": 8,
+      "judul_materi": "Latihan Terpadu Jilid 6 Halaman 8",
+      "instruksi": {
+        "teks_arab": "فَأَنْبَتْنَا فِيْهَا حَبًّا ۝",
+        "latin": "",
+        "catatan_guru": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+        "tts": "فَأَنْبَتْنَا فِيْهَا حَبًّا",
+        "audio_url": "/api/audio/6/8/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "فَأَنْبَتْنَا فِيْهَا حَبًّا ۝",
+            "latin": "FA'AMBATNAA FIIHAA HABBAN",
+            "tts": "فَأَنْبَتْنَا فِيْهَا حَبًّا",
+            "audio": "/api/audio/6/8/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "فَكَانَتْ هَبَاءً مُنْبَثًّا ۝",
+            "latin": "FAKAANAT HABAA'AM MUMBATHTSAN",
+            "tts": "فَكَانَتْ هَبَاءً مُنْبَثًّا",
+            "audio": "/api/audio/6/8/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "رَسُوْلًا يَتْلُو عَلَيْكُمْ ۝",
+            "latin": "RASUULAY YATLUU 'ALAIKUM",
+            "tts": "رَسُوْلًا يَتْلُو عَلَيْكُمْ",
+            "audio": "/api/audio/6/8/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "وَمَا يَنْبَغِي لَهُمْ ۝",
+            "latin": "WAMAA YAMBAGHII LAHUM",
+            "tts": "وَمَا يَنْبَغِي لَهُمْ",
+            "audio": "/api/audio/6/8/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "أَضْعَافًا مُضْعَفَةً ۝",
+            "latin": "ADH'AAFAM MUDH'AFAH",
+            "tts": "أَضْعَافًا مُضْعَفَةً",
+            "audio": "/api/audio/6/8/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "قُلُوْبٌ يَوْمَئِذٍ وَاجِفَةٌ ۝",
+            "latin": "QULUUBUY YAUMA'IDZIW WAAJIFAH",
+            "tts": "قُلُوْبٌ يَوْمَئِذٍ وَاجِفَةٌ",
+            "audio": "/api/audio/6/8/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "كَلَّا لَيُنْبَذَنَّ فِي الْحُطَمَةِ ۝",
+            "latin": "KALLAA LAYUMBADZANNA FIL HUTHAMAH",
+            "tts": "كَلَّا لَيُنْبَذَنَّ فِي الْحُطَمَةِ",
+            "audio": "/api/audio/6/8/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "وَمَا أَدْرَاكَ مَا الْحُطَمَةُ ۝",
+            "latin": "WAMAA ADRAAKA MAL HUTHAMAH",
+            "tts": "وَمَا أَدْرَاكَ مَا الْحُطَمَةُ",
+            "audio": "/api/audio/6/8/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "جَزَاءً بِمَا كَانُوْا يَعْمَلُوْنَ ۝",
+            "latin": "JAZAA'AM BIMAA KAANUU YA'MALUUNA",
+            "tts": "جَزَاءً بِمَا كَانُوْا يَعْمَلُوْنَ",
+            "audio": "/api/audio/6/8/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "أُولَئِكَ فِي ضَلَالٍ بَعِيْدٍ ۝",
+            "latin": "UULAA'IKA FII DHALAALIM BA'IIDIN",
+            "tts": "أُولَئِكَ فِي ضَلَالٍ بَعِيْدٍ",
+            "audio": "/api/audio/6/8/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "كُلُّ أُمَّةٍ بِرَسُوْلِهِمْ ۝",
+            "latin": "KULLU UMMATIM BIRASUULIHIM",
+            "tts": "كُلُّ أُمَّةٍ بِرَسُوْلِهِمْ",
+            "audio": "/api/audio/6/8/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَهُوَ وَاقِعٌ بِهِمْ ۝",
+            "latin": "WAHUWA WAAQI'UM BIHIM",
+            "tts": "وَهُوَ وَاقِعٌ بِهِمْ",
+            "audio": "/api/audio/6/8/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَاللَّهُ رَءُوْفٌ بِالْعِبَادِ ۝",
+            "latin": "WALLAHU RA'UUFUM BIL'IBAAD",
+            "tts": "وَاللَّهُ رَءُوْفٌ بِالْعِبَادِ",
+            "audio": "/api/audio/6/8/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "لَفِي ضَلَالٍ بَعِيْدٍ ۝",
+            "latin": "LAFII DHALAALIM BA'IIDIN",
+            "tts": "لَفِي ضَلَالٍ بَعِيْدٍ",
+            "audio": "/api/audio/6/8/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "لَنَسْفَعًا بِالنَّاصِيَةِ ۝",
+            "latin": "LANASFA'AM BINNAASHIYAH",
+            "tts": "لَنَسْفَعًا بِالنَّاصِيَةِ",
+            "audio": "/api/audio/6/8/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "مَا لِمِيَا ذَنْبِهِ لِلَّهِ ۝",
+            "latin": "MAA LIMIYAA DZAMBIHI LILLAHI",
+            "tts": "مَا لِمِيَا ذَنْبِهِ لِلَّهِ",
+            "audio": "/api/audio/6/8/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-09",
+      "jilid": 6,
+      "halaman": 9,
+      "judul_materi": "Latihan Terpadu Jilid 6 Halaman 9",
+      "instruksi": {
+        "teks_arab": "فَاصْبِرْ اِنَّ وَعْدَ اللهِ حَقٌّ وَّاسْتَغْفِرْ لِذَنْبِكَ ۝",
+        "latin": "",
+        "catatan_guru": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+        "tts": "فَاصْبِرْ اِنَّ وَعْدَ اللهِ حَقٌّ وَّاسْتَغْفِرْ لِذَنْبِكَ",
+        "audio_url": "/api/audio/6/9/intro.mp3"
+      },
+      "layout_kolom": 1,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "فَاصْبِرْ اِنَّ وَعْدَ اللهِ حَقٌّ وَّاسْتَغْفِرْ لِذَنْبِكَ ۝",
+            "latin": "FAASBIR INNA WA'DALLAAHI HAQQWASTAGHFIR LIDZANBIKA",
+            "tts": "فَاصْبِرْ اِنَّ وَعْدَ اللهِ حَقٌّ وَّاسْتَغْفِرْ لِذَنْبِكَ",
+            "audio": "/api/audio/6/9/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "وَسَبِّحْ بِحَمْدِ رَبِّكَ بِالْعَشِيِّ وَالْاِبْكَارِ ۝",
+            "latin": "WASABBIH BIHAMDI RABBIKA BIL'ASYIYYI WALIBKAARI",
+            "tts": "وَسَبِّحْ بِحَمْدِ رَبِّكَ بِالْعَشِيِّ وَالْاِبْكَارِ",
+            "audio": "/api/audio/6/9/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "فَمَنْ يَّهْدِيْهِ مِن بَعْدِ اللهِ اَفَلَا تَذَكَّرُوْنَ ۝",
+            "latin": "FAMAYYAHDIHI MIM BA'DILLAAHI AFALAA TADZAKKARUUNA",
+            "tts": "فَمَنْ يَّهْدِيْهِ مِن بَعْدِ اللهِ اَفَلَا تَذَكَّرُوْنَ",
+            "audio": "/api/audio/6/9/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَمَا لَهُم بِذٰلِكَ مِن عِلْمٍ اِنْ هُمْ اِلَّا يَظُنُّوْنَ ۝",
+            "latin": "WAMAA LAHUM BIDZAALIKA MIN 'ILMIN IN HUM ILLAA YAZHUNNUUNA",
+            "tts": "وَمَا لَهُم بِذٰلِكَ مِن عِلْمٍ اِنْ هُمْ اِلَّا يَظُنُّوْنَ",
+            "audio": "/api/audio/6/9/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَمَا جَعَلَ اَزْوَاجَكُمُ الَّٰٓئِيْ تُظٰهِرُوْنَ مِنْهُنَّ اُمَّهٰتِكُمْ ۝",
+            "latin": "WAMAA JA'ALA AZWAAJAKUMULLAA-II TUZHAAHIRUUNA MINHUNNA UMMAHAATIKUM",
+            "tts": "وَمَا جَعَلَ اَزْوَاجَكُمُ الَّٰٓئِيْ تُظٰهِرُوْنَ مِنْهُنَّ اُمَّهٰتِكُمْ",
+            "audio": "/api/audio/6/9/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "فِيْٓ اَدْنَى الْاَرْضِ وَهُمْ مِّنْۢ بَعْدِ غَلَبِهِمْ سَيَغْلِبُوْنَ ۝",
+            "latin": "FII ADNAAL ARDHI WAHUM MIM BA'DI GHALABIHIM SAYAGHLIBUUNA",
+            "tts": "فِيْٓ اَدْنَى الْاَرْضِ وَهُمْ مِّنْۢ بَعْدِ غَلَبِهِمْ سَيَغْلِبُوْنَ",
+            "audio": "/api/audio/6/9/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَمَنْ يُّضْلِلِ اللهُ فَمَا لَهٗ مِن وَّلِيٍّ مِّنْۢ بَعْدِهٖ ۝",
+            "latin": "WAMAYYUDHLILILLAAHU FAMAA LAHUU MIWWALIYYIM MIM BA'DIHI",
+            "tts": "وَمَنْ يُّضْلِلِ اللهُ فَمَا لَهٗ مِن وَّلِيٍّ مِّنْۢ بَعْدِهٖ",
+            "audio": "/api/audio/6/9/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "فَاِمْسَاكٌۢ بِمَعْرُوْفٍ اَوْ تَسْرِيْحٌۢ بِاِحْسَانٍ ۝",
+            "latin": "FAIMSAKUM BIMA'RUUFIN AU TASRIIHUM BI-IHSAANIN",
+            "tts": "فَاِمْسَاكٌۢ بِمَعْرُوْفٍ اَوْ تَسْرِيْحٌۢ بِاِحْسَانٍ",
+            "audio": "/api/audio/6/9/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-10",
+      "jilid": 6,
+      "halaman": 10,
+      "judul_materi": "Latihan Terpadu Jilid 6 Halaman 10",
+      "instruksi": {
+        "teks_arab": "اَوْزِعْنِيْ - وَهَيِّئْ لَنَا - قُرَّةَ اَعْيُنٍ",
+        "latin": "",
+        "catatan_guru": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+        "tts": "اَوْزِعْنِيْ ، وَهَيِّئْ لَنَا ، قُرَّةَ اَعْيُنٍ",
+        "audio_url": "/api/audio/6/10/intro.mp3"
+      },
+      "layout_kolom": 1,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "اَوْزِعْنِيْ - وَهَيِّئْ لَنَا - قُرَّةَ اَعْيُنٍ",
+            "latin": "AUZI'NII - WAHAYYI' LANAA - QURRATA A'YUNIN",
+            "tts": "اَوْزِعْنِيْ ، وَهَيِّئْ لَنَا ، قُرَّةَ اَعْيُنٍ",
+            "audio": "/api/audio/6/10/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "اَيِّ الْحِزْبَيْنِ - اَوْزَارَهُمْ - مَنَاسِكَكُمْ",
+            "latin": "AYYIL HIZBAINI - AUZAARAHUM - MANAASIKAKUM",
+            "tts": "اَيِّ الْحِزْبَيْنِ ، اَوْزَارَهُمْ ، مَنَاسِكَكُمْ",
+            "audio": "/api/audio/6/10/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "يُعْجِزُوْنَ - يَاْجُوْجَ - مَاْجُوْجَ",
+            "latin": "YU'JIZUUNA - YA'JUUJA - MA'JUUJA",
+            "tts": "يُعْجِزُوْنَ ، يَاْجُوْجَ ، مَاْجُوْجَ",
+            "audio": "/api/audio/6/10/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "الْاَفْئِدَةَ - اِلٰهُ هُوَ - الصَّلٰوةَ وَالزَّكٰوةَ",
+            "latin": "ALAF'IDATA - ILAAHU HUWA - ASSHALAATA WAZZAKAATA",
+            "tts": "الْاَفْئِدَةَ ، اِلٰهُ هُوَ ، الصَّلٰوةَ وَالزَّكٰوةَ",
+            "audio": "/api/audio/6/10/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "مِن مُّصَفًّى - فَلِلّٰهِ الْمَكْرُ - الْمُزَّمِّلُ",
+            "latin": "MIM MUSHAFFAN - FALILLAAHIL MAKRU - ALMUZZAMMILU",
+            "tts": "مِن مُّصَفًّى ، فَلِلّٰهِ الْمَكْرُ ، الْمُزَّمِّلُ",
+            "audio": "/api/audio/6/10/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "يُعْجِبُكَ - فَاْوُوٓا اِلَى الْكَهْفِ - وَالْمُنْخَنِقَةُ",
+            "latin": "YU'JIBUKA - FA'WUU ILAL KAHFI - WALMUNKHANIQATU",
+            "tts": "يُعْجِبُكَ ، فَاْوُوٓا اِلَى الْكَهْفِ ، وَالْمُنْخَنِقَةُ",
+            "audio": "/api/audio/6/10/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "يَسْتَنْبِطُوْنَهٗ - فِيْ بَحْرٍ لُّجِّيٍّ - لَا تُلْهِيْهِمْ",
+            "latin": "YASTANBITHUUNAHUU - FII BAHRIL LUJJIYYIN - LAA TULHIIHIM",
+            "tts": "يَسْتَنْبِطُوْنَهٗ ، فِيْ بَحْرٍ لُّجِّيٍّ ، لَا تُلْهِيْهِمْ",
+            "audio": "/api/audio/6/10/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "وَلَا اٰمِّيْنَ - شَنَاٰنُ قَوْمٍ - جَنَّةُ الْمَأْوٰى",
+            "latin": "WALAA AAMMIINA - SYANAANU QAUMIN - JANNATUL MA'WAA",
+            "tts": "وَلَا اٰمِّيْنَ ، شَنَاٰنُ قَوْمٍ ، جَنَّةُ الْمَأْوٰى",
+            "audio": "/api/audio/6/10/b8-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b9-k1",
+            "ar": "لِشَايْءٍ - لَا يَايْئَسْ - اِمَّا تَاْمَنَّهُ الْمُنٰفِقُوْنَ",
+            "latin": "LISYAAI-IN - LAA YAAYA-IS - IMMAA TA'MANNAHUL MUNAAFIQUUNA",
+            "tts": "لِشَايْءٍ ، لَا يَايْئَسْ ، اِمَّا تَاْمَنَّهُ الْمُنٰفِقُوْنَ",
+            "audio": "/api/audio/6/10/b9-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-11",
+      "jilid": 6,
+      "halaman": 11,
+      "judul_materi": "Dibaca samar-samar & dengung Bila bertemu dengan salah satu dari",
+      "instruksi": {
+        "teks_arab": "اَنتَ - وَاَنتُم تَتلُوْنَ",
+        "latin": "",
+        "catatan_guru": "Dibaca samar-samar & dengung Bila bertemu dengan salah satu dari 15 huruf di bawah ini",
+        "tts": "اَنتَ ، وَاَنتُم تَتلُوْنَ",
+        "audio_url": "/api/audio/6/11/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "اَنتَ - وَاَنتُم تَتلُوْنَ",
+            "latin": "ANTA - WA-ANTUM TATLUUNA",
+            "tts": "اَنتَ ، وَاَنتُم تَتلُوْنَ",
+            "audio": "/api/audio/6/11/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "مَن تَطَوَّعَ - اَن تَقُوْلُوْا - اَوَكُنتُم",
+            "latin": "MAN TATHOWWA'A - AN TAQUULUU - AWAKUNTUM",
+            "tts": "مَن تَطَوَّعَ ، اَن تَقُوْلُوْا ، اَوَكُنتُم",
+            "audio": "/api/audio/6/11/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "جَنَّتٍ تَجرِيْ مِن تَحتِهَا الْاَنْهٰرُ خٰلِدِيْنَ فِيْهَا ۝",
+            "latin": "JANNATIN TAJRII MIN TAHTIHAL-ANHAARU KHAALIDIINA FIIHAA",
+            "tts": "جَنَّتٍ تَجرِيْ مِن تَحتِهَا الْاَنْهٰرُ خٰلِدِيْنَ فِيْهَا",
+            "audio": "/api/audio/6/11/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "اِنَّا نَحْنُ نَزَّلْنَا الذِّكرَ وَاِنَّا لَهٗ لَحٰفِظُوْنَ ۝",
+            "latin": "INNAA NAHNU NAZZALNADZ-DZIKRO WA-INNAA LAHUU LAHAAFIZHUUNA",
+            "tts": "اِنَّا نَحْنُ نَزَّلْنَا الذِّكرَ وَاِنَّا لَهٗ لَحٰفِظُوْنَ",
+            "audio": "/api/audio/6/11/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "بِالْاُنثٰى - وَكُنتُم اَزوَاجًا ثَلٰثَةً ۝",
+            "latin": "BIL-UNTSAA - WAKUNTUM AZWAAJAN TSALAATSATAN",
+            "tts": "بِالْاُنثٰى ، وَكُنتُم اَزوَاجًا ثَلٰثَةً",
+            "audio": "/api/audio/6/11/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "خَلَقَ الذَّكَرَ وَالْاُنثٰى ۝",
+            "latin": "KHOLAQODZ-DZAKARO WAL-UNTSAA",
+            "tts": "خَلَقَ الذَّكَرَ وَالْاُنثٰى",
+            "audio": "/api/audio/6/11/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "مِثلَ حَظِّ الاُنثَيَينِ ۝",
+            "latin": "MITSLA HAZHZHIL-UNTSAYAINI",
+            "tts": "مِثلَ حَظِّ الاُنثَيَينِ",
+            "audio": "/api/audio/6/11/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "عَلَى الحِنثِ العَظِيمِ ۝",
+            "latin": "'ALAL-HINTSIL-'AZHIIMI",
+            "tts": "عَلَى الحِنثِ العَظِيمِ",
+            "audio": "/api/audio/6/11/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "وَرَيحَانٌ وَجَنَّتُ نَعِيمٍ ۝",
+            "latin": "WAROIHAANUWWAJANNATU NA'IIMIN",
+            "tts": "وَرَيحَانٌ وَجَنَّتُ نَعِيمٍ",
+            "audio": "/api/audio/6/11/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-12",
+      "jilid": 6,
+      "halaman": 12,
+      "judul_materi": "Latihan Terpadu Jilid 6 Halaman 12",
+      "instruksi": {
+        "teks_arab": "نُمَتِّعُهُم قَلِيلًا ثُمَّ نَضطَرُّهُم اِلٰى عَذَابٍ غَلِيظٍ ۝",
+        "latin": "",
+        "catatan_guru": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+        "tts": "نُمَتِّعُهُم قَلِيلًا ثُمَّ نَضطَرُّهُم اِلٰى عَذَابٍ غَلِيظٍ",
+        "audio_url": "/api/audio/6/12/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "نُمَتِّعُهُم قَلِيلًا ثُمَّ نَضطَرُّهُم اِلٰى عَذَابٍ غَلِيظٍ ۝",
+            "latin": "NUMATTI'UHUM QOLIILAN TSUMMA NADHTHORRUHUM ILAA 'ADZAABIN GHOLIIZHIN",
+            "tts": "نُمَتِّعُهُم قَلِيلًا ثُمَّ نَضطَرُّهُم اِلٰى عَذَابٍ غَلِيظٍ",
+            "audio": "/api/audio/6/12/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "مِن جُوعٍ - وَمَن جَآءَ - مُّوصٍ جَنَفًا",
+            "latin": "MIN JUU'IN - WAMAN JAAA-A - MUUSHIN JANAFAN",
+            "tts": "مِن جُوعٍ ، وَمَن جَآءَ ، مُّوصٍ جَنَفًا",
+            "audio": "/api/audio/6/12/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "التَّورٰةِ وَالاِنجِيلِ ۝",
+            "latin": "ATTAUROOTI WAL-INJIILI",
+            "tts": "التَّورٰةِ وَالاِنجِيلِ",
+            "audio": "/api/audio/6/12/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "اِنَّ الاَبرَارَ لَفِي نَعِيمٍ ۝",
+            "latin": "INNAL-ABROORO LAFII NA'IIMIN",
+            "tts": "اِنَّ الاَبرَارَ لَفِي نَعِيمٍ",
+            "audio": "/api/audio/6/12/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَتَرٰى كُلَّ اُمَّةٍ جَاثِيَةً ۝",
+            "latin": "WATAROO KULLA UMMATIN JAATSIYATAN",
+            "tts": "وَتَرٰى كُلَّ اُمَّةٍ جَاثِيَةً",
+            "audio": "/api/audio/6/12/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "كُلَّ اُمَّةٍ تُدعٰى اِلٰى كِتٰبِهَا ۝",
+            "latin": "KULLA UMMATIN TUD'AA ILAA KITAABIHAA",
+            "tts": "كُلَّ اُمَّةٍ تُدعٰى اِلٰى كِتٰبِهَا",
+            "audio": "/api/audio/6/12/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَنَادَينٰهُ مِن جَانِبِ الطُّورِ الاَيمَنِ وَقَرَّبنٰهُ نَجِيًّا ۝",
+            "latin": "WANAADAINAAHU MIN JAANIBITH-THUURIL-AIMANI WAQORROBNAAHU NAJIYYAN",
+            "tts": "وَنَادَينٰهُ مِن جَانِبِ الطُّورِ الاَيمَنِ وَقَرَّبنٰهُ نَجِيًّا",
+            "audio": "/api/audio/6/12/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "مِن دُونِهَا - عِندَ سِدرَةِ المُنتَهٰى ۝",
+            "latin": "MIN DUUNIHAA - 'INGDA SIDROTIL-MUNTAHAA",
+            "tts": "مِن دُونِهَا ، عِندَ سِدرَةِ المُنتَهٰى",
+            "audio": "/api/audio/6/12/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَفِي خَلقِهِم وَمَا يَبُثُّ مِن دَآبَّةٍ اٰيٰتٌ لِقَومٍ يُوقِنُونَ ۝",
+            "latin": "WAFII KHOLQIHIM WAMAA YABUTSSU MIN DAAABBATIN AAYAATULLIQOUMIYYUUQINUUNA",
+            "tts": "وَفِي خَلقِهِم وَمَا يَبُثُّ مِن دَآبَّةٍ اٰيٰتٌ لِقَومٍ يُوقِنُونَ",
+            "audio": "/api/audio/6/12/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "بَل لَهُم مَوعِدٌ لَن يَجِدُوْا مِن دُونِهِ مَوئِلًا ۝",
+            "latin": "BAL LAHUM MAU'IDUL LAYYAJIDUU MIN DUUNIHI MAU-ILAN",
+            "tts": "بَل لَهُم مَوعِدٌ لَن يَجِدُوْا مِن دُونِهِ مَوئِلًا",
+            "audio": "/api/audio/6/12/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-13",
+      "jilid": 6,
+      "halaman": 13,
+      "judul_materi": "Latihan Terpadu Jilid 6 Halaman 13",
+      "instruksi": {
+        "teks_arab": "وَمَا لِأَحَدٍ عِندَهُ مِن نِعْمَةٍ تُجْزَى ۝",
+        "latin": "",
+        "catatan_guru": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+        "tts": "وَمَا لِأَحَدٍ عِندَهُ مِن نِعْمَةٍ تُجْزَى",
+        "audio_url": "/api/audio/6/13/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَمَا لِأَحَدٍ عِندَهُ مِن نِعْمَةٍ تُجْزَى ۝",
+            "latin": "WAMAA LIAH'ADIN 'INDAHUU MIN NI'MATIN TUJZAA",
+            "tts": "وَمَا لِأَحَدٍ عِندَهُ مِن نِعْمَةٍ تُجْزَى",
+            "audio": "/api/audio/6/13/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "مِن ذُرِّيَّةٍ - عَن ذِي الْقَرْنَيْنِ ۝",
+            "latin": "MIN DZURRIYYATIN - 'AN DZIL QORNAINI",
+            "tts": "مِن ذُرِّيَّةٍ ، عَن ذِي الْقَرْنَيْنِ",
+            "audio": "/api/audio/6/13/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "يَتِيمًا ذَا مَقْرَبَةٍ ۝",
+            "latin": "YATIIMAN DZAA MAQROBATIN",
+            "tts": "يَتِيمًا ذَا مَقْرَبَةٍ",
+            "audio": "/api/audio/6/13/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "أَوْ مِسْكِينًا ذَا مَتْرَبَةٍ ۝",
+            "latin": "AU MISKINAN DZAA MATROBATIN",
+            "tts": "أَوْ مِسْكِينًا ذَا مَتْرَبَةٍ",
+            "audio": "/api/audio/6/13/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "أَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ ۝",
+            "latin": "AANDZARTAHUM AM LAM TUNDZIRHUM LAA YU'MINUUNA",
+            "tts": "أَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ",
+            "audio": "/api/audio/6/13/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَلَا تَقُولَنَّ لِشَيْءٍ إِنِّي فَاعِلٌ ذَلِكَ غَدًا ۝",
+            "latin": "WALAA TAQUULANNA LISYAI'IN INNII FAA'ILUN DZAALIKA GHODAN",
+            "tts": "وَلَا تَقُولَنَّ لِشَيْءٍ إِنِّي فَاعِلٌ ذَلِكَ غَدًا",
+            "audio": "/api/audio/6/13/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "أُنزِلَ - إِن زَلَّتُمْ - لَنَنزِعَنَّ",
+            "latin": "UNGZILA - IN ZALLALTUM - LANANZI'ANNA",
+            "tts": "أُنزِلَ ، إِن زَلَّتُمْ ، لَنَنزِعَنَّ",
+            "audio": "/api/audio/6/13/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "أَوْ يُلْقَى إِلَيْهِ كَنزٌ أَوْ تَكُونُ لَهُ جَنَّةٌ يَأْكُلُ مِنْهَا ۝",
+            "latin": "AU YULQOO ILAIHI KANZUN AU TAKUUNU LAHUU JANNATUN YA'KULU MINHAA",
+            "tts": "أَوْ يُلْقَى إِلَيْهِ كَنزٌ أَوْ تَكُونُ لَهُ جَنَّةٌ يَأْكُلُ مِنْهَا",
+            "audio": "/api/audio/6/13/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "تَنزِيلُ الْكِتَابِ مِنَ اللَّهِ الْعَزِيزِ الْحَكِيمِ ۝",
+            "latin": "TANZIILUL KITAABI MINALLAAHIL 'AZIIZIL H'AKIIMI",
+            "tts": "تَنزِيلُ الْكِتَابِ مِنَ اللَّهِ الْعَزِيزِ الْحَكِيمِ",
+            "audio": "/api/audio/6/13/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-14",
+      "jilid": 6,
+      "halaman": 14,
+      "judul_materi": "Latihan Terpadu Jilid 6 Halaman 14",
+      "instruksi": {
+        "teks_arab": "وَأَنزَلْنَا فِيهَا آيَاتٍ بَيِّنَاتٍ لَعَلَّكُمْ تَذَكَّرُونَ ۝",
+        "latin": "",
+        "catatan_guru": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+        "tts": "وَأَنزَلْنَا فِيهَا آيَاتٍ بَيِّنَاتٍ لَعَلَّكُمْ تَذَكَّرُونَ",
+        "audio_url": "/api/audio/6/14/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَأَنزَلْنَا فِيهَا آيَاتٍ بَيِّنَاتٍ لَعَلَّكُمْ تَذَكَّرُونَ ۝",
+            "latin": "WAANZALNAA FIIHAA AAYAATIN BAYYINAATIN LA'ALLAKUM TADZAKKARUUNA",
+            "tts": "وَأَنزَلْنَا فِيهَا آيَاتٍ بَيِّنَاتٍ لَعَلَّكُمْ تَذَكَّرُونَ",
+            "audio": "/api/audio/6/14/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "مِن آيَةٍ أَوْ نُنسِهَا - قَوْلًا سَدِيدًا ۝",
+            "latin": "MIN AAYATIN AU NUNSIHAA - QAULAN SADIIDAN",
+            "tts": "مِن آيَةٍ أَوْ نُنسِهَا ، قَوْلًا سَدِيدًا",
+            "audio": "/api/audio/6/14/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "خَمْسَةٌ سَادِسُهُمْ ۝",
+            "latin": "KHOMSATUN SAADISUHUM",
+            "tts": "خَمْسَةٌ سَادِسُهُمْ",
+            "audio": "/api/audio/6/14/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "قُتِلَ الْإِنسَانُ مَا أَكْفَرَهُ ۝",
+            "latin": "QUTILAL INSAANU MAA AKFARAHU",
+            "tts": "قُتِلَ الْإِنسَانُ مَا أَكْفَرَهُ",
+            "audio": "/api/audio/6/14/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "إِلَّا مَن أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ ۝",
+            "latin": "ILLAA MAN ATALLAAHA BIQOLBIN SALIIMIN",
+            "tts": "إِلَّا مَن أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ",
+            "audio": "/api/audio/6/14/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "لَا يَيْئَسُ مِن رَوْحِ اللَّهِ إِلَّا الْقَوْمُ الْكَافِرُونَ ۝",
+            "latin": "LAA YAI'ASU MIR RAUHILLAAHI ILLAL QOUMUL KAAFIRUUNA",
+            "tts": "لَا يَيْئَسُ مِن رَوْحِ اللَّهِ إِلَّا الْقَوْمُ الْكَافِرُونَ",
+            "audio": "/api/audio/6/14/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "مِن شَعَائِرِ - قُلْنَا إِذًا شَطَطًا ۝",
+            "latin": "MIN SYA'AA'IRI - QULNAA IDZAN SYATHATHAN",
+            "tts": "مِن شَعَائِرِ ، قُلْنَا إِذًا شَطَطًا",
+            "audio": "/api/audio/6/14/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَيُنشِئُ السَّحَابَ الثِّقَالَ ۝",
+            "latin": "WAYUNSYI'US SAH'AABATS TSIQAALA",
+            "tts": "وَيُنشِئُ السَّحَابَ الثِّقَالَ",
+            "audio": "/api/audio/6/14/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "ثُمَّ إِذَا شَاءَ أَنشَرَهُ ۝",
+            "latin": "TSUMMA IDZAA SYAA'A ANSYARAHU",
+            "tts": "ثُمَّ إِذَا شَاءَ أَنشَرَهُ",
+            "audio": "/api/audio/6/14/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "مِن شَرِّ مَا خَلَقَ ۝",
+            "latin": "MIN SYARRI MAA KHOLAQO",
+            "tts": "مِن شَرِّ مَا خَلَقَ",
+            "audio": "/api/audio/6/14/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝",
+            "latin": "WAMIN SYARRI GHOOSIQIN IDZAA WAQOBA",
+            "tts": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+            "audio": "/api/audio/6/14/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-15",
+      "jilid": 6,
+      "halaman": 15,
+      "judul_materi": "Latihan Terpadu Jilid 6 Halaman 15",
+      "instruksi": {
+        "teks_arab": "وَنُخْرِجُ لَهُ يَوْمَ الْقِيَمَةِ كِتَبًا يَلْقَهُ مَنْشُورًا ۝",
+        "latin": "",
+        "catatan_guru": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+        "tts": "وَنُخْرِجُ لَهُ يَوْمَ الْقِيَمَةِ كِتَبًا يَلْقَهُ مَنْشُورًا",
+        "audio_url": "/api/audio/6/15/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَنُخْرِجُ لَهُ يَوْمَ الْقِيَمَةِ كِتَبًا يَلْقَهُ مَنْشُورًا ۝",
+            "latin": "WANUKHRIJU LAHU YAUMAL QIYAAMATI KITAABAY YALQAAHU MANSYUURAA",
+            "tts": "وَنُخْرِجُ لَهُ يَوْمَ الْقِيَمَةِ كِتَبًا يَلْقَهُ مَنْشُورًا",
+            "audio": "/api/audio/6/15/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "مِن مَّاءٍ صَدِيدٍ - مِن صَلْصَلٍ مِّنْ آبَائِهِمْ ۝",
+            "latin": "MIMMAA'IN SHADIIDIN - MIN SHALSHALIM MIN AABAA'IHIM",
+            "tts": "مِن مَّاءٍ صَدِيدٍ ، مِن صَلْصَلٍ مِّنْ آبَائِهِمْ",
+            "audio": "/api/audio/6/15/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "يَوْمَ لَا يُغْنِي عَنْهُمْ كَيْدُهُمْ شَيْئًا وَلَا هُمْ يُنْصَرُونَ ۝",
+            "latin": "YAUMA LAA YUGHNII 'ANHUM KAIDUHUM SYAI'AN WALAA HUM YUNSHARUUNA",
+            "tts": "يَوْمَ لَا يُغْنِي عَنْهُمْ كَيْدُهُمْ شَيْئًا وَلَا هُمْ يُنْصَرُونَ",
+            "audio": "/api/audio/6/15/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "فَلْيَعْمَلْ عَمَلًا صَلِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِ أَحَدًا ۝",
+            "latin": "FALYA'MAL 'AMALAN SHAALIHAW WALAA YUSYRIK BI'IBAADATI RABBIHII AHADAA",
+            "tts": "فَلْيَعْمَلْ عَمَلًا صَلِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِ أَحَدًا",
+            "audio": "/api/audio/6/15/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "قَوْلٌ مَّعْرُوفٌ وَمَغْفِرَةٌ خَيْرٌ مِّن صَدَقَةٍ يَتْبَعُهَا أَذًى ۝",
+            "latin": "QAULUM MA'RUUFW WAMAGHFIRATUN KHAIRUM MIN SHADAQATIY YATBA'UHAA ADZAA",
+            "tts": "قَوْلٌ مَّعْرُوفٌ وَمَغْفِرَةٌ خَيْرٌ مِّن صَدَقَةٍ يَتْبَعُهَا أَذًى",
+            "audio": "/api/audio/6/15/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَطَلْحٍ مَّنْضُودٍ ۝",
+            "latin": "WATHALHIM MANDHUUDIN",
+            "tts": "وَطَلْحٍ مَّنْضُودٍ",
+            "audio": "/api/audio/6/15/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "لَّهُ ذُرِّيَّةً ضُعَفَاءُ ۝",
+            "latin": "LLAHU DZURRIYYATAN DHU'AAFAA'U",
+            "tts": "لَّهُ ذُرِّيَّةً ضُعَفَاءُ",
+            "audio": "/api/audio/6/15/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَكُلًّا ضَرَبْنَا لَهُ الْأَمْثَلَ وَكُلًّا تَبَّرْنَا تَتْبِيرًا ۝",
+            "latin": "WAKULLAN DHARABNAA LAHUL AMTSAALA WAKULLAN TABBARNAA TATBIIRAA",
+            "tts": "وَكُلًّا ضَرَبْنَا لَهُ الْأَمْثَلَ وَكُلًّا تَبَّرْنَا تَتْبِيرًا",
+            "audio": "/api/audio/6/15/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "وَقَالَ الظَّلِمُونَ إِن تَتَّبِعُونَ إِلَّا رَجُلًا مَّسْحُورًا ۝",
+            "latin": "WAQAALAZH ZHAALIMUUNA IN TATTABI'UUNA ILLAA RAJULAM MAS-HUURAA",
+            "tts": "وَقَالَ الظَّلِمُونَ إِن تَتَّبِعُونَ إِلَّا رَجُلًا مَّسْحُورًا",
+            "audio": "/api/audio/6/15/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-16",
+      "jilid": 6,
+      "halaman": 16,
+      "judul_materi": "Latihan Terpadu Jilid 6 Halaman 16",
+      "instruksi": {
+        "teks_arab": "وَمَن ضَلَّ فَقُلْ إِنَّمَا أَنَا مِنَ الْمُنْذِرِينَ ۝",
+        "latin": "",
+        "catatan_guru": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+        "tts": "وَمَن ضَلَّ فَقُلْ إِنَّمَا أَنَا مِنَ الْمُنْذِرِينَ",
+        "audio_url": "/api/audio/6/16/intro.mp3"
+      },
+      "layout_kolom": 1,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَمَن ضَلَّ فَقُلْ إِنَّمَا أَنَا مِنَ الْمُنْذِرِينَ ۝",
+            "latin": "WAMAN DHALLA FAQUL INNAMAA ANA MINAL MUNDZIRIINA",
+            "tts": "وَمَن ضَلَّ فَقُلْ إِنَّمَا أَنَا مِنَ الْمُنْذِرِينَ",
+            "audio": "/api/audio/6/16/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "فِدْيَةٌ طَعَامُ - حَلَالًا طَيِّبًا ۝",
+            "latin": "FIDYATUN THA'AAMU - HALALAN THAYYIBAA",
+            "tts": "فِدْيَةٌ طَعَامُ ، حَلَالًا طَيِّبًا",
+            "audio": "/api/audio/6/16/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَمَا يَنْطِقُ عَنِ الْهَوَى إِنْ هُوَ إِلَّا وَحْيٌ يُوحَى ۝",
+            "latin": "WAMAA YANTHIQU 'ANIL HAWAA IN HUWA ILLAA WAHYUY YUUHAA",
+            "tts": "وَمَا يَنْطِقُ عَنِ الْهَوَى إِنْ هُوَ إِلَّا وَحْيٌ يُوحَى",
+            "audio": "/api/audio/6/16/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَمِنَ الَّيْلِ فَاسْجُدْ لَهُ وَسَبِّحْهُ لَيْلًا طَوِيلًا ۝",
+            "latin": "WAMINAL LAILI FASJUD LAHU WASABBIHHU LAILAN THAWIILAA",
+            "tts": "وَمِنَ الَّيْلِ فَاسْجُدْ لَهُ وَسَبِّحْهُ لَيْلًا طَوِيلًا",
+            "audio": "/api/audio/6/16/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَوَقَعَ الْقَوْلُ عَلَيْهِمْ بِمَا ظَلَمُوا فَهُمْ لَا يَنْطِقُونَ ۝",
+            "latin": "WAWAQA'AL QAULU 'ALAIHIM BIMAA ZHALAMUU FAHUM LAA YANTHIQUUNA",
+            "tts": "وَوَقَعَ الْقَوْلُ عَلَيْهِمْ بِمَا ظَلَمُوا فَهُمْ لَا يَنْطِقُونَ",
+            "audio": "/api/audio/6/16/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "هُمْ يَنْظُرُونَ - عَلَى الْأَرَائِكِ يَنْظُرُونَ ۝",
+            "latin": "HUM YANZHURUUNA - 'ALAL ARAA'IKI YANZHURUUNA",
+            "tts": "هُمْ يَنْظُرُونَ ، عَلَى الْأَرَائِكِ يَنْظُرُونَ",
+            "audio": "/api/audio/6/16/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "إِلَّا مِرَاءً ظَهِرًا وَلَا تَسْتَفْتِ فِيهِمْ مِنْهُمْ أَحَدًا ۝",
+            "latin": "ILLAA MIRAA'AN ZHAHIRAA WALAA TASTAFTI FIIHIM MINHUM AHADAA",
+            "tts": "إِلَّا مِرَاءً ظَهِرًا وَلَا تَسْتَفْتِ فِيهِمْ مِنْهُمْ أَحَدًا",
+            "audio": "/api/audio/6/16/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "قَالَ سَنَنْظُرُ أَصَدَقْتَ أَمْ كُنْتَ مِنَ الْكَاذِبِينَ ۝",
+            "latin": "QAALA SANANZHURU ASHADAQTA AM KUNTA MINAL KAADZIBIINA",
+            "tts": "قَالَ سَنَنْظُرُ أَصَدَقْتَ أَمْ كُنْتَ مِنَ الْكَاذِبِينَ",
+            "audio": "/api/audio/6/16/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-17",
+      "jilid": 6,
+      "halaman": 17,
+      "judul_materi": "Latihan Terpadu Jilid 6 Halaman 17",
+      "instruksi": {
+        "teks_arab": "فِ - وَأَنْفِقُوا خَيْرًا لِأَنْفُسِكُمْ - فَتَنْفَعُهُ الذِّكْرَى",
+        "latin": "",
+        "catatan_guru": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+        "tts": "فِ ، وَأَنْفِقُوا خَيْرًا لِأَنْفُسِكُمْ ، فَتَنْفَعُهُ الذِّكْرَى",
+        "audio_url": "/api/audio/6/17/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "فِ - وَأَنْفِقُوا خَيْرًا لِأَنْفُسِكُمْ - فَتَنْفَعُهُ الذِّكْرَى",
+            "latin": "FI - WA'ANFIQUU KHOIRON LI'ANFUSIKUM - FATANFA'UHU ADZDZIKROO",
+            "tts": "فِ ، وَأَنْفِقُوا خَيْرًا لِأَنْفُسِكُمْ ، فَتَنْفَعُهُ الذِّكْرَى",
+            "audio": "/api/audio/6/17/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "إِذَا السَّمَاءُ انفَطَرَتْ ۝",
+            "latin": "'IDZAA ASSAMAA'U INFATHOROT",
+            "tts": "إِذَا السَّمَاءُ انفَطَرَتْ",
+            "audio": "/api/audio/6/17/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "وَإِذَا الْكَوَاكِبُ انتَثَرَتْ ۝",
+            "latin": "WA'IDZAA ALKAWAAKIBU INTATSAROT",
+            "tts": "وَإِذَا الْكَوَاكِبُ انتَثَرَتْ",
+            "audio": "/api/audio/6/17/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "يَا رَبِّ إِنَّ قَوْمِي اتَّخَذُوا هَذَا الْقُرْآنَ مَهْجُورًا ۝",
+            "latin": "YAA ROBBI 'INNA QOUMII ATTAKHODZUU HAADZAA ALQUR'AANA MAHJUURON",
+            "tts": "يَا رَبِّ إِنَّ قَوْمِي اتَّخَذُوا هَذَا الْقُرْآنَ مَهْجُورًا",
+            "audio": "/api/audio/6/17/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "إِنَّا رَادُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ الْمُرْسَلِينَ ۝",
+            "latin": "'INNAA ROODDUUHU 'ILAIKI WAJAA'ILUUHU MINALMURSALIIN",
+            "tts": "إِنَّا رَادُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ الْمُرْسَلِينَ",
+            "audio": "/api/audio/6/17/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "قِ - مِن قَبْلِكُمْ - بِأَيِّ ذَنبٍ قُتِلَتْ ۝",
+            "latin": "QI - MIN QOBLIKUM - BI'AYYI DZANBIN QUTILAT",
+            "tts": "قِ ، مِن قَبْلِكُمْ ، بِأَيِّ ذَنبٍ قُتِلَتْ",
+            "audio": "/api/audio/6/17/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "يُوفُونَ بِعَهْدِ اللَّهِ وَلَا يَنقُضُونَ الْمِيثَاقَ ۝",
+            "latin": "YUUFUUNA BI'AHDI ALLAAHI WALAA YANQUDHUUNALMIITSAAQO",
+            "tts": "يُوفُونَ بِعَهْدِ اللَّهِ وَلَا يَنقُضُونَ الْمِيثَاقَ",
+            "audio": "/api/audio/6/17/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَالْجَانَّ خَلَقْنَهُ مِن قَبْلُ مِن نَارِ السَّمُومِ ۝",
+            "latin": "WALJAANNA KHOLAQNAHU MIN QOBLU MIN NAARISSAMUUM",
+            "tts": "وَالْجَانَّ خَلَقْنَهُ مِن قَبْلُ مِن نَارِ السَّمُومِ",
+            "audio": "/api/audio/6/17/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "بَلْ كَذَّبُوا بِالْحَقِّ لَمَّا جَاءَهُمْ فَهُمْ فِي أَمْرٍ مَرِيجٍ ۝",
+            "latin": "BAL KADZDZABUU BILHAQQI LAMMAA JAA'AHUM FAHUM FII 'AMRIM MARIJJ",
+            "tts": "بَلْ كَذَّبُوا بِالْحَقِّ لَمَّا جَاءَهُمْ فَهُمْ فِي أَمْرٍ مَرِيجٍ",
+            "audio": "/api/audio/6/17/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-18",
+      "jilid": 6,
+      "halaman": 18,
+      "judul_materi": "Latihan Terpadu Jilid 6 Halaman 18",
+      "instruksi": {
+        "teks_arab": "كَ - فَمَن كَانَ - خَيْرًا كَثِيرًا",
+        "latin": "",
+        "catatan_guru": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+        "tts": "كَ ، فَمَن كَانَ ، خَيْرًا كَثِيرًا",
+        "audio_url": "/api/audio/6/18/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "كَ - فَمَن كَانَ - خَيْرًا كَثِيرًا",
+            "latin": "KA - FAMAN KAANA - KHOIRON KATSIIRON",
+            "tts": "كَ ، فَمَن كَانَ ، خَيْرًا كَثِيرًا",
+            "audio": "/api/audio/6/18/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "وَفَاكِهَةٍ كَثِيرَةٍ ۝",
+            "latin": "WAFAAKIHATIN KATSIIROTIN",
+            "tts": "وَفَاكِهَةٍ كَثِيرَةٍ",
+            "audio": "/api/audio/6/18/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "وَلَتَعْلُنَّ عُلُوًّا كَبِيرًا ۝",
+            "latin": "WALATA'LUNNA 'ULUWWAN KABIIRON",
+            "tts": "وَلَتَعْلُنَّ عُلُوًّا كَبِيرًا",
+            "audio": "/api/audio/6/18/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "إِنَّا مَكَّنَّا لَهُ فِي الْأَرْضِ وَآتَيْنَهُ مِن كُلِّ شَيْءٍ سَبَبًا ۝",
+            "latin": "'INNAA MAKKANNAA LAHU FII AL'ARDHI WA'AATAINAAHU MIN KULLI SYAI'IN SABABAN",
+            "tts": "إِنَّا مَكَّنَّا لَهُ فِي الْأَرْضِ وَآتَيْنَهُ مِن كُلِّ شَيْءٍ سَبَبًا",
+            "audio": "/api/audio/6/18/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "يَا أَيُّهَا الْمَلَأُ إِنِّي أُلْقِيَ إِلَيَّ كِتَابٌ كَرِيمٌ ۝",
+            "latin": "YAA 'AYYUHALMALA'U 'INNII 'ULQIYA 'ILAYYA KITAABUN KARIIM",
+            "tts": "يَا أَيُّهَا الْمَلَأُ إِنِّي أُلْقِيَ إِلَيَّ كِتَابٌ كَرِيمٌ",
+            "audio": "/api/audio/6/18/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "إِذَا جَعَلَهُ نَارًا قَالَ آتُونِي أُفْرِغْ عَلَيْهِ قِطْرًا ۝",
+            "latin": "'IDZAA JA'ALAHU NAARON QOOLA AATUUNII 'UFRIGH 'ALAIHI QITHRON",
+            "tts": "إِذَا جَعَلَهُ نَارًا قَالَ آتُونِي أُفْرِغْ عَلَيْهِ قِطْرًا",
+            "audio": "/api/audio/6/18/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "إِن كَانَتْ إِلَّا صَيْحَةً وَاحِدَةً فَإِذَا هُمْ خَامِدُونَ ۝",
+            "latin": "'IN KAANAT 'ILLAA SHOIHATAN WAAHIDATAN FA'IDZAA HUM KHOOMIDUUN",
+            "tts": "إِن كَانَتْ إِلَّا صَيْحَةً وَاحِدَةً فَإِذَا هُمْ خَامِدُونَ",
+            "audio": "/api/audio/6/18/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "يَوْمَ يَرَوْنَهَا لَمْ يَلْبَثُوا إِلَّا عَشِيَّةً أَوْ ضُحَهَا ۝",
+            "latin": "YAWMA YAROWNAHAA LAM YALBATSUU 'ILLAA 'ASYIYYATAN AW DHUHAAHAA",
+            "tts": "يَوْمَ يَرَوْنَهَا لَمْ يَلْبَثُوا إِلَّا عَشِيَّةً أَوْ ضُحَهَا",
+            "audio": "/api/audio/6/18/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "فَإِنَّ لَهُ مَعِيشَةً ضَنكًا وَنَحْشُرُهُ يَوْمَ الْقِيَمَةِ أَعْمَى ۝",
+            "latin": "FA'INNA LAHU MA'IISYATAN DHONKAN WANAHSHURUHU YAWMA ALQIYAAMATI A'MAA",
+            "tts": "فَإِنَّ لَهُ مَعِيشَةً ضَنكًا وَنَحْشُرُهُ يَوْمَ الْقِيَمَةِ أَعْمَى",
+            "audio": "/api/audio/6/18/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-19",
+      "jilid": 6,
+      "halaman": 19,
+      "judul_materi": "Harus waqaf | Boleh waqaf boleh terus | Berhenti lebih utama | B",
+      "instruksi": {
+        "teks_arab": "فَتَوَلَّ عَنْهُمْ يَوْمَ يَدْعُ الدَّاعِ اِلَى شَيْئٍ نُّكُرٍ ۝",
+        "latin": "",
+        "catatan_guru": "Harus waqaf | Boleh waqaf boleh terus | Berhenti lebih utama | Bukan tempat waqaf utama terus | Boleh waqaf disalah satu tanda tsb. | Dibaca terus lebih utama",
+        "tts": "فَتَوَلَّ عَنْهُمْ يَوْمَ يَدْعُ الدَّاعِ اِلَى شَيْئٍ نُّكُرٍ",
+        "audio_url": "/api/audio/6/19/intro.mp3"
+      },
+      "layout_kolom": 1,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "فَتَوَلَّ عَنْهُمْ يَوْمَ يَدْعُ الدَّاعِ اِلَى شَيْئٍ نُّكُرٍ ۝",
+            "latin": "FATAWALLA 'ANHUM YAUMA YAD'U ADDAA'I ILAA SYAI'INNUKURIN",
+            "tts": "فَتَوَلَّ عَنْهُمْ يَوْمَ يَدْعُ الدَّاعِ اِلَى شَيْئٍ نُّكُرٍ",
+            "audio": "/api/audio/6/19/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "وَإِنَّ رَبَّكَ هُوَ يَحْشُرُهُمْ إِنَّهُ حَكِيْمٌ عَلِيْمٌ ۝",
+            "latin": "WAINNA RABBAKA HUWA YAHSYURUHUM INNAHU HAKIIMUN 'ALIIMUN",
+            "tts": "وَإِنَّ رَبَّكَ هُوَ يَحْشُرُهُمْ إِنَّهُ حَكِيْمٌ عَلِيْمٌ",
+            "audio": "/api/audio/6/19/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "اَفَمَن يَخْلُقُ كَمَن لَّا يَخْلُقُ اَفَلَا تَذَكَّرُوْنَ ۝",
+            "latin": "AFAMAN YAKHLUQU KAMAN LLAA YAKHLUQU AFALAA TADZAKKARUUNA",
+            "tts": "اَفَمَن يَخْلُقُ كَمَن لَّا يَخْلُقُ اَفَلَا تَذَكَّرُوْنَ",
+            "audio": "/api/audio/6/19/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "اِلَّا اُمْرَاَتَهُ قَدَّرْنَا اِنَّهَا لَمِنَ الْغَابِرِيْنَ ۝",
+            "latin": "ILLAA UMRAATAHU QADDARNAA INNAHAA LAMINA ALGHAABIRIINA",
+            "tts": "اِلَّا اُمْرَاَتَهُ قَدَّرْنَا اِنَّهَا لَمِنَ الْغَابِرِيْنَ",
+            "audio": "/api/audio/6/19/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "ذَالِكَ الْكِتَابُ لَا رَيْبَ فِيْهِ هُدَى لِلْمُتَّقِيْنَ ۝",
+            "latin": "DZAALIKA ALKITAABU LAA RAIBA FIIHI HUDAA LILMUTTAQIINA",
+            "tts": "ذَالِكَ الْكِتَابُ لَا رَيْبَ فِيْهِ هُدَى لِلْمُتَّقِيْنَ",
+            "audio": "/api/audio/6/19/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَاتْرُكِ الْبَحْرَ رَهْوًا إِنَّهُمْ جُنْدٌ مُّغْرَقُوْنَ ۝",
+            "latin": "WAATRUKI ALBAHRA RAHWAN INNAHUM JUNDUN MMUGHRAQUUNA",
+            "tts": "وَاتْرُكِ الْبَحْرَ رَهْوًا إِنَّهُمْ جُنْدٌ مُّغْرَقُوْنَ",
+            "audio": "/api/audio/6/19/b6-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-20",
+      "jilid": 6,
+      "halaman": 20,
+      "judul_materi": "Latihan Terpadu Jilid 6 Halaman 20",
+      "instruksi": {
+        "teks_arab": "الَّذِيْنَ تَتَوَفَّاهُمُ الْمَلَائِكَةُ طَيِّبِيْنَ يَقُوْلُوْنَ سَلَامٌ ۝",
+        "latin": "",
+        "catatan_guru": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+        "tts": "الَّذِيْنَ تَتَوَفَّاهُمُ الْمَلَائِكَةُ طَيِّبِيْنَ يَقُوْلُوْنَ سَلَامٌ",
+        "audio_url": "/api/audio/6/20/intro.mp3"
+      },
+      "layout_kolom": 1,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "الَّذِيْنَ تَتَوَفَّاهُمُ الْمَلَائِكَةُ طَيِّبِيْنَ يَقُوْلُوْنَ سَلَامٌ ۝",
+            "latin": "ALLADZIINA TATAWAFFAAHUMU ALMALAA'IKATU THAYYIBIINA YAQUULUUNA SALAAMUN",
+            "tts": "الَّذِيْنَ تَتَوَفَّاهُمُ الْمَلَائِكَةُ طَيِّبِيْنَ يَقُوْلُوْنَ سَلَامٌ",
+            "audio": "/api/audio/6/20/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "مَتَاعٌ قَلِيْلٌ ثُمَّ مَأْوَاهُمْ جَهَنَّمُ وَبِئْسَ الْمِهَادُ ۝",
+            "latin": "MATAA'UN QALIILUN TSUMMA MA'WAAHUM JAHANNAMU WABI'SA ALMIHAADU",
+            "tts": "مَتَاعٌ قَلِيْلٌ ثُمَّ مَأْوَاهُمْ جَهَنَّمُ وَبِئْسَ الْمِهَادُ",
+            "audio": "/api/audio/6/20/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "قَالَ اَنْتُمْ شُرَكَاؤُنَا وَاللهُ اَعْلَمُ بِمَا تَصِفُوْنَ ۝",
+            "latin": "QAALA ANTUM SYURAKAA'UNAA WALLAHU A'LAMU BIMAA TASIFUUNA",
+            "tts": "قَالَ اَنْتُمْ شُرَكَاؤُنَا وَاللهُ اَعْلَمُ بِمَا تَصِفُوْنَ",
+            "audio": "/api/audio/6/20/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "اِنَّ وَعْدَ اللهِ حَقٌّ فَلَا تَغُرَّنَّكُمُ الْحَيَاةُ الدُّنْيَا ۝",
+            "latin": "INNA WA'DA ALLAHI HAQQUN FALAA TAGHURRANNAKUMU ALHAYAATU ADDUNYAA",
+            "tts": "اِنَّ وَعْدَ اللهِ حَقٌّ فَلَا تَغُرَّنَّكُمُ الْحَيَاةُ الدُّنْيَا",
+            "audio": "/api/audio/6/20/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَمَن يَبْتَغِ غَيْرَ الْاِسْلَامِ دِيْنًا فَلَن يُقْبَلَ مِنْهُ ۝",
+            "latin": "WAMAN YYABTAGHI GHAIRA ALISLAAMI DIINAN FALAN YYUQBALA MINHU",
+            "tts": "وَمَن يَبْتَغِ غَيْرَ الْاِسْلَامِ دِيْنًا فَلَن يُقْبَلَ مِنْهُ",
+            "audio": "/api/audio/6/20/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "حَتَّى اِذَا سَاوَى بَيْنَ الصَّدَفَيْنِ قَالَ انْفُخُوْا ۝",
+            "latin": "HATTAA IDZAA SAAWAA BAINA ASSADAFAINI QAALA UNFUKHUU",
+            "tts": "حَتَّى اِذَا سَاوَى بَيْنَ الصَّدَفَيْنِ قَالَ انْفُخُوْا",
+            "audio": "/api/audio/6/20/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "اِن يَمْسَسْكُمْ قَرْحٌ فَقَدْ مَسَّ الْقَوْمَ قَرْحٌ مِثْلُهُ ۝",
+            "latin": "IN YYAMSASKUM QARHUN FAQAD MASSA ALQAWMA QARHUN MITSLUHU",
+            "tts": "اِن يَمْسَسْكُمْ قَرْحٌ فَقَدْ مَسَّ الْقَوْمَ قَرْحٌ مِثْلُهُ",
+            "audio": "/api/audio/6/20/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "اللهُ اَعْلَمُ بِمَا لَبِثُوْا لَهُ غَيْبُ السَّمَاوَاتِ وَالْاَرْضِ ۝",
+            "latin": "ALLAHU A'LAMU BIMAA LABITSUU LAHU GHAIBU ASSAMAAWAATI WALARDHI",
+            "tts": "اللهُ اَعْلَمُ بِمَا لَبِثُوْا لَهُ غَيْبُ السَّمَاوَاتِ وَالْاَرْضِ",
+            "audio": "/api/audio/6/20/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-21",
+      "jilid": 6,
+      "halaman": 21,
+      "judul_materi": "Cara mewaqafkannya adalah suara \"hun\" ditekan dan",
+      "instruksi": {
+        "teks_arab": "هُنَّ لِبَاسٌ لَكُمْ وَأَنتُمْ لِبَاسٌ لَهُنَّ عَلِمَ اللَّهُ أَنَّكُمْ",
+        "latin": "",
+        "catatan_guru": "Cara mewaqafkannya adalah suara \"hun\" ditekan dan ... ditahan 2 harakat",
+        "tts": "هُنَّ لِبَاسٌ لَكُمْ وَأَنتُمْ لِبَاسٌ لَهُنَّ عَلِمَ اللَّهُ أَنَّكُمْ",
+        "audio_url": "/api/audio/6/21/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "هُنَّ لِبَاسٌ لَكُمْ وَأَنتُمْ لِبَاسٌ لَهُنَّ عَلِمَ اللَّهُ أَنَّكُمْ",
+            "latin": "HUNNA LIBAASUN LAKUM WA 'ANTUM LIBAASUN LAHUNNA 'ALIMALLAAHU 'ANNAKUM",
+            "tts": "هُنَّ لِبَاسٌ لَكُمْ وَأَنتُمْ لِبَاسٌ لَهُنَّ عَلِمَ اللَّهُ أَنَّكُمْ",
+            "audio": "/api/audio/6/21/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "كُنتُمْ تَخْتَانُونَ أَنفُسَكُمْ ۝",
+            "latin": "KUNTUM TAKHTAANUUNA ANFUSAKUM",
+            "tts": "كُنتُمْ تَخْتَانُونَ أَنفُسَكُمْ",
+            "audio": "/api/audio/6/21/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "فَإِن لَمْ يُصِبْهَا وَابِلٌ فَطَلٌّ ۝",
+            "latin": "FA 'IN LAM YUSHIBHAA WAABILUN FATHALLUN",
+            "tts": "فَإِن لَمْ يُصِبْهَا وَابِلٌ فَطَلٌّ",
+            "audio": "/api/audio/6/21/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "كَمَا يَقُومُ الَّذِي يَتَخَبَّطُهُ الشَّيْطَانُ مِنَ الْمَسِّ ۝",
+            "latin": "KAMAA YAQUUMU ALLADZII YATAKHABBATHUHU ASY SYAITHANU MINA ALMASSI",
+            "tts": "كَمَا يَقُومُ الَّذِي يَتَخَبَّطُهُ الشَّيْطَانُ مِنَ الْمَسِّ",
+            "audio": "/api/audio/6/21/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَمَا لَهُمْ بِهِ مِن عِلْمٍ إِن يَتَّبِعُونَ إِلَّا الظَّنَّ ۝",
+            "latin": "WAMAA LAHUM BIHI MIN 'ILMIN 'IN YYATTABI'UUNA 'ILLAA AZHZHANNA",
+            "tts": "وَمَا لَهُمْ بِهِ مِن عِلْمٍ إِن يَتَّبِعُونَ إِلَّا الظَّنَّ",
+            "audio": "/api/audio/6/21/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "فَقَالَ أَنبِئُونِي بِأَسْمَاءِ هَؤُلَاءِ إِن كُنتُمْ صَادِقِينَ ۝",
+            "latin": "FAQAALA 'ANBI'UUNII BI'ASMAA'I HAA'ULAA'I 'IN KUNTUM SHAADIQIINA",
+            "tts": "فَقَالَ أَنبِئُونِي بِأَسْمَاءِ هَؤُلَاءِ إِن كُنتُمْ صَادِقِينَ",
+            "audio": "/api/audio/6/21/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "قُلِ اللَّهُمَّ مَالِكَ الْمُلْكِ تُؤْتِي الْمُلْكَ مَن تَشَاءُ ۝",
+            "latin": "QULI ALLAAHUMMA MAALIKA ALMULKI TU'TII ALMULKA MAN TASYAA'U",
+            "tts": "قُلِ اللَّهُمَّ مَالِكَ الْمُلْكِ تُؤْتِي الْمُلْكَ مَن تَشَاءُ",
+            "audio": "/api/audio/6/21/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "إِذَا قَضَى أَمْرًا فَإِنَّمَا يَقُولُ لَهُ كُن فَيَكُونُ ۝",
+            "latin": "'IDZAA QADHAA 'AMRAN FA'INNAMAA YAQUULU LAHU KUN FAYAKUUNU",
+            "tts": "إِذَا قَضَى أَمْرًا فَإِنَّمَا يَقُولُ لَهُ كُن فَيَكُونُ",
+            "audio": "/api/audio/6/21/b7-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-22",
+      "jilid": 6,
+      "halaman": 22,
+      "judul_materi": "Bila waqaf, \"an\" dibaca \"aa",
+      "instruksi": {
+        "teks_arab": "وَبَثَّ مِنهُمَا رِجَالًا كَثِيرًا وَنِسَاءً ۝",
+        "latin": "",
+        "catatan_guru": "Bila waqaf, \"an\" dibaca \"aa..\" (panjang 2 harakat)",
+        "tts": "وَبَثَّ مِنهُمَا رِجَالًا كَثِيرًا وَنِسَاءً",
+        "audio_url": "/api/audio/6/22/intro.mp3"
+      },
+      "layout_kolom": 1,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَبَثَّ مِنهُمَا رِجَالًا كَثِيرًا وَنِسَاءً ۝",
+            "latin": "WABATSTSA MINHUMAA RIJAALAN KATSIIRAN WANISAA'AN",
+            "tts": "وَبَثَّ مِنهُمَا رِجَالًا كَثِيرًا وَنِسَاءً",
+            "audio": "/api/audio/6/22/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "الَّذِي يَنعِقُ بِمَا لَا يَسمَعُ إِلَّا دُعَاءً وَنِدَاءً ۝",
+            "latin": "ALLADZII YAN'IQU BIMAA LAA YASMA'U 'ILLAA DU'AA'AN WANIDAA'AN",
+            "tts": "الَّذِي يَنعِقُ بِمَا لَا يَسمَعُ إِلَّا دُعَاءً وَنِدَاءً",
+            "audio": "/api/audio/6/22/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "قُلْ مَن رَّبُّ السَّمَاوَاتِ وَالْأَرْضِ قُلِ اللَّهُ ۝",
+            "latin": "QUL MAN RABBUS SAMAAWAATI WAL'ARDHI QULI ALLAAHU",
+            "tts": "قُلْ مَن رَّبُّ السَّمَاوَاتِ وَالْأَرْضِ قُلِ اللَّهُ",
+            "audio": "/api/audio/6/22/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَإِذْ قَالَ رَبُّكَ لِلْمَلَائِكَةِ إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً",
+            "latin": "WA'IDZ QAALA RABBUKA LILMALAA'IKATI 'INNII JAA'ILUN FII AL'ARDHI KHALIIFATAN",
+            "tts": "وَإِذْ قَالَ رَبُّكَ لِلْمَلَائِكَةِ إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً",
+            "audio": "/api/audio/6/22/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "فَمَنِ اضْطُرَّ غَيْرَ بَاغٍ وَلَا عَادٍ فَلَا إِثْمَ عَلَيْهِ ۝",
+            "latin": "FAMANI IDHTHURRA GHAIRA BAAGHIN WALAA 'AADIN FALAA 'ITSMA 'ALAIHI",
+            "tts": "فَمَنِ اضْطُرَّ غَيْرَ بَاغٍ وَلَا عَادٍ فَلَا إِثْمَ عَلَيْهِ",
+            "audio": "/api/audio/6/22/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "إِنَّا مَكَّنَّا لَهُ فِي الْأَرْضِ وَآتَيْنَاهُ مِن كُلِّ شَيْءٍ سَبَبًا ۝",
+            "latin": "'INNAA MAKKANNAA LAHUU FII AL'ARDHI WA'AATAINAAHU MIN KULLI SYAI'IN SABABAN",
+            "tts": "إِنَّا مَكَّنَّا لَهُ فِي الْأَرْضِ وَآتَيْنَاهُ مِن كُلِّ شَيْءٍ سَبَبًا",
+            "audio": "/api/audio/6/22/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "الَّذِي جَعَلَ لَكُمُ الْأَرْضَ فِرَاشًا وَالسَّمَاءَ بِنَاءً ۝",
+            "latin": "ALLADZII JA'ALA LAKUMU AL'ARDHA FIRAASYAN WASSAMAA'A BINAA'AN",
+            "tts": "الَّذِي جَعَلَ لَكُمُ الْأَرْضَ فِرَاشًا وَالسَّمَاءَ بِنَاءً",
+            "audio": "/api/audio/6/22/b7-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-23",
+      "jilid": 6,
+      "halaman": 23,
+      "judul_materi": "Bila waqaf, suara \"fat\" ditekan dan diikuti bunyi ح dengan suara",
+      "instruksi": {
+        "teks_arab": "وَالفَجرِ ۝ وَلَيَالٍ عَشرٍ ۝ وَالشَّفعِ وَالوَترِ ۝",
+        "latin": "",
+        "catatan_guru": "Bila waqaf, suara \"fat\" ditekan dan diikuti bunyi ح dengan suara rendah.",
+        "tts": "وَالفَجرِ وَلَيَالٍ عَشرٍ وَالشَّفعِ وَالوَترِ",
+        "audio_url": "/api/audio/6/23/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَالفَجرِ ۝ وَلَيَالٍ عَشرٍ ۝ وَالشَّفعِ وَالوَترِ ۝",
+            "latin": "WALFAJRI  WALAYAALIN 'ASYRIN  WASY SYAF'I WALWATRI",
+            "tts": "وَالفَجرِ وَلَيَالٍ عَشرٍ وَالشَّفعِ وَالوَترِ",
+            "audio": "/api/audio/6/23/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "فَسَبِّح بِحَمدِ رَبِّكَ وَاستَغفِرهُ إِنَّهُ كَانَ تَوَّابًا ۝",
+            "latin": "FASABBIH BIHAMDI ROBBIKA WASTAGHFIRHU INNAHU KAANA TAWWABAN",
+            "tts": "فَسَبِّح بِحَمدِ رَبِّكَ وَاستَغفِرهُ إِنَّهُ كَانَ تَوَّابًا",
+            "audio": "/api/audio/6/23/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "تَكُونُ السَّمَاءُ كَالمُهلِ ۝",
+            "latin": "TAKUUNU ASSAMAA'U KALMUHLI",
+            "tts": "تَكُونُ السَّمَاءُ كَالمُهلِ",
+            "audio": "/api/audio/6/23/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَتَكُونُ الجِبَالُ كَالعِهنِ ۝",
+            "latin": "WATAKUUNU ALJIBAALU KAL'IHNI",
+            "tts": "وَتَكُونُ الجِبَالُ كَالعِهنِ",
+            "audio": "/api/audio/6/23/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَالصَّابِرِينَ فِي البَأسَاءِ وَالضَّرَّاءِ وَحِينَ البَأسِ ۝",
+            "latin": "WASH SHOBIRIINA FIILBA'SAA'I WADH DHORROO'I WAHIINALBA'SI",
+            "tts": "وَالصَّابِرِينَ فِي البَأسَاءِ وَالضَّرَّاءِ وَحِينَ البَأسِ",
+            "audio": "/api/audio/6/23/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "أَوَلَم يَرَو إِلَى الطَّيرِ فَوقَهُم صَافَّاتٍ وَيَقبِضنَ ۝",
+            "latin": "AWALAM YAROU ILATH THOIRI FAUQOHUM SHOFFAATIN WAYAQBIDHNA",
+            "tts": "أَوَلَم يَرَو إِلَى الطَّيرِ فَوقَهُم صَافَّاتٍ وَيَقبِضنَ",
+            "audio": "/api/audio/6/23/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "اِعلَمُوا أَنَّمَا الحَيَوةُ الدُّنيَا لَعِبٌ وَلَهوٌ وَزِينَةٌ ۝",
+            "latin": "I'LAMUU ANNAMAL HAYAWATU ADDUNYAA LA'IBUN WALAHWUN WAZIINATUN",
+            "tts": "اِعلَمُوا أَنَّمَا الحَيَوةُ الدُّنيَا لَعِبٌ وَلَهوٌ وَزِينَةٌ",
+            "audio": "/api/audio/6/23/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "اِصطَفَاهُ عَلَيكُم وَزَادَهُ بَسطَةً فِي العِلمِ وَالجِسمِ ۝",
+            "latin": "ISHTHOFAAHU 'ALAIKUM WAZAADAHU BASTHOTAN FIIL'ILMI WALJISMI",
+            "tts": "اِصطَفَاهُ عَلَيكُم وَزَادَهُ بَسطَةً فِي العِلمِ وَالجِسمِ",
+            "audio": "/api/audio/6/23/b7-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-24",
+      "jilid": 6,
+      "halaman": 24,
+      "judul_materi": "Huruf-huruf Qolqolah bertasydid, bila diwaqafkan : Ditekan suara",
+      "instruksi": {
+        "teks_arab": "... أَبِي لَهَبٍ وَتَبَّ ۝ مَوَاقِيتُ لِلنَّاسِ وَالحَجِّ",
+        "latin": "",
+        "catatan_guru": "Huruf-huruf Qolqolah bertasydid, bila diwaqafkan : Ditekan suaranya, ditahan 2 harakat, diikuti qolqolah",
+        "tts": "أَبِي لَهَبٍ وَتَبَّ مَوَاقِيتُ لِلنَّاسِ وَالحَجِّ",
+        "audio_url": "/api/audio/6/24/intro.mp3"
+      },
+      "layout_kolom": 1,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "... أَبِي لَهَبٍ وَتَبَّ ۝ مَوَاقِيتُ لِلنَّاسِ وَالحَجِّ",
+            "latin": "... ABII LAHABIN WATABBA  MAWAAQIITU LINNAASI WALHAJJI",
+            "tts": "أَبِي لَهَبٍ وَتَبَّ مَوَاقِيتُ لِلنَّاسِ وَالحَجِّ",
+            "audio": "/api/audio/6/24/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "اِعلَمُوا أَنَّ اللهَ يُحيِي الأَرضَ بَعدَ مَوتِهَا",
+            "latin": "I'LAMUU ANN ALLOHA YUHYIIL ARDHO BA'DA MAUTIHAA",
+            "tts": "اِعلَمُوا أَنَّ اللهَ يُحيِي الأَرضَ بَعدَ مَوتِهَا",
+            "audio": "/api/audio/6/24/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "نَحنُ نَقُصُّ عَلَيكَ نَبَأَهُم بِالحَقِّ",
+            "latin": "NAHNU NAQUSHSHU 'ALAIKA NABA'AHUM BILHAQQI",
+            "tts": "نَحنُ نَقُصُّ عَلَيكَ نَبَأَهُم بِالحَقِّ",
+            "audio": "/api/audio/6/24/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ لِلهِ شُهَدَاءَ بِالقِسطِ",
+            "latin": "YAA AYYUHALLADZIINA AAMANUU KUUNUU QOWWAAMIINA LILLAAHI SYUHADAA'A BILQISTHI",
+            "tts": "يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ لِلهِ شُهَدَاءَ بِالقِسطِ",
+            "audio": "/api/audio/6/24/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَلَا تَعَاوَنُوا عَلَى الإِثمِ وَالعُدوَانِ وَاتَّقُوا اللهَ",
+            "latin": "WALAA TA'AAWANUU 'ALAL ITSMI WAL'UDWAANI WATTAQULLOHA",
+            "tts": "وَلَا تَعَاوَنُوا عَلَى الإِثمِ وَالعُدوَانِ وَاتَّقُوا اللهَ",
+            "audio": "/api/audio/6/24/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَلِيَعلَمَ اللهُ الَّذِينَ آمَنُوا وَيَتَّخِذَ مِنكُم شُهَدَاءَ",
+            "latin": "WALIYA'LAMALLOHU ALLADZIINA AAMANUU WAYATTAKHIDZA MINKUM SYUHADAA'A",
+            "tts": "وَلِيَعلَمَ اللهُ الَّذِينَ آمَنُوا وَيَتَّخِذَ مِنكُم شُهَدَاءَ",
+            "audio": "/api/audio/6/24/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "تِلكَ آيَاتُ اللهِ نَتلُوهَا عَلَيكَ بِالحَقِّ",
+            "latin": "TILKA AAYAA TULLOHI NATLUUHAA 'ALAIKA BILHAQQI",
+            "tts": "تِلكَ آيَاتُ اللهِ نَتلُوهَا عَلَيكَ بِالحَقِّ",
+            "audio": "/api/audio/6/24/b7-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-25",
+      "jilid": 6,
+      "halaman": 25,
+      "judul_materi": "Latihan Terpadu Jilid 6 Halaman 25",
+      "instruksi": {
+        "teks_arab": "وَبَرًّا بِوَالِدَتِي وَلَم يَجعَلنِي جَبَّارًا شَقِيًّا ۝",
+        "latin": "",
+        "catatan_guru": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+        "tts": "وَبَرًّا بِوَالِدَتِي وَلَم يَجعَلنِي جَبَّارًا شَقِيًّا",
+        "audio_url": "/api/audio/6/25/intro.mp3"
+      },
+      "layout_kolom": 1,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَبَرًّا بِوَالِدَتِي وَلَم يَجعَلنِي جَبَّارًا شَقِيًّا ۝",
+            "latin": "WABARRON BIWAALIDATII WALAM YAJ'ALNII JABBAARON SYAQIYYAN",
+            "tts": "وَبَرًّا بِوَالِدَتِي وَلَم يَجعَلنِي جَبَّارًا شَقِيًّا",
+            "audio": "/api/audio/6/25/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "لَهُم عَذَابٌ شَدِيدٌ وَاللهُ عَزِيزٌ ذُو انتِقَامٍ ۝",
+            "latin": "LAHUM 'ADZAABUN SYADIIDUN WALLOHU 'AZIIZUN DZUN TIQOOMIN",
+            "tts": "لَهُم عَذَابٌ شَدِيدٌ وَاللهُ عَزِيزٌ ذُو انتِقَامٍ",
+            "audio": "/api/audio/6/25/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "لَا تُفسِدُوا فِي الأَرضِ قَالُوا إِنَّمَا نَحنُ مُصلِحُونَ ۝",
+            "latin": "LAA TUFSIDUU FIIL ARDHI QOOLUU INNAMAA NAHNU MUSHLIHUUNA",
+            "tts": "لَا تُفسِدُوا فِي الأَرضِ قَالُوا إِنَّمَا نَحنُ مُصلِحُونَ",
+            "audio": "/api/audio/6/25/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَلَو كُنتَ فَظًّا غَلِيظَ القَلبِ لَانفَضُّوا مِن حَولِكَ",
+            "latin": "WALAU KUNTA FAZHZHON GHOLIIZHOL QOLBI LANFADHDHUU MIN HAULIKA",
+            "tts": "وَلَو كُنتَ فَظًّا غَلِيظَ القَلبِ لَانفَضُّوا مِن حَولِكَ",
+            "audio": "/api/audio/6/25/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "أَن تَعتَدُوا وَتَعَاوَنُوا عَلَى البِرِّ وَالتَّقوَى",
+            "latin": "AN TA'TADUU WATA'AAWANUU 'ALAL BIRRI WATTAQWAA",
+            "tts": "أَن تَعتَدُوا وَتَعَاوَنُوا عَلَى البِرِّ وَالتَّقوَى",
+            "audio": "/api/audio/6/25/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "كَدَأبِ آلِ فِرعَونَ وَالَّذِينَ مِن قَبلِهِم",
+            "latin": "KADA'BI AALI FIR'AUNA WALLADZIINA MIN QOBLIHIM",
+            "tts": "كَدَأبِ آلِ فِرعَونَ وَالَّذِينَ مِن قَبلِهِم",
+            "audio": "/api/audio/6/25/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "إِنَّا نَحنُ نَزَّلنَا الذِّكرَ وَإِنَّا لَهُ لَحَافِظُونَ ۝",
+            "latin": "INNAA NAHNU NAZZALNADZ DZIKRO WA'INNAA LAHUU LAHAAFIZHUUNA",
+            "tts": "إِنَّا نَحنُ نَزَّلنَا الذِّكرَ وَإِنَّا لَهُ لَحَافِظُونَ",
+            "audio": "/api/audio/6/25/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "وَمِمَّن حَولَكُم مِنَ الأَعرَابِ مُنَافِقُونَ وَمِن",
+            "latin": "WAMIMMAN HAULAKUM MINAL A'ROOBI MUNAAFIQUUNA WAMIN",
+            "tts": "وَمِمَّن حَولَكُم مِنَ الأَعرَابِ مُنَافِقُونَ وَمِن",
+            "audio": "/api/audio/6/25/b8-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b9-k1",
+            "ar": "أَهلِ المَدِينَةِ مَرَدُوا عَلَى النِّفَاقِ لَا تَعلَمُهُم",
+            "latin": "AHLIL MADIINATI MARODUU 'ALAN NIFAAQI LAA TA'LAMUHUM",
+            "tts": "أَهلِ المَدِينَةِ مَرَدُوا عَلَى النِّفَاقِ لَا تَعلَمُهُم",
+            "audio": "/api/audio/6/25/b9-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-26",
+      "jilid": 6,
+      "halaman": 26,
+      "judul_materi": "Evaluasi & Pemantapan (EBTA) Jilid 6",
+      "instruksi": {
+        "teks_arab": "فِي قُلُوبِهِم مَّرَضٌ فَزَادَهُمُ اللهُ مَرَضًا",
+        "latin": "",
+        "catatan_guru": "Sebelum EBTA, santri agar dikenalkan dan diajarkan huruf-huruf awal surat di bawah ini, dengan bacaan yang benar-benar betul.",
+        "tts": "فِي قُلُوبِهِم مَّرَضٌ فَزَادَهُمُ اللهُ مَرَضًا",
+        "audio_url": "/api/audio/6/26/intro.mp3"
+      },
+      "layout_kolom": 1,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "فِي قُلُوبِهِم مَّرَضٌ فَزَادَهُمُ اللهُ مَرَضًا",
+            "latin": "FII QULUUBIHIM MMARODHUN FAZAADAHUMULLOHU MARODHON",
+            "tts": "فِي قُلُوبِهِم مَّرَضٌ فَزَادَهُمُ اللهُ مَرَضًا",
+            "audio": "/api/audio/6/26/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "وَلَهُم عَذَابٌ أَلِيمٌ بِمَا كَانُوا يَكذِبُونَ ۝",
+            "latin": "WALAHUM 'ADZAABUN ALIIMUN BIMAA KAANUU YAKDZIBUUNA",
+            "tts": "وَلَهُم عَذَابٌ أَلِيمٌ بِمَا كَانُوا يَكذِبُونَ",
+            "audio": "/api/audio/6/26/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَمَا يَأتِيهِم مِن رَّسُولٍ إِلَّا كَانُوا بِهِ يَستَهزِءُونَ ۝",
+            "latin": "WAMAA YA'TIIHIM MIN RROSUULIN ILLAA KAANUU BIHII YASTAHZI'UUNA",
+            "tts": "وَمَا يَأتِيهِم مِن رَّسُولٍ إِلَّا كَانُوا بِهِ يَستَهزِءُونَ",
+            "audio": "/api/audio/6/26/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "لَا إِكرَاهَ فِي الدِّينِ قَد تَبَيَّنَ الرُّشدُ مِنَ الغَيِّ",
+            "latin": "LAA IKROOHA FIIDDIINI QOD TABAYYANAR RUSYDU MINAL GHOYYI",
+            "tts": "لَا إِكرَاهَ فِي الدِّينِ قَد تَبَيَّنَ الرُّشدُ مِنَ الغَيِّ",
+            "audio": "/api/audio/6/26/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "قَانِتَاتٍ تَائِبَاتٍ عَابِدَاتٍ سَائِحَاتٍ ثَيِّبَاتٍ وَأَبْكَارًا ۝",
+            "latin": "QOONITAATIN TAA'IBAATIN 'AABIDAATIN SAA'IHAATIN TSAYYIBAATIN WA'ABKAARON",
+            "tts": "قَانِتَاتٍ تَائِبَاتٍ عَابِدَاتٍ سَائِحَاتٍ ثَيِّبَاتٍ وَأَبْكَارًا",
+            "audio": "/api/audio/6/26/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "الٓمٓ . الٓمٓصٓ . الٓر . الٓمٓر .",
+            "latin": "ALIF LAAM MIIM . ALIF LAAM MIIM SHOD . ALIF LAAM RO . ALIF LAAM MIIM RO .",
+            "tts": "الٓمٓ الٓمٓصٓ الٓر الٓمٓر",
+            "audio": "/api/audio/6/26/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "كٓهيعٓصٓ . طه . طسٓمٓ . طسٓ .",
+            "latin": "KAAF HAA YAA 'AIN SHOD . THO HAA . THO SIIN MIIM . THO SIIN .",
+            "tts": "كٓهيعٓصٓ طه طسٓمٓ طسٓ",
+            "audio": "/api/audio/6/26/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "يسٓ . صٓ . حمٓ . عسٓق . نٓ .",
+            "latin": "YAA SIIN . SHOD . HAA MIIM . 'AIN SIIN QOF . NUUN .",
+            "tts": "يسٓ صٓ حمٓ عسٓق نٓ",
+            "audio": "/api/audio/6/26/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-27",
+      "jilid": 6,
+      "halaman": 27,
+      "judul_materi": "Evaluasi & Pemantapan (EBTA) Jilid 6",
+      "instruksi": {
+        "teks_arab": "بِسمِ اللهِ الرَّحمَنِ الرَّحِيمِ ۝",
+        "latin": "",
+        "catatan_guru": "EBTA. Jilid 6 ini tidak mutlak pada halaman 29 s/d. 32 saja. Tetapi bila diperlukan boleh halaman-halaman lain untuk meyakinkan kemampuan bacaan santri. Bilamana telah benar semuanya barulah di LULUS-kan.",
+        "tts": "بِسمِ اللهِ الرَّحمَنِ الرَّحِيمِ",
+        "audio_url": "/api/audio/6/27/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "بِسمِ اللهِ الرَّحمَنِ الرَّحِيمِ ۝",
+            "latin": "BISMILLAAHIRROHMAANIRROHIIM",
+            "tts": "بِسمِ اللهِ الرَّحمَنِ الرَّحِيمِ",
+            "audio": "/api/audio/6/27/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "الٓمٓ ۝",
+            "latin": "ALIF LAAM MIIM",
+            "tts": "الٓمٓ",
+            "audio": "/api/audio/6/27/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "ذَلِكَ الكِتَابُ لَا رَيبَ فِيهِ هُدًى لِّلمُتَّقِينَ ۝",
+            "latin": "DZAALIKAL KITAABU LAA ROIBA FIIHI HUDAN LLILMUTTAQIINA",
+            "tts": "ذَلِكَ الكِتَابُ لَا رَيبَ فِيهِ هُدًى لِّلمُتَّقِينَ",
+            "audio": "/api/audio/6/27/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَلَقَد آتَينَا لُقمَانَ الحِكمَةَ أَنِ اشكُر لِلهِ وَمِن يَشكُر",
+            "latin": "WALAQOD AATAINAA LUQMAANAL HIKMATA ANISYKUR LILLAAHI WAMAN YYASYKUR",
+            "tts": "وَلَقَد آتَينَا لُقمَانَ الحِكمَةَ أَنِ اشكُر لِلهِ وَمِن يَشكُر",
+            "audio": "/api/audio/6/27/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "فَإِنَّمَا يَشكُرُ لِنَفسِهِ وَمِن كَفَرَ فَإِنَّ اللهَ غَنِيٌّ حَمِيدٌ ۝",
+            "latin": "FA'INNAMAA YASYKURU LINAFSIHI WAMAN KAFARO FA'INNALLOHA GHONIYYUN HAMIIDUN",
+            "tts": "فَإِنَّمَا يَشكُرُ لِنَفسِهِ وَمِن كَفَرَ فَإِنَّ اللهَ غَنِيٌّ حَمِيدٌ",
+            "audio": "/api/audio/6/27/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَإِذ قَالَ لُقمَانُ لِابنِهِ وَهُوَ يَعِظُهُ يَا بُنَيَّ لَا تُشرِك",
+            "latin": "WA'IDZ QOOLA LUQMAANU LIBNIHI WAHUWA YA'IZHUHU YAA BUNAYYA LAA TUSYRIK",
+            "tts": "وَإِذ قَالَ لُقمَانُ لِابنِهِ وَهُوَ يَعِظُهُ يَا بُنَيَّ لَا تُشرِك",
+            "audio": "/api/audio/6/27/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "بِاللهِ إِنَّ الشِّركَ لَظُلمٌ عَظِيمٌ ۝ وَوَصَّينَا الإِنسَانَ",
+            "latin": "BILLAAHI INNASY SYIRKA LAZHULMUN 'AZHIIMUN  WAWASHSHOINAL INSAANA",
+            "tts": "بِاللهِ إِنَّ الشِّركَ لَظُلمٌ عَظِيمٌ وَوَصَّينَا الإِنسَانَ",
+            "audio": "/api/audio/6/27/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "بِوَالِدَيهِ حَمَلَتهُ أُمُّهُ وَهنًا عَلَى وَهنٍ وَفِصَالُهُ",
+            "latin": "BIWAALIDAIHI HAMALATHU UMMUHU WAHNAN 'ALAA WAHNIN WAFISHOOLUHU",
+            "tts": "بِوَالِدَيهِ حَمَلَتهُ أُمُّهُ وَهنًا عَلَى وَهنٍ وَفِصَالُهُ",
+            "audio": "/api/audio/6/27/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "فِي عَامَينِ أَنِ اشكُر لِي وَلِوَالِدَيكَ إِلَيَّ المَصِيرُ ۝",
+            "latin": "FII 'AAMAINI ANISYKUR LII WALIWAALIDAIKA ILAYYAL MASHIIRU",
+            "tts": "فِي عَامَينِ أَنِ اشكُر لِي وَلِوَالِدَيكَ إِلَيَّ المَصِيرُ",
+            "audio": "/api/audio/6/27/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-28",
+      "jilid": 6,
+      "halaman": 28,
+      "judul_materi": "Latihan Terpadu Jilid 6 Halaman 28",
+      "instruksi": {
+        "teks_arab": "وَإِن جَاهَدَاكَ عَلَى أَن تُشرِكَ بِي مَا لَيسَ لَكَ بِهِ",
+        "latin": "",
+        "catatan_guru": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+        "tts": "وَإِن جَاهَدَاكَ عَلَى أَن تُشرِكَ بِي مَا لَيسَ لَكَ بِهِ",
+        "audio_url": "/api/audio/6/28/intro.mp3"
+      },
+      "layout_kolom": 1,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَإِن جَاهَدَاكَ عَلَى أَن تُشرِكَ بِي مَا لَيسَ لَكَ بِهِ",
+            "latin": "WA'IN JAAHADAAKA 'ALAA AN TUSYRIKA BII MAA LAISA LAKA BIHI",
+            "tts": "وَإِن جَاهَدَاكَ عَلَى أَن تُشرِكَ بِي مَا لَيسَ لَكَ بِهِ",
+            "audio": "/api/audio/6/28/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "عِلمٌ فَلَا تُطِعهُمَا وَصَاحِبهُمَا فِي الدُّنيَا مَعرُوفًا وَاتَّبِع",
+            "latin": "'ILMUN FALAA TUTHI'HUMAA WASHOOHIBHUMAA FIIDDUNYAA MA'RUUFAN WATTABI'",
+            "tts": "عِلمٌ فَلَا تُطِعهُمَا وَصَاحِبهُمَا فِي الدُّنيَا مَعرُوفًا وَاتَّبِع",
+            "audio": "/api/audio/6/28/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "سَبِيلَ مَن أَنَابَ إِلَيَّ ثُمَّ إِلَيَّ مَرجِعُكُم فَأُنَبِّئُكُم بِمَا",
+            "latin": "SABIILA MAN ANAABA ILAYYA TSUMMA ILAYYA MARJI'UKUM FA'UNABBI'UKUM BIMAA",
+            "tts": "سَبِيلَ مَن أَنَابَ إِلَيَّ ثُمَّ إِلَيَّ مَرجِعُكُم فَأُنَبِّئُكُم بِمَا",
+            "audio": "/api/audio/6/28/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "كُنتُم تَعمَلُونَ ۝ يَا بُنَيَّ إِنَّهَا إِن تَكُ مِثقَالَ حَبَّةٍ",
+            "latin": "KUNTUM TA'MALUUNA  YAA BUNAYYA INNAHAA IN TAKU MITSQOOLA HABBATIN",
+            "tts": "كُنتُم تَعمَلُونَ يَا بُنَيَّ إِنَّهَا إِن تَكُ مِثقَالَ حَبَّةٍ",
+            "audio": "/api/audio/6/28/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "مِن خَردَلٍ فَتَكُن فِي صَخرَةٍ أَو فِي السَّمَاوَاتِ أَو فِي",
+            "latin": "MIN KHORDALIN FATAKUN FII SHOKHROTIN AU FIISSAMAAWAATI AU FII",
+            "tts": "مِن خَردَلٍ فَتَكُن فِي صَخرَةٍ أَو فِي السَّمَاوَاتِ أَو فِي",
+            "audio": "/api/audio/6/28/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "الأَرضِ يَأتِ بِهَا اللهُ إِنَّ اللهَ لَطِيفٌ خَبِيرٌ ۝",
+            "latin": "ALARDHI YA'TI BIHALLOHU INNALLOHA LATHIIFUN KHOBIIRUN",
+            "tts": "الأَرضِ يَأتِ بِهَا اللهُ إِنَّ اللهَ لَطِيفٌ خَبِيرٌ",
+            "audio": "/api/audio/6/28/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "يَا بُنَيَّ أَقِمِ الصَّلَاةَ وَأمُر بِالمَعرُوفِ وَانهَ",
+            "latin": "YAA BUNAYYA AQIMISH SHOLAATA WA'MUR BILMA'RUUFI WANHA",
+            "tts": "يَا بُنَيَّ أَقِمِ الصَّلَاةَ وَأمُر بِالمَعرُوفِ وَانهَ",
+            "audio": "/api/audio/6/28/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "عَنِ المُنكَرِ وَاصبِر عَلَى مَا أَصَابَكَ إِنَّ ذَلِكَ",
+            "latin": "'ANIL MUNKARI WASHBIR 'ALAA MAA ASHOOBAKA INNA DZAALIKA",
+            "tts": "عَنِ المُنكَرِ وَاصبِر عَلَى مَا أَصَابَكَ إِنَّ ذَلِكَ",
+            "audio": "/api/audio/6/28/b8-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b9-k1",
+            "ar": "مِن عَزمِ الأُمُورِ ۝ وَلَا تُصَعِّر خَدَّكَ لِلنَّاسِ",
+            "latin": "MIN 'AZMIL UMUURI  WALAA TUSHO''IR KHODDAKA LINNAASI",
+            "tts": "مِن عَزمِ الأُمُورِ وَلَا تُصَعِّر خَدَّكَ لِلنَّاسِ",
+            "audio": "/api/audio/6/28/b9-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-29",
+      "jilid": 6,
+      "halaman": 29,
+      "judul_materi": "Latihan Terpadu Jilid 6 Halaman 29",
+      "instruksi": {
+        "teks_arab": "وَلَا تَمشِ فِي الأَرضِ مَرَحًا إِنَّ اللهَ لَا يُحِبُّ كُلَّ",
+        "latin": "",
+        "catatan_guru": "Tajwid Praktis, Tanda Waqaf & Ayat Pilihan",
+        "tts": "وَلَا تَمشِ فِي الأَرضِ مَرَحًا إِنَّ اللهَ لَا يُحِبُّ كُلَّ",
+        "audio_url": "/api/audio/6/29/intro.mp3"
+      },
+      "layout_kolom": 1,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَلَا تَمشِ فِي الأَرضِ مَرَحًا إِنَّ اللهَ لَا يُحِبُّ كُلَّ",
+            "latin": "WALAA TAMSYI FIIL ARDHI MAROHAN INNALLOHA LAA YUHIBBU KULLA",
+            "tts": "وَلَا تَمشِ فِي الأَرضِ مَرَحًا إِنَّ اللهَ لَا يُحِبُّ كُلَّ",
+            "audio": "/api/audio/6/29/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "مُختَالٍ فَخُورٍ ۝ وَاقصِد فِي مَشيِكَ وَاغضُض",
+            "latin": "MUKHTAALIN FAKHUURIN  WAQSHID FII MASYYIKA WAGHDHUDH",
+            "tts": "مُختَالٍ فَخُورٍ وَاقصِد فِي مَشيِكَ وَاغضُض",
+            "audio": "/api/audio/6/29/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "مِن صَوتِكَ إِنَّ أَنكَرَ الأَصوَاتِ لَصَوتُ الحَمِيرِ ۝",
+            "latin": "MIN SHOUTIKA INNA ANKAROL ASHWAATI LASHOUTUL HAMIIRI",
+            "tts": "مِن صَوتِكَ إِنَّ أَنكَرَ الأَصوَاتِ لَصَوتُ الحَمِيرِ",
+            "audio": "/api/audio/6/29/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "آمَنَ الرَّسُولُ بِمَا أُنزِلَ إِلَيهِ مِن رَّبِّهِ وَالمُؤمِنُونَ",
+            "latin": "AAMANAR ROSUULU BIMAA UNZILA ILAIHI MIN RROBBIHI WALMU'MINUUNA",
+            "tts": "آمَنَ الرَّسُولُ بِمَا أُنزِلَ إِلَيهِ مِن رَّبِّهِ وَالمُؤمِنُونَ",
+            "audio": "/api/audio/6/29/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "كُلٌّ آمَنَ بِاللهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لَا نُفَرِّقُ",
+            "latin": "KULLUN AAMANA BILLAAHI WAMALAA'IKATIHI WAKUTUBIHI WARUSULIHI LAA NUFARRIQU",
+            "tts": "كُلٌّ آمَنَ بِاللهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لَا نُفَرِّقُ",
+            "audio": "/api/audio/6/29/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "بَينَ أَحَدٍ مِن رُّسُلِهِ وَقَالُوا سَمِعنَا وَأَطَعنَا",
+            "latin": "BAINA AHADIN MIN RRUSULIHI WAQOOLUU SAMI'NAA WA'ATHO'NAA",
+            "tts": "بَينَ أَحَدٍ مِن رُّسُلِهِ وَقَالُوا سَمِعنَا وَأَطَعنَا",
+            "audio": "/api/audio/6/29/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "غُفرَانَكَ رَبَّنَا وَإِلَيكَ المَصِيرُ ۝ لَا يُكَلِّفُ اللهُ",
+            "latin": "GHUFROONAKA ROBBANAA WA'ILAIKAL MASHIIRU  LAA YUKALLIFULLOHU",
+            "tts": "غُفرَانَكَ رَبَّنَا وَإِلَيكَ المَصِيرُ لَا يُكَلِّفُ اللهُ",
+            "audio": "/api/audio/6/29/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "نَفسًا إِلَّا وُسعَهَا لَهَا مَا كَسَبَت وَعَلَيهَا",
+            "latin": "NAFSAN ILLAA WUS'AHAA LAHAA MAA KASABAT WA'ALAIHAA",
+            "tts": "نَفسًا إِلَّا وُسعَهَا لَهَا مَا كَسَبَت وَعَلَيهَا",
+            "audio": "/api/audio/6/29/b8-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b9-k1",
+            "ar": "مَا اكتَسَبَت رَبَّنَا لَا تُؤَاخِذنَا إِن نَّسِينَا أَو",
+            "latin": "MAAKTASABAT ROBBANAA LAA TU'AAKHIDZNAA IN NNASIINAA AU",
+            "tts": "مَا اكتَسَبَت رَبَّنَا لَا تُؤَاخِذنَا إِن نَّسِينَا أَو",
+            "audio": "/api/audio/6/29/b9-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    },
+    {
+      "id": "iqra-6-hal-30",
+      "jilid": 6,
+      "halaman": 30,
+      "judul_materi": "PENTING: Bila telah benar semua, syukur lancar: LULUS",
+      "instruksi": {
+        "teks_arab": "أَخْطَأْنَا رَبَّنَا وَلَا تَحمِل عَلَينَا إِصرًا كَمَا",
+        "latin": "",
+        "catatan_guru": "PENTING: Bila telah benar semua, syukur lancar: LULUS. Bila terpaksa belum lancar, tetapi benar semuanya, bisa di-LULUS-kan juga. Khusus bacaan Ikhfa', bila sekiranya belum menguasai betul boleh di-LULUS-kan pula. Pelajaran Ilmu Tajwid diberikan setelah bacaan santri LANCAR dan BENAR semuanya.",
+        "tts": "أَخْطَأْنَا رَبَّنَا وَلَا تَحمِل عَلَينَا إِصرًا كَمَا",
+        "audio_url": "/api/audio/6/30/intro.mp3"
+      },
+      "layout_kolom": 1,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "أَخْطَأْنَا رَبَّنَا وَلَا تَحمِل عَلَينَا إِصرًا كَمَا",
+            "latin": "AKHTHO'NAA ROBBANAA WALAA TAHMIL 'ALAINAA ISHRON KAMAA",
+            "tts": "أَخْطَأْنَا رَبَّنَا وَلَا تَحمِل عَلَينَا إِصرًا كَمَا",
+            "audio": "/api/audio/6/30/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "حَمَلتَهُ عَلَى الَّذِينَ مِن قَبلِنَا رَبَّنَا وَلَا تُحَمِّلنَا",
+            "latin": "HAMALTAHU 'ALAL LADZIINA MIN QOBLINAA ROBBANAA WALAA TUHAMMILNAA",
+            "tts": "حَمَلتَهُ عَلَى الَّذِينَ مِن قَبلِنَا رَبَّنَا وَلَا تُحَمِّلنَا",
+            "audio": "/api/audio/6/30/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "مَا لَا طَاقَةَ لَنَا بِهِ وَاعفُ عَنَّا وَاغفِر لَنَا",
+            "latin": "MAA LAA THOOQOTA LANAA BIHI WA'FU 'ANNAA WAGHFIR LANAA",
+            "tts": "مَا لَا طَاقَةَ لَنَا بِهِ وَاعفُ عَنَّا وَاغفِر لَنَا",
+            "audio": "/api/audio/6/30/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَارحَمنَا أَنتَ مَولَانَا فَانصُرنَا عَلَى القَومِ الكَافِرِينَ ۝",
+            "latin": "WARHAMNAA ANTA MAULAANAA FANSHURNAA 'ALAL QOUMIL KAAFIRINA",
+            "tts": "وَارحَمنَا أَنتَ مَولَانَا فَانصُرنَا عَلَى القَومِ الكَافِرِينَ",
+            "audio": "/api/audio/6/30/b4-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Periksa seluruh hukum tajwid (Idgham, Iqlab, Ikhfa, Waqaf, dan Mad). Jika sudah lancar dan benar, siap menuju Tadarus Al-Qur'an."
+    }
+  ]
+}

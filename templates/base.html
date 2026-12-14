@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id"
+      data-theme="{{ settings.theme }}"
+      data-font-scale="{{ settings.font_scale }}"
+      data-audio-speed="{{ settings.audio_speed }}"
+      data-audio-style="{{ settings.audio_style }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1B4332">
+  <meta name="htmx-config" content='{"includeIndicatorStyles": false}'>
+  <title>{% block title %}Iqra Digital Mushaf (Jilid 1–6){% endblock %}</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" type="image/svg+xml" href="/static/icon.svg">
+  <link rel="stylesheet" href="/static/css/app.css">
+  <script src="/static/js/htmx.min.js" defer></script>
+  <script src="/static/js/audio-player.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <main id="app-main">
+      {% block content %}{% endblock %}
+    </main>
+  </div>
+
+  <div id="modal-root">{% block initial_modal %}{% endblock %}</div>
+  <div id="toast-pill" class="toast-pill" role="status" aria-live="polite"></div>
+</body>
+</html>

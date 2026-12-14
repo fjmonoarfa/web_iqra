@@ -1,0 +1,4270 @@
+{
+  "meta": {
+    "jilid": 5,
+    "judul": "Iqra 5",
+    "subjudul": "Waqaf, Tasydid, Alif Lam, Idgham & Mad",
+    "warna": "#8E44AD",
+    "warna_soft": "#F4ECF7",
+    "deskripsi": "Materi cara berhenti (Waqaf), huruf bertasydid (Syaddah), Alif Lam Qamariyah & Syamsiyah, Idgham, dan Mad Panjang.",
+    "total_halaman": 30,
+    "default_catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+  },
+  "halaman": [
+    {
+      "id": "iqra-5-hal-01",
+      "jilid": 5,
+      "halaman": 1,
+      "judul_materi": "Materi BISMILLAAHIRROHMAANIRROHIIM (بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ)",
+      "instruksi": {
+        "teks_arab": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+        "latin": "BISMILLAAHIRROHMAANIRROHIIM",
+        "catatan_guru": "Alif dianggap tidak ada",
+        "tts": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+        "audio_url": "/api/audio/5/1/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "الحَمدُ",
+            "latin": "ALHAMDU",
+            "tts": "الحَمدُ",
+            "audio": "/api/audio/5/1/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "وَالحَمدُ",
+            "latin": "WALHAMDU",
+            "tts": "وَالحَمدُ",
+            "audio": "/api/audio/5/1/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "مَعَ الحَمدِ",
+            "latin": "MA'A ALHAMDI",
+            "tts": "مَعَ الحَمدِ",
+            "audio": "/api/audio/5/1/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "بِالحَمدِ",
+            "latin": "BILHAMDI",
+            "tts": "بِالحَمدِ",
+            "audio": "/api/audio/5/1/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "لَكَ الحَمدُ",
+            "latin": "LAKA ALHAMDU",
+            "tts": "لَكَ الحَمدُ",
+            "audio": "/api/audio/5/1/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَالعَصرِ",
+            "latin": "WAL'ASHRI",
+            "tts": "وَالعَصرِ",
+            "audio": "/api/audio/5/1/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَالفَجرِ",
+            "latin": "WALFAJRI",
+            "tts": "وَالفَجرِ",
+            "audio": "/api/audio/5/1/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "بِالفَاتِحَةِ",
+            "latin": "BILFAATIHAHTI",
+            "tts": "بِالفَاتِحَةِ",
+            "audio": "/api/audio/5/1/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "فِي الكُتُبِ",
+            "latin": "FII ALKUTUBI",
+            "tts": "فِي الكُتُبِ",
+            "audio": "/api/audio/5/1/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "بِالإِسلَامِ",
+            "latin": "BILISLAAMI",
+            "tts": "بِالإِسلَامِ",
+            "audio": "/api/audio/5/1/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "وَالإِيمَانِ",
+            "latin": "WALIIMAANI",
+            "tts": "وَالإِيمَانِ",
+            "audio": "/api/audio/5/1/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَأَمرَأَتُهُ",
+            "latin": "WA'AMRO'ATUHU",
+            "tts": "وَأَمرَأَتُهُ",
+            "audio": "/api/audio/5/1/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "وَاستَغفَرَهُ",
+            "latin": "WASTAGHFOROHU",
+            "tts": "وَاستَغفَرَهُ",
+            "audio": "/api/audio/5/1/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "وَاقتَرِب",
+            "latin": "WAQTARIB",
+            "tts": "وَاقتَرِب",
+            "audio": "/api/audio/5/1/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "بِاسمِكَ",
+            "latin": "BISMIKA",
+            "tts": "بِاسمِكَ",
+            "audio": "/api/audio/5/1/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "مَا القَارِعَةُ",
+            "latin": "MAA ALQOORI'ATU",
+            "tts": "مَا القَارِعَةُ",
+            "audio": "/api/audio/5/1/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "وَالعَادِيَاتِ",
+            "latin": "WAL'AADIYAATI",
+            "tts": "وَالعَادِيَاتِ",
+            "audio": "/api/audio/5/1/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "بِالرَّحمَةِ",
+            "latin": "BIRROHMATI",
+            "tts": "بِالرَّحمَةِ",
+            "audio": "/api/audio/5/1/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "فِي الأَرضِ",
+            "latin": "FII ALARDHI",
+            "tts": "فِي الأَرضِ",
+            "audio": "/api/audio/5/1/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "عَلَى الأَفئِدَةِ",
+            "latin": "'ALAA ALAF'IDATI",
+            "tts": "عَلَى الأَفئِدَةِ",
+            "audio": "/api/audio/5/1/b7-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "فِي الجَحِيمِ",
+            "latin": "FII ALJAHIIMI",
+            "tts": "فِي الجَحِيمِ",
+            "audio": "/api/audio/5/1/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "لِلكَافِرِينَ",
+            "latin": "LILKAAFIRINA",
+            "tts": "لِلكَافِرِينَ",
+            "audio": "/api/audio/5/1/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "وَالمِسكِينِ",
+            "latin": "WALMASKIINI",
+            "tts": "وَالمِسكِينِ",
+            "audio": "/api/audio/5/1/b8-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-02",
+      "jilid": 5,
+      "halaman": 2,
+      "judul_materi": "INGAT! Banyak huruf Alif dianggap tidak ada",
+      "instruksi": {
+        "teks_arab": "مَا اكتَسَبَت",
+        "latin": "",
+        "catatan_guru": "INGAT! Banyak huruf Alif dianggap tidak ada",
+        "tts": "مَا اكتَسَبَت",
+        "audio_url": "/api/audio/5/2/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "مَا اكتَسَبَت",
+            "latin": "MAA AKTASABAT",
+            "tts": "مَا اكتَسَبَت",
+            "audio": "/api/audio/5/2/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "مَا اقتَتَلُوا",
+            "latin": "MAA AQTATALUU",
+            "tts": "مَا اقتَتَلُوا",
+            "audio": "/api/audio/5/2/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "فِي الأَرضِ",
+            "latin": "FII ALARDHI",
+            "tts": "فِي الأَرضِ",
+            "audio": "/api/audio/5/2/b1-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "سَيُبطِلُهُ",
+            "latin": "SAYUBTHILUHU",
+            "tts": "سَيُبطِلُهُ",
+            "audio": "/api/audio/5/2/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "وَمَقَامِي",
+            "latin": "WAMAQOOMII",
+            "tts": "وَمَقَامِي",
+            "audio": "/api/audio/5/2/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "وَبِالآخِرَةِ",
+            "latin": "WABILAAKHIROTI",
+            "tts": "وَبِالآخِرَةِ",
+            "audio": "/api/audio/5/2/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "مِنَ الغَيظِ",
+            "latin": "MINA ALGHOIZHI",
+            "tts": "مِنَ الغَيظِ",
+            "audio": "/api/audio/5/2/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَالأَفئِدَةِ",
+            "latin": "WALAF'IDATI",
+            "tts": "وَالأَفئِدَةِ",
+            "audio": "/api/audio/5/2/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "مُدَّعِينَ",
+            "latin": "MUDDA'IINA",
+            "tts": "مُدَّعِينَ",
+            "audio": "/api/audio/5/2/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "غِشَاوَةٌ",
+            "latin": "GHISYAAWATUN",
+            "tts": "غِشَاوَةٌ",
+            "audio": "/api/audio/5/2/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "مُعجِزِينَ",
+            "latin": "MU'JIZIINA",
+            "tts": "مُعجِزِينَ",
+            "audio": "/api/audio/5/2/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "مِنَ المُشرِكِينَ",
+            "latin": "MINA ALMUSYRIKIINA",
+            "tts": "مِنَ المُشرِكِينَ",
+            "audio": "/api/audio/5/2/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَمَا أَطعَمَهُم",
+            "latin": "WAMAA ATH'AMAHUM",
+            "tts": "وَمَا أَطعَمَهُم",
+            "audio": "/api/audio/5/2/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "بِالمُؤمِنِينَ",
+            "latin": "BILMU'MINIINA",
+            "tts": "بِالمُؤمِنِينَ",
+            "audio": "/api/audio/5/2/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "وَمَوعِظَةً",
+            "latin": "WAMAU'IZHOTAN",
+            "tts": "وَمَوعِظَةً",
+            "audio": "/api/audio/5/2/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "فِي طُغيَانِهِم",
+            "latin": "FII THUGHYAANIHIM",
+            "tts": "فِي طُغيَانِهِم",
+            "audio": "/api/audio/5/2/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَالآصَالِ",
+            "latin": "WALAASHAALI",
+            "tts": "وَالآصَالِ",
+            "audio": "/api/audio/5/2/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "كَمِشكَاةٍ",
+            "latin": "KAMISYKAATIN",
+            "tts": "كَمِشكَاةٍ",
+            "audio": "/api/audio/5/2/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "فِيهَا اسمُهُ",
+            "latin": "FIIHAA ISMUHU",
+            "tts": "فِيهَا اسمُهُ",
+            "audio": "/api/audio/5/2/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "لَا تُؤَاخِذنَا",
+            "latin": "LAA TU'AAKHIDZNAA",
+            "tts": "لَا تُؤَاخِذنَا",
+            "audio": "/api/audio/5/2/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "غُفرَانَكَ",
+            "latin": "GHUFROONAKA",
+            "tts": "غُفرَانَكَ",
+            "audio": "/api/audio/5/2/b7-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-03",
+      "jilid": 5,
+      "halaman": 3,
+      "judul_materi": "Bila waqaf/berhenti huruf terakhir dibaca sukun mati",
+      "instruksi": {
+        "teks_arab": "نَستَعِين ۝ ...",
+        "latin": "",
+        "catatan_guru": "Bila waqaf/berhenti huruf terakhir dibaca sukun mati. Contoh: AMINA dibaca AMIN.",
+        "tts": "نَستَعِين",
+        "audio_url": "/api/audio/5/3/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "نَستَعِين ۝ ...",
+            "latin": "NASTA'IINU  ...",
+            "tts": "نَستَعِين",
+            "audio": "/api/audio/5/3/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "مُهتَدِين ۝ ...",
+            "latin": "MUHTADIINA  ...",
+            "tts": "مُهتَدِين",
+            "audio": "/api/audio/5/3/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "عَينَ اليَقِين ۝ ...",
+            "latin": "'AINA ALYAQIINI  ...",
+            "tts": "عَينَ اليَقِين",
+            "audio": "/api/audio/5/3/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "وَطُورِ سِينِين ۝ ...",
+            "latin": "WATHUURI SIINIINA  ...",
+            "tts": "وَطُورِ سِينِين",
+            "audio": "/api/audio/5/3/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "يَكذِبُون ۝ ...",
+            "latin": "YUKADZDZIBUUNA  ...",
+            "tts": "يَكذِبُون",
+            "audio": "/api/audio/5/3/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "مُستَهزِءُون ۝ ...",
+            "latin": "MUSTAHZI'UUNA  ...",
+            "tts": "مُستَهزِءُون",
+            "audio": "/api/audio/5/3/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "مُعرِضُون ۝ ...",
+            "latin": "MU'RIDHUUNA  ...",
+            "tts": "مُعرِضُون",
+            "audio": "/api/audio/5/3/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "مُصلِحُون ۝ ...",
+            "latin": "MUSHLIHUUNA  ...",
+            "tts": "مُصلِحُون",
+            "audio": "/api/audio/5/3/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "فِي العُقد ۝ ...",
+            "latin": "FII ALUQODI  ...",
+            "tts": "فِي العُقد",
+            "audio": "/api/audio/5/3/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "إِذَا حسَد ۝ ...",
+            "latin": "IDZAA HASADA  ...",
+            "tts": "إِذَا حسَد",
+            "audio": "/api/audio/5/3/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "فِي تَضلِيل ۝ ...",
+            "latin": "FII TADHLIILIN  ...",
+            "tts": "فِي تَضلِيل",
+            "audio": "/api/audio/5/3/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "أَصحَاب الفِيل ۝ ...",
+            "latin": "ASHHAABA ALFIILI  ...",
+            "tts": "أَصحَاب الفِيل",
+            "audio": "/api/audio/5/3/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "يَختَلِفُون ۝ ...",
+            "latin": "YAKHTALIFUUNA  ...",
+            "tts": "يَختَلِفُون",
+            "audio": "/api/audio/5/3/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "مِنَ المُمتَرِين ۝ ...",
+            "latin": "MINA ALMUMTARIINA  ...",
+            "tts": "مِنَ المُمتَرِين",
+            "audio": "/api/audio/5/3/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-04",
+      "jilid": 5,
+      "halaman": 4,
+      "judul_materi": "Latihan Terpadu Jilid 5 Halaman 4",
+      "instruksi": {
+        "teks_arab": "وَقَومَهُمَا لَنَا عَابِدُون ۝",
+        "latin": "",
+        "catatan_guru": "Waqaf, Tasydid, Alif Lam, Idgham & Mad",
+        "tts": "وَقَومَهُمَا لَنَا عَابِدُون",
+        "audio_url": "/api/audio/5/4/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَقَومَهُمَا لَنَا عَابِدُون ۝",
+            "latin": "WAQOUMAHUMAA LANAA 'AABIDUUNA",
+            "tts": "وَقَومَهُمَا لَنَا عَابِدُون",
+            "audio": "/api/audio/5/4/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "وَمَا بَينَهُمَا لَعِبِين ۝",
+            "latin": "WAMAA BAINAHUMAA LA'IBIINA",
+            "tts": "وَمَا بَينَهُمَا لَعِبِين",
+            "audio": "/api/audio/5/4/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "ذَلِكَ الفَوزُ العَظِيم ۝",
+            "latin": "DZAALIKA ALFAUZU AL'AZHIIMU",
+            "tts": "ذَلِكَ الفَوزُ العَظِيم",
+            "audio": "/api/audio/5/4/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "كَذَلِكَ نَجزِي المُحسِنِين ۝",
+            "latin": "KADZAALIKA NAJZII ALMUHSINIINA",
+            "tts": "كَذَلِكَ نَجزِي المُحسِنِين",
+            "audio": "/api/audio/5/4/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَهُم لَا يَشعُرُون ۝",
+            "latin": "WAHUM LAA YASY'URUUNA",
+            "tts": "وَهُم لَا يَشعُرُون",
+            "audio": "/api/audio/5/4/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "هُم فِيهَا خَالِدُون ۝",
+            "latin": "HUM FIIHAA KHOOLIDUUNA",
+            "tts": "هُم فِيهَا خَالِدُون",
+            "audio": "/api/audio/5/4/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "فِي العَذَابِ مُشترِكُون ۝",
+            "latin": "FII AL'ADZAABI MUSYTARIKUUNA",
+            "tts": "فِي العَذَابِ مُشترِكُون",
+            "audio": "/api/audio/5/4/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "مَا لَكُم لَا تَنَاصَرُون ۝",
+            "latin": "MAA LAKUM LAA TANAASHORUUNA",
+            "tts": "مَا لَكُم لَا تَنَاصَرُون",
+            "audio": "/api/audio/5/4/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَأَكثَرُهُم الفَاسِقُون ۝",
+            "latin": "WA'AKTSARUHUM ALFAASIQUUNA",
+            "tts": "وَأَكثَرُهُم الفَاسِقُون",
+            "audio": "/api/audio/5/4/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "فَمَا لَهُم لَا يُؤمِنُون ۝",
+            "latin": "FAMAA LAHUM LAA YU'MINUUNA",
+            "tts": "فَمَا لَهُم لَا يُؤمِنُون",
+            "audio": "/api/audio/5/4/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "اعلَمُوا مَا لَا تَعلَمُون ۝",
+            "latin": "A'LAMUU MAA LAA TA'LAMUUNA",
+            "tts": "اعلَمُوا مَا لَا تَعلَمُون",
+            "audio": "/api/audio/5/4/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "مِن حَيثُ لَا يَشعُرُون ۝",
+            "latin": "MIN HAITSU LAA YASY'URUUNA",
+            "tts": "مِن حَيثُ لَا يَشعُرُون",
+            "audio": "/api/audio/5/4/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "ذُو الجَلَالِ وَالإِكرَام ۝",
+            "latin": "DZUU ALJALAALI WALIKROOMI",
+            "tts": "ذُو الجَلَالِ وَالإِكرَام",
+            "audio": "/api/audio/5/4/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "وَتَوَاصَوا بِالمَرحَمَة ۝",
+            "latin": "WATAWAASHOU BILMARHAMATI",
+            "tts": "وَتَوَاصَوا بِالمَرحَمَة",
+            "audio": "/api/audio/5/4/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "إِرَمَ ذَاتَ العِمَاد ۝",
+            "latin": "IROMA DZAATA AL'IMAADI",
+            "tts": "إِرَمَ ذَاتَ العِمَاد",
+            "audio": "/api/audio/5/4/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "وَفِرعَونَ ذِي الأَوتَاد ۝",
+            "latin": "WAFIR'AUNA DZII ALAUTAADI",
+            "tts": "وَفِرعَونَ ذِي الأَوتَاد",
+            "audio": "/api/audio/5/4/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-05",
+      "jilid": 5,
+      "halaman": 5,
+      "judul_materi": "Latihan Terpadu Jilid 5 Halaman 5",
+      "instruksi": {
+        "teks_arab": "فِي الفُلكِ المَشحُون ۝",
+        "latin": "",
+        "catatan_guru": "Waqaf, Tasydid, Alif Lam, Idgham & Mad",
+        "tts": "فِي الفُلكِ المَشحُون",
+        "audio_url": "/api/audio/5/5/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "فِي الفُلكِ المَشحُون ۝",
+            "latin": "FII ALFULKI ALMASYHUUNI",
+            "tts": "فِي الفُلكِ المَشحُون",
+            "audio": "/api/audio/5/5/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "وَنَحنُ لَهُ مُسلِمُون ۝",
+            "latin": "WANAHNU LAHU MUSLIMUUNA",
+            "tts": "وَنَحنُ لَهُ مُسلِمُون",
+            "audio": "/api/audio/5/5/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "فَمَا لَكُم كَيفَ تَحكُمُون ۝",
+            "latin": "FAMAA LAKUM KAIFA TAHKUMUUNA",
+            "tts": "فَمَا لَكُم كَيفَ تَحكُمُون",
+            "audio": "/api/audio/5/5/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "وَمَا كَانُوا مُهتَدِين ۝",
+            "latin": "WAMAA KAANUU MUHTADIINA",
+            "tts": "وَمَا كَانُوا مُهتَدِين",
+            "audio": "/api/audio/5/5/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "لَا يُفلِحُ الكَافِرُون ۝",
+            "latin": "LAA YUFLIHU ALKAAFIRUUNA",
+            "tts": "لَا يُفلِحُ الكَافِرُون",
+            "audio": "/api/audio/5/5/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "هُوَ الخَسرَانُ المُبِين ۝",
+            "latin": "HUWA ALKHOSROONU ALMUBIINU",
+            "tts": "هُوَ الخَسرَانُ المُبِين",
+            "audio": "/api/audio/5/5/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "بِالآخِرَةِ هُم يُوقِنُون ۝",
+            "latin": "BILAAKHIROTI HUM YUUQINUUNA",
+            "tts": "بِالآخِرَةِ هُم يُوقِنُون",
+            "audio": "/api/audio/5/5/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "وَهُم لَا يَشعُرُون ۝",
+            "latin": "WAHUM LAA YASY'URUUNA",
+            "tts": "وَهُم لَا يَشعُرُون",
+            "audio": "/api/audio/5/5/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "بَل عَجِبتَ وَيَسخَرُون ۝",
+            "latin": "BAL 'AJIBTA WAYASKHORUUNA",
+            "tts": "بَل عَجِبتَ وَيَسخَرُون",
+            "audio": "/api/audio/5/5/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "كَذَلِكَ نَفعَلُ بِالمُجرمِين ۝",
+            "latin": "KADZAALIKA NAF'ALU BILMUJRIMIINA",
+            "tts": "كَذَلِكَ نَفعَلُ بِالمُجرمِين",
+            "audio": "/api/audio/5/5/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "سَنَسِمُهُ عَلَى الخُرطُوم ۝",
+            "latin": "SANASIMUHU 'ALAA ALKHURTHUUMI",
+            "tts": "سَنَسِمُهُ عَلَى الخُرطُوم",
+            "audio": "/api/audio/5/5/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَهَذَا البَلَدِ الأَمِين ۝",
+            "latin": "WAHADZAA ALBALADI ALAMIINI",
+            "tts": "وَهَذَا البَلَدِ الأَمِين",
+            "audio": "/api/audio/5/5/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "مَا كَانُوا بِهِ يَستَمتِعُون ۝",
+            "latin": "MAA KAANUU BIHI YASTAMTI'UUNA",
+            "tts": "مَا كَانُوا بِهِ يَستَمتِعُون",
+            "audio": "/api/audio/5/5/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "وَمَا كَانَ مِنَ المُشرِكِين ۝",
+            "latin": "WAMAA KAANA MINA ALMUSYRIKIINA",
+            "tts": "وَمَا كَانَ مِنَ المُشرِكِين",
+            "audio": "/api/audio/5/5/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "هُم اليَومَ مُستَسلِمُون ۝",
+            "latin": "HUM ALYAUMA MUSTASLIMUUNA",
+            "tts": "هُم اليَومَ مُستَسلِمُون",
+            "audio": "/api/audio/5/5/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "صِرَاطَكَ المُستَقِيم ۝",
+            "latin": "SHIROOTHOQA ALMUSTAQIIMA",
+            "tts": "صِرَاطَكَ المُستَقِيم",
+            "audio": "/api/audio/5/5/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-06",
+      "jilid": 5,
+      "halaman": 6,
+      "judul_materi": "Bila waqaf/berhenti tanwin (fathah) dihilangkan dan dibaca panja",
+      "instruksi": {
+        "teks_arab": "يَومَ القِيَمَةِ وَزنًا ۝",
+        "latin": "",
+        "catatan_guru": "Bila waqaf/berhenti tanwin (fathah) dihilangkan dan dibaca panjang. Contoh: ABADAN dibaca ABADAA.",
+        "tts": "يَومَ القِيَمَةِ وَزنًا",
+        "audio_url": "/api/audio/5/6/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "يَومَ القِيَمَةِ وَزنًا ۝",
+            "latin": "YAUWA ALQIYAAMATI WAZNAN",
+            "tts": "يَومَ القِيَمَةِ وَزنًا",
+            "audio": "/api/audio/5/6/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "وَالعَدِيَتِ ضَبحًا ۝",
+            "latin": "WAL'AADIYAATI DHABHAN",
+            "tts": "وَالعَدِيَتِ ضَبحًا",
+            "audio": "/api/audio/5/6/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "فَالمُورِيَتِ قَدحًا ۝",
+            "latin": "FALMUURIYAATI QODHAN",
+            "tts": "فَالمُورِيَتِ قَدحًا",
+            "audio": "/api/audio/5/6/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "فَالمُغِيرَتِ صُبحًا ۝",
+            "latin": "FALMUGHIIROOTI SHUBHAN",
+            "tts": "فَالمُغِيرَتِ صُبحًا",
+            "audio": "/api/audio/5/6/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "فَأَثَرنَ بِهِ نَقعًا ۝",
+            "latin": "FA'ATSARNA BIHI NAQ'AN",
+            "tts": "فَأَثَرنَ بِهِ نَقعًا",
+            "audio": "/api/audio/5/6/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "فَوَسَطنَ بِهِ جَمعًا ۝",
+            "latin": "FAWASATHNA BIHI JAM'AN",
+            "tts": "فَوَسَطنَ بِهِ جَمعًا",
+            "audio": "/api/audio/5/6/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَخَلَقنَاكُم أَزوَاجًا ۝",
+            "latin": "WAKHOLAQNAAKUM AZWAAJAN",
+            "tts": "وَخَلَقنَاكُم أَزوَاجًا",
+            "audio": "/api/audio/5/6/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "وَجَعَلنَا نَومَكُم سُبَاتًا ۝",
+            "latin": "WAJA'ALNAA NAUMAKUM SUBAATAN",
+            "tts": "وَجَعَلنَا نَومَكُم سُبَاتًا",
+            "audio": "/api/audio/5/6/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "بِالأَخسَرِينَ أَعمَالًا ۝",
+            "latin": "BILAKHSARIINA A'MAALAN",
+            "tts": "بِالأَخسَرِينَ أَعمَالًا",
+            "audio": "/api/audio/5/6/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "يُحسِنُونَ صُنعًا ۝",
+            "latin": "YUHSINUUNA SHUN'AN",
+            "tts": "يُحسِنُونَ صُنعًا",
+            "audio": "/api/audio/5/6/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "كَانُوا مِن أَيَاتِنَا عَجَبًا ۝",
+            "latin": "KAANUU MIN AAYAATINAA 'AJABAN",
+            "tts": "كَانُوا مِن أَيَاتِنَا عَجَبًا",
+            "audio": "/api/audio/5/6/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَزِدنَاهُم هُدًى ۝",
+            "latin": "WAZIDNAAHUM HUDAN",
+            "tts": "وَزِدنَاهُم هُدًى",
+            "audio": "/api/audio/5/6/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "فَسَوفَ يَدعُوا ثُبُورًا ۝",
+            "latin": "FASAUFA YAD'UU TSUBUURON",
+            "tts": "فَسَوفَ يَدعُوا ثُبُورًا",
+            "audio": "/api/audio/5/6/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "وَيَصلَى سَعِيرًا ۝",
+            "latin": "WAYASHLAA SA'IIRON",
+            "tts": "وَيَصلَى سَعِيرًا",
+            "audio": "/api/audio/5/6/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-07",
+      "jilid": 5,
+      "halaman": 7,
+      "judul_materi": "Bila waqaf/berhenti (ta marbutah) berubah menjadi ha sukun/mati",
+      "instruksi": {
+        "teks_arab": "تَصلَى نَارًا حَامِيَة ۝",
+        "latin": "",
+        "catatan_guru": "Bila waqaf/berhenti (ta marbutah) berubah menjadi ha sukun/mati. Contoh: ANIYATIN dibaca ANIYAH.",
+        "tts": "تَصلَى نَارًا حَامِيَة",
+        "audio_url": "/api/audio/5/7/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "تَصلَى نَارًا حَامِيَة ۝",
+            "latin": "TASHLAA NAARON HAAMIYATAN",
+            "tts": "تَصلَى نَارًا حَامِيَة",
+            "audio": "/api/audio/5/7/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "تُسقَى مِن عَينٍ أَنِيَة ۝",
+            "latin": "TUSQOO MIN 'AININ AANIYATIN",
+            "tts": "تُسقَى مِن عَينٍ أَنِيَة",
+            "audio": "/api/audio/5/7/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "لَسَعيُهَا رَاضِيَة ۝",
+            "latin": "LASA'YUHAA ROODHIYATUN",
+            "tts": "لَسَعيُهَا رَاضِيَة",
+            "audio": "/api/audio/5/7/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "لَا تَسمَعُ فِيهَا لَاغِيَة ۝",
+            "latin": "LAA TASMA'U FIIHAA LAAGHIYATAN",
+            "tts": "لَا تَسمَعُ فِيهَا لَاغِيَة",
+            "audio": "/api/audio/5/7/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "مَا لَهُم بِهِ خَبرًا ۝",
+            "latin": "MAA LAHUM BIHI KHABARON",
+            "tts": "مَا لَهُم بِهِ خَبرًا",
+            "audio": "/api/audio/5/7/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "بِهَذَا الحَدِيثِ أَسَفًا ۝",
+            "latin": "BIHAADZAA ALHADIITSI ASAFAN",
+            "tts": "بِهَذَا الحَدِيثِ أَسَفًا",
+            "audio": "/api/audio/5/7/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "مَا نَحنُ بِمُستَيقِنِين ۝",
+            "latin": "MAA NAHNU BIMUSTAIQINIINA",
+            "tts": "مَا نَحنُ بِمُستَيقِنِين",
+            "audio": "/api/audio/5/7/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "وَهُوَ خَيرُ الحَكِمِين ۝",
+            "latin": "WAHUWA KHOIRU ALHAAKIMIINA",
+            "tts": "وَهُوَ خَيرُ الحَكِمِين",
+            "audio": "/api/audio/5/7/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "هَل أَتَاكَ حَدِيثُ الجُنُود ۝",
+            "latin": "HAL ATA AKA HADIITSU ALJUNUUDI",
+            "tts": "هَل أَتَاكَ حَدِيثُ الجُنُود",
+            "audio": "/api/audio/5/7/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "فِرعَونَ وَثَمُود ۝",
+            "latin": "FIR'AUNA WATSAMUUDA",
+            "tts": "فِرعَونَ وَثَمُود",
+            "audio": "/api/audio/5/7/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "إِذَا وَقَعَتِ الوَاقِعَة ۝",
+            "latin": "IDZAA WAQO'OTI ALWAAQI'ATU",
+            "tts": "إِذَا وَقَعَتِ الوَاقِعَة",
+            "audio": "/api/audio/5/7/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "لَيسَ لِوَقعَتِهَا كَاذِبَة ۝",
+            "latin": "LAISA LIWAQ'OTIHAA KAADZIBATUN",
+            "tts": "لَيسَ لِوَقعَتِهَا كَاذِبَة",
+            "audio": "/api/audio/5/7/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَالقَمَرِ إِذَا تَلَاهَا ۝",
+            "latin": "WALQOMARI IDZAA TALAAHAA",
+            "tts": "وَالقَمَرِ إِذَا تَلَاهَا",
+            "audio": "/api/audio/5/7/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "وَالأَرضِ وَمَا طَحَاهَا ۝",
+            "latin": "WALARDHI WAMAA THOHAAHAA",
+            "tts": "وَالأَرضِ وَمَا طَحَاهَا",
+            "audio": "/api/audio/5/7/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-08",
+      "jilid": 5,
+      "halaman": 8,
+      "judul_materi": "Latihan Terpadu Jilid 5 Halaman 8",
+      "instruksi": {
+        "teks_arab": "وَالقَمَرِ بِحُسبَانٍ ۝",
+        "latin": "",
+        "catatan_guru": "Waqaf, Tasydid, Alif Lam, Idgham & Mad",
+        "tts": "وَالقَمَرِ بِحُسبَانٍ",
+        "audio_url": "/api/audio/5/8/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَالقَمَرِ بِحُسبَانٍ ۝",
+            "latin": "WALQOMARI BIHUSBAANIN",
+            "tts": "وَالقَمَرِ بِحُسبَانٍ",
+            "audio": "/api/audio/5/8/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "وَوَضَعَ المِيزَانَ ۝",
+            "latin": "WAWADHO'A ALMIIZAANA",
+            "tts": "وَوَضَعَ المِيزَانَ",
+            "audio": "/api/audio/5/8/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "فَأَكثَرُوا فِيهَا الفَسَادَ ۝",
+            "latin": "FA'AKTSARUU FIIHAA ALFASAADA",
+            "tts": "فَأَكثَرُوا فِيهَا الفَسَادَ",
+            "audio": "/api/audio/5/8/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "يُضَعَّف لَهُمُ العَذَابُ ۝",
+            "latin": "YUDHO''AFU LAHUMU AL'ADZAABU",
+            "tts": "يُضَعَّف لَهُمُ العَذَابُ",
+            "audio": "/api/audio/5/8/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَتَضحَكُونَ وَلَا تَبكُونَ ۝",
+            "latin": "WATADHHAKUUNA WALAA TABKUUNA",
+            "tts": "وَتَضحَكُونَ وَلَا تَبكُونَ",
+            "audio": "/api/audio/5/8/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "ذَلِكَ الخِزيُ العَظِيمُ ۝",
+            "latin": "DZAALIKA ALKHIZYU AL'AZHIIMU",
+            "tts": "ذَلِكَ الخِزيُ العَظِيمُ",
+            "audio": "/api/audio/5/8/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "مَاكِثِينَ فِيهِ أَبَدًا ۝",
+            "latin": "MAAKITSIINA FIIHI ABADAN",
+            "tts": "مَاكِثِينَ فِيهِ أَبَدًا",
+            "audio": "/api/audio/5/8/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "هَل يَستَوِينَ مَثَلًا ۝",
+            "latin": "HAL YASTAWIINA MATSALAN",
+            "tts": "هَل يَستَوِينَ مَثَلًا",
+            "audio": "/api/audio/5/8/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَهُوَ بِالأُفُقِ الأَعلَى ۝",
+            "latin": "WAHUWA BILUFUQI ALA'LAA",
+            "tts": "وَهُوَ بِالأُفُقِ الأَعلَى",
+            "audio": "/api/audio/5/8/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "فَحَشرَ فَنَادَى ۝",
+            "latin": "FAHASYARO FANAADAA",
+            "tts": "فَحَشرَ فَنَادَى",
+            "audio": "/api/audio/5/8/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "أَلَم يَأتِكُم نَذِيرٌ ۝",
+            "latin": "ALAM YA'TIKUM NADZIIRUN",
+            "tts": "أَلَم يَأتِكُم نَذِيرٌ",
+            "audio": "/api/audio/5/8/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَهُوَ الحَكِيمُ الخَبِيرُ ۝",
+            "latin": "WAHUWA ALHAKIIMU ALKHOBIIRU",
+            "tts": "وَهُوَ الحَكِيمُ الخَبِيرُ",
+            "audio": "/api/audio/5/8/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "فَارتَقِبهُم وَاصطَبِر ۝",
+            "latin": "FARTAQIBHUM WASHTHABIR",
+            "tts": "فَارتَقِبهُم وَاصطَبِر",
+            "audio": "/api/audio/5/8/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "كَهشِيمِ المُحتَظِرِ ۝",
+            "latin": "KAHASYIIMI ALMUHTAZHIRI",
+            "tts": "كَهشِيمِ المُحتَظِرِ",
+            "audio": "/api/audio/5/8/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "وَنَمَارِقُ مَصفُوفَةٌ ۝",
+            "latin": "WANAMAARIQU MASHFUUFATUN",
+            "tts": "وَنَمَارِقُ مَصفُوفَةٌ",
+            "audio": "/api/audio/5/8/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "وَتَوَاصَوا بِالمَرحَمَةِ ۝",
+            "latin": "WATAWAASHOU BILMARHAMATI",
+            "tts": "وَتَوَاصَوا بِالمَرحَمَةِ",
+            "audio": "/api/audio/5/8/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-09",
+      "jilid": 5,
+      "halaman": 9,
+      "judul_materi": "Materi LAA A'BUDU - UULAA'IKA (لَا أَعبُدُ - أُولَئِكَ)",
+      "instruksi": {
+        "teks_arab": "لَا أَعبُدُ - أُولَئِكَ",
+        "latin": "LAA A'BUDU - UULAA'IKA",
+        "catatan_guru": "Dibaca panjang 5 harakat. Huruf و dianggap tidak ada.",
+        "tts": "لَا أَعبُدُ ، أُولَئِكَ",
+        "audio_url": "/api/audio/5/9/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "لَا أَعبُدُ مَا تَعبُدُون ۝",
+            "latin": "LAA A'BUDU MAA TA'BUDUUNA",
+            "tts": "لَا أَعبُدُ مَا تَعبُدُون",
+            "audio": "/api/audio/5/9/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "أُولَئِكَ هُمُ المُفلِحُون ۝",
+            "latin": "UULAA'IKA HUMU ALMUFLIHUUNA",
+            "tts": "أُولَئِكَ هُمُ المُفلِحُون",
+            "audio": "/api/audio/5/9/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "عَلَى أَثَارِهِم يَهرَعُون ۝",
+            "latin": "'ALAA AATSAARIHIM YAHRO'UUNA",
+            "tts": "عَلَى أَثَارِهِم يَهرَعُون",
+            "audio": "/api/audio/5/9/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "وَسَلَامٌ عَلَى المُرسَلِين ۝",
+            "latin": "WASALAAMUN 'ALAA ALMURSALIINA",
+            "tts": "وَسَلَامٌ عَلَى المُرسَلِين",
+            "audio": "/api/audio/5/9/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "أُولَئِكَ عَلَى هُدًى ۝",
+            "latin": "UULAA'IKA 'ALAA HUDAN",
+            "tts": "أُولَئِكَ عَلَى هُدًى",
+            "audio": "/api/audio/5/9/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "مَاكِثِينَ فِيهِ أَبَدًا ۝",
+            "latin": "MAAKITSIINA FIIHI ABADAN",
+            "tts": "مَاكِثِينَ فِيهِ أَبَدًا",
+            "audio": "/api/audio/5/9/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "أَلَم نَجعَلِ الأَرضَ مِهَادًا ۝",
+            "latin": "ALAM NAJ'ALI ALARDHO MIHAADAN",
+            "tts": "أَلَم نَجعَلِ الأَرضَ مِهَادًا",
+            "audio": "/api/audio/5/9/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "بِهَذَا الحَدِيثِ أَسَفًا ۝",
+            "latin": "BIHAADZAA ALHADIITSI ASAFAN",
+            "tts": "بِهَذَا الحَدِيثِ أَسَفًا",
+            "audio": "/api/audio/5/9/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "مِن أَولِيَاءَ ۝",
+            "latin": "MIN AULIYAA'A",
+            "tts": "مِن أَولِيَاءَ",
+            "audio": "/api/audio/5/9/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "أُولَئِكَ هُمُ الكَفَرَةُ الفَجَرَةُ ۝",
+            "latin": "UULAA'IKA HUMU ALKAFAROTU ALFAJAROTU",
+            "tts": "أُولَئِكَ هُمُ الكَفَرَةُ الفَجَرَةُ",
+            "audio": "/api/audio/5/9/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "لَا إِلَى هَؤُلَاءِ وَلَا إِلَى هَؤُلَاءِ ۝",
+            "latin": "LAA ILAA HAA'ULAA'I WALAA ILAA HAA'ULAA'I",
+            "tts": "لَا إِلَى هَؤُلَاءِ وَلَا إِلَى هَؤُلَاءِ",
+            "audio": "/api/audio/5/9/b6-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-10",
+      "jilid": 5,
+      "halaman": 10,
+      "judul_materi": "Materi INNA = INNA (إِنَّ = إِنَّ)",
+      "instruksi": {
+        "teks_arab": "إِنَّ = إِنَّ",
+        "latin": "INNA = INNA",
+        "catatan_guru": "Setiap bacaan yang menghadap tasydid (syaddah) suara ditekan, ditahan 2 harakat dan berdengung.",
+        "tts": "إِنَّ ، إِنَّ",
+        "audio_url": "/api/audio/5/10/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "أَنَّ",
+            "latin": "ANNA",
+            "tts": "أَنَّ",
+            "audio": "/api/audio/5/10/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "عَمَّ",
+            "latin": "'AMMA",
+            "tts": "عَمَّ",
+            "audio": "/api/audio/5/10/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "أَنَّ",
+            "latin": "ANNA",
+            "tts": "أَنَّ",
+            "audio": "/api/audio/5/10/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "عَمَّ",
+            "latin": "'AMMA",
+            "tts": "عَمَّ",
+            "audio": "/api/audio/5/10/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "إِنَّهُ - إِنَّهَا",
+            "latin": "INNAHU - INNAHAA",
+            "tts": "إِنَّهُ ، إِنَّهَا",
+            "audio": "/api/audio/5/10/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "أُمَّهُ - أُمَّهَا",
+            "latin": "UMMAHU - UMMAHAA",
+            "tts": "أُمَّهُ ، أُمَّهَا",
+            "audio": "/api/audio/5/10/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "إِنَّهُم كَانُوا مُجرمِين ۝",
+            "latin": "INNAHUM KAANUU MUJRIMIINA",
+            "tts": "إِنَّهُم كَانُوا مُجرمِين",
+            "audio": "/api/audio/5/10/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَإِنَّا إِلَيهِ رَاجِعُون ۝",
+            "latin": "WA'INNAA ILAIHI ROOJI'UUNA",
+            "tts": "وَإِنَّا إِلَيهِ رَاجِعُون",
+            "audio": "/api/audio/5/10/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "ثُمَّ أَدبَرَ يَسعَى ۝",
+            "latin": "TSUMMA ADBARO YAS'AA",
+            "tts": "ثُمَّ أَدبَرَ يَسعَى",
+            "audio": "/api/audio/5/10/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "فَإِنَّ الجَحِيمَ هِيَ المَأوَى ۝",
+            "latin": "FA'INNA ALJAHIIMA HIYA ALMA'WAA",
+            "tts": "فَإِنَّ الجَحِيمَ هِيَ المَأوَى",
+            "audio": "/api/audio/5/10/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "لَبِثِينَ فِيهَا أَحقَابًا ۝",
+            "latin": "LAABITSIINA FIIHAA AHQOOBAN",
+            "tts": "لَبِثِينَ فِيهَا أَحقَابًا",
+            "audio": "/api/audio/5/10/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "حَدَائِقَ وَأَعنَابًا ۝",
+            "latin": "HADAAA'IQO WA'A'NAABAN",
+            "tts": "حَدَائِقَ وَأَعنَابًا",
+            "audio": "/api/audio/5/10/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "إِنَّ هَذِهِ تَذكِرَةٌ ۝",
+            "latin": "INNA HAADZIHI TADZKHIROTUN",
+            "tts": "إِنَّ هَذِهِ تَذكِرَةٌ",
+            "audio": "/api/audio/5/10/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "ثُمَّ أَمَاتَهُ فَأَقبَرَهُ ۝",
+            "latin": "TSUMMA AMAATAHU FA'AQBOROHU",
+            "tts": "ثُمَّ أَمَاتَهُ فَأَقبَرَهُ",
+            "audio": "/api/audio/5/10/b6-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-11",
+      "jilid": 5,
+      "halaman": 11,
+      "judul_materi": "Masuk dengan suara dengung",
+      "instruksi": {
+        "teks_arab": "نْ ← ن/م",
+        "latin": "",
+        "catatan_guru": "Masuk dengan suara dengung.",
+        "tts": "نْ ← ن/م",
+        "audio_url": "/api/audio/5/11/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "خَيرٌ - نِسَاء ۝",
+            "latin": "KHOIRUN - NISAA'A",
+            "tts": "خَيرٌ ، نِسَاء",
+            "audio": "/api/audio/5/11/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "مِن - مَّاء ۝",
+            "latin": "MIN - MMAA'A",
+            "tts": "مِن ، مَّاء",
+            "audio": "/api/audio/5/11/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "وَمَا لَهُم مِّن نَّصِيرِين ۝",
+            "latin": "WAMAA LAHUM MIN NASHIIRIINA",
+            "tts": "وَمَا لَهُم مِّن نَّصِيرِين",
+            "audio": "/api/audio/5/11/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "هُوَ فِي ضَلَالٍ مُّبِين ۝",
+            "latin": "HUWA FII DHOLAALIN MUBIININ",
+            "tts": "هُوَ فِي ضَلَالٍ مُّبِين",
+            "audio": "/api/audio/5/11/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "عَلَى صِرَاطٍ مُّستَقِيم ۝",
+            "latin": "'ALAA SHIROOTHIN MUSTAQIIMIN",
+            "tts": "عَلَى صِرَاطٍ مُّستَقِيم",
+            "audio": "/api/audio/5/11/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "ثُمَّ دَمَّرنَا الآخَرِين ۝",
+            "latin": "TSUMMA DAMMARNAALAAKHORIINA",
+            "tts": "ثُمَّ دَمَّرنَا الآخَرِين",
+            "audio": "/api/audio/5/11/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "قَلِيلًا مَّا تَشكُرُون ۝",
+            "latin": "QOLIILAN MMAA TASYKURUUNA",
+            "tts": "قَلِيلًا مَّا تَشكُرُون",
+            "audio": "/api/audio/5/11/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "قَالَ إِنَّكُم مَّاكِثُون ۝",
+            "latin": "QOOLA INNAKUM MMAAKITSUUNA",
+            "tts": "قَالَ إِنَّكُم مَّاكِثُون",
+            "audio": "/api/audio/5/11/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "لِيَقضِيَ أَجَلٌ مُّسَمًّى ۝",
+            "latin": "LIYAQDHIYA AJALUN MUSAMMAN",
+            "tts": "لِيَقضِيَ أَجَلٌ مُّسَمًّى",
+            "audio": "/api/audio/5/11/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "إِنَّ كَيدِي مَتِينٌ ۝",
+            "latin": "INNA KAIDII MATIINUN",
+            "tts": "إِنَّ كَيدِي مَتِينٌ",
+            "audio": "/api/audio/5/11/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَلَن نُّعجِزَهُ هَرَبًا ۝",
+            "latin": "WALAN NU'JIZAHU HAROBAN",
+            "tts": "وَلَن نُّعجِزَهُ هَرَبًا",
+            "audio": "/api/audio/5/11/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "فَكُلُوا هَنِيئًا مَّرِيئًا ۝",
+            "latin": "FAKULUU HANII'AN MARII'AN",
+            "tts": "فَكُلُوا هَنِيئًا مَّرِيئًا",
+            "audio": "/api/audio/5/11/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "عَامِلَةٌ نَّاصِبَةٌ ۝",
+            "latin": "'AAMILATUN NAASHIBATUN",
+            "tts": "عَامِلَةٌ نَّاصِبَةٌ",
+            "audio": "/api/audio/5/11/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "خُشُبٌ مُّسَنَّدَةٌ ۝",
+            "latin": "KHUSYUBUN MUSANNADATUN",
+            "tts": "خُشُبٌ مُّسَنَّدَةٌ",
+            "audio": "/api/audio/5/11/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-12",
+      "jilid": 5,
+      "halaman": 12,
+      "judul_materi": "Al (Alif Lam) dianggap tidak ada",
+      "instruksi": {
+        "teks_arab": "ال...",
+        "latin": "",
+        "catatan_guru": "Al (Alif Lam) dianggap tidak ada.",
+        "tts": "ال",
+        "audio_url": "/api/audio/5/12/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَالنَّهَارِ",
+            "latin": "WANNAHAARI",
+            "tts": "وَالنَّهَارِ",
+            "audio": "/api/audio/5/12/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "وَالنَّاسِ",
+            "latin": "WANNASI",
+            "tts": "وَالنَّاسِ",
+            "audio": "/api/audio/5/12/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "بِالنُّذُرِ",
+            "latin": "BINNUDZURI",
+            "tts": "بِالنُّذُرِ",
+            "audio": "/api/audio/5/12/b1-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "فِي صُدُورِ النَّاسِ ۝",
+            "latin": "FII SHUDUURI ANNASI",
+            "tts": "فِي صُدُورِ النَّاسِ",
+            "audio": "/api/audio/5/12/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "الوَسوَاسِ الخَنَّاسِ ۝",
+            "latin": "ALWASWAASI ALKHONNAASI",
+            "tts": "الوَسوَاسِ الخَنَّاسِ",
+            "audio": "/api/audio/5/12/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَالنَّازِعَاتِ غَرقًا ۝",
+            "latin": "WANNA AZI'AATI GHORQON",
+            "tts": "وَالنَّازِعَاتِ غَرقًا",
+            "audio": "/api/audio/5/12/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَالنَّاشِطَاتِ نَشطًا ۝",
+            "latin": "WANNASYITHOOTI NASYTHON",
+            "tts": "وَالنَّاشِطَاتِ نَشطًا",
+            "audio": "/api/audio/5/12/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَكُنَّا نَخوضُ مَعَ الخَائِضِينَ ۝",
+            "latin": "WAKUNNAA NAKHUUDHU MA'A ALKHOAIDHIINA",
+            "tts": "وَكُنَّا نَخوضُ مَعَ الخَائِضِينَ",
+            "audio": "/api/audio/5/12/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "أَم كَانَ مِنَ الغَائِبِينَ ۝",
+            "latin": "AM KAANA MINA ALGHOO'IBIINA",
+            "tts": "أَم كَانَ مِنَ الغَائِبِينَ",
+            "audio": "/api/audio/5/12/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "إِنِّي لَكُم نَذِيرٌ مُّبِينٌ ۝",
+            "latin": "INNII LAKUM NADZIIRUN MUBIINUN",
+            "tts": "إِنِّي لَكُم نَذِيرٌ مُّبِينٌ",
+            "audio": "/api/audio/5/12/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "وَمَا لَكُم مِّن نَّاصِرِينَ ۝",
+            "latin": "WAMAA LAKUM MIN NAASHIRIINA",
+            "tts": "وَمَا لَكُم مِّن نَّاصِرِينَ",
+            "audio": "/api/audio/5/12/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "عَمَّ يَتَسَاءَلُونَ ۝",
+            "latin": "'AMMA YATASAA'ALUUNA",
+            "tts": "عَمَّ يَتَسَاءَلُونَ",
+            "audio": "/api/audio/5/12/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "عَنِ النَّبَإِ العَظِيمِ ۝",
+            "latin": "'ANI ANNABA'I AL'AZHIIMI",
+            "tts": "عَنِ النَّبَإِ العَظِيمِ",
+            "audio": "/api/audio/5/12/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "إِذَا كُنَّا عِظَامًا نَّخِرَةً ۝",
+            "latin": "IDZAA KUNNAA 'IZHOOMAN NAKHIROTAN",
+            "tts": "إِذَا كُنَّا عِظَامًا نَّخِرَةً",
+            "audio": "/api/audio/5/12/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "أُولَئِكَ أَصحَابُ الجَنَّةِ ۝",
+            "latin": "UULAA'IKA ASHHAABU ALJANNATI",
+            "tts": "أُولَئِكَ أَصحَابُ الجَنَّةِ",
+            "audio": "/api/audio/5/12/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-13",
+      "jilid": 5,
+      "halaman": 13,
+      "judul_materi": "Latihan Terpadu Jilid 5 Halaman 13",
+      "instruksi": {
+        "teks_arab": "النَّارِ ذَاتَ الوَقُودِ ۝",
+        "latin": "",
+        "catatan_guru": "Waqaf, Tasydid, Alif Lam, Idgham & Mad",
+        "tts": "النَّارِ ذَاتَ الوَقُودِ",
+        "audio_url": "/api/audio/5/13/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "النَّارِ ذَاتَ الوَقُودِ ۝",
+            "latin": "ANNAARI DZAATA ALWAQUUDI",
+            "tts": "النَّارِ ذَاتَ الوَقُودِ",
+            "audio": "/api/audio/5/13/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "إِذ هُم عَلَيهَا قُعُودٌ ۝",
+            "latin": "IDZ HUM 'ALAIHAA QU'UUDUN",
+            "tts": "إِذ هُم عَلَيهَا قُعُودٌ",
+            "audio": "/api/audio/5/13/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "إِنَّ جَهَنَّمَ كَانَت مِرصَادًا ۝",
+            "latin": "INNA JAHANNAMA KAANAT MIRSHOODAN",
+            "tts": "إِنَّ جَهَنَّمَ كَانَت مِرصَادًا",
+            "audio": "/api/audio/5/13/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "لِلطَّاغِينَ مَأبًا ۝",
+            "latin": "LITHTHOOGHIINA MA'ABAN",
+            "tts": "لِلطَّاغِينَ مَأبًا",
+            "audio": "/api/audio/5/13/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "إِنَّهُ لَمِنَ الكَاذِبِينَ ۝",
+            "latin": "INNAHU LAMINA ALKAADZIBIINA",
+            "tts": "إِنَّهُ لَمِنَ الكَاذِبِينَ",
+            "audio": "/api/audio/5/13/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "ثُمَّ أَغرَقنَا الآخَرِينَ ۝",
+            "latin": "TSUMMA AGHROQNAALAAKHORIINA",
+            "tts": "ثُمَّ أَغرَقنَا الآخَرِينَ",
+            "audio": "/api/audio/5/13/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَلَا تُبطِلُوا أَعمَالَكُم ۝",
+            "latin": "WALAA TUBTHILUU A'MAALAKUM",
+            "tts": "وَلَا تُبطِلُوا أَعمَالَكُم",
+            "audio": "/api/audio/5/13/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "ثُمَّ قَضَى أَجَلًا ۝",
+            "latin": "TSUMMA QODHOO AJALAN",
+            "tts": "ثُمَّ قَضَى أَجَلًا",
+            "audio": "/api/audio/5/13/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "فِيهَا سُرُرٌ مَّرفُوعَةٌ ۝",
+            "latin": "FIIHAA SURURUN MARFUU'ATUN",
+            "tts": "فِيهَا سُرُرٌ مَّرفُوعَةٌ",
+            "audio": "/api/audio/5/13/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "وَأَكوَابٌ مَّوضُوعَةٌ ۝",
+            "latin": "WA'AKWAABUN MAWDHUU'ATUN",
+            "tts": "وَأَكوَابٌ مَّوضُوعَةٌ",
+            "audio": "/api/audio/5/13/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "إِنَّ هَذَا لَشَيءٌ عَجِيبٌ ۝",
+            "latin": "INNA HAADZAA LASYAI'UN 'AJIIBUN",
+            "tts": "إِنَّ هَذَا لَشَيءٌ عَجِيبٌ",
+            "audio": "/api/audio/5/13/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "إِنَّهُ حَمِيدٌ مَّجِيدٌ ۝",
+            "latin": "INNAHU HAMIIDUN MAJIIDUN",
+            "tts": "إِنَّهُ حَمِيدٌ مَّجِيدٌ",
+            "audio": "/api/audio/5/13/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "إِنَّ إِلَينَا إِيَابَهُم ۝",
+            "latin": "INNA ILAINAA IYAABAHUM",
+            "tts": "إِنَّ إِلَينَا إِيَابَهُم",
+            "audio": "/api/audio/5/13/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "ثُمَّ إِنَّ عَلَينَا حِسَابَهُم ۝",
+            "latin": "TSUMMA INNA 'ALAINAA HISAABAHUM",
+            "tts": "ثُمَّ إِنَّ عَلَينَا حِسَابَهُم",
+            "audio": "/api/audio/5/13/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "فَادخُلِي فِي عِبَادِي ۝",
+            "latin": "FADKHULII FII 'IBAADII",
+            "tts": "فَادخُلِي فِي عِبَادِي",
+            "audio": "/api/audio/5/13/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "وَادخُلِي جَنَّتِي ۝",
+            "latin": "WADKHULII JANNATII",
+            "tts": "وَادخُلِي جَنَّتِي",
+            "audio": "/api/audio/5/13/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-14",
+      "jilid": 5,
+      "halaman": 14,
+      "judul_materi": "Setiap bacaan yang menghadap tasydid agar ditekan dan ditahan 2",
+      "instruksi": {
+        "teks_arab": "كَبَّرَ",
+        "latin": "",
+        "catatan_guru": "Setiap bacaan yang menghadap tasydid agar ditekan dan ditahan 2 harakat.",
+        "tts": "كَبَّرَ",
+        "audio_url": "/api/audio/5/14/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "كَبَّرَ",
+            "latin": "KABBARO",
+            "tts": "كَبَّرَ",
+            "audio": "/api/audio/5/14/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "يُكَبِّرُ",
+            "latin": "YUKABBIRU",
+            "tts": "يُكَبِّرُ",
+            "audio": "/api/audio/5/14/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "رَتَّلَ",
+            "latin": "ROTTALA",
+            "tts": "رَتَّلَ",
+            "audio": "/api/audio/5/14/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "يُرَتِّلُ",
+            "latin": "YUROTTILU",
+            "tts": "يُرَتِّلُ",
+            "audio": "/api/audio/5/14/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "أَثَّرَ",
+            "latin": "ATSTSARO",
+            "tts": "أَثَّرَ",
+            "audio": "/api/audio/5/14/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "يُؤَثِّرُ",
+            "latin": "YU'TSTSIRU",
+            "tts": "يُؤَثِّرُ",
+            "audio": "/api/audio/5/14/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "عَجَّلَ",
+            "latin": "'AJJALA",
+            "tts": "عَجَّلَ",
+            "audio": "/api/audio/5/14/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "يُعَجِّلُ",
+            "latin": "YU'AJJILU",
+            "tts": "يُعَجِّلُ",
+            "audio": "/api/audio/5/14/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "لَحَّنَ",
+            "latin": "LAHHANA",
+            "tts": "لَحَّنَ",
+            "audio": "/api/audio/5/14/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "يُلَحِّنُ",
+            "latin": "YULAHHINU",
+            "tts": "يُلَحِّنُ",
+            "audio": "/api/audio/5/14/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "سَخَّرَ",
+            "latin": "SAKHKHORO",
+            "tts": "سَخَّرَ",
+            "audio": "/api/audio/5/14/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "يُسَخِّرُ",
+            "latin": "YUSAKHKHIRU",
+            "tts": "يُسَخِّرُ",
+            "audio": "/api/audio/5/14/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "رَبِّ زِدنِي عِلمًا ۝",
+            "latin": "ROBBI ZIDNII 'ILMAN",
+            "tts": "رَبِّ زِدنِي عِلمًا",
+            "audio": "/api/audio/5/14/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "وَارزُقنِي فَهمًا ۝",
+            "latin": "WARZUQNII FAHMAN",
+            "tts": "وَارزُقنِي فَهمًا",
+            "audio": "/api/audio/5/14/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "أَلهَاكُمُ التَّكَاثُرُ ۝",
+            "latin": "ALHAAKUMU ATTAKAATSURU",
+            "tts": "أَلهَاكُمُ التَّكَاثُرُ",
+            "audio": "/api/audio/5/14/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "حَتَّى زُرتُمُ المَقَابِرَ ۝",
+            "latin": "HATTAA ZURTUMU ALMAQOOBIRO",
+            "tts": "حَتَّى زُرتُمُ المَقَابِرَ",
+            "audio": "/api/audio/5/14/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "إِنَّ الأَبرَارَ لَفِي نَعِيمٍ ۝",
+            "latin": "INNA ALABROORO LAFII NA'IIMIN",
+            "tts": "إِنَّ الأَبرَارَ لَفِي نَعِيمٍ",
+            "audio": "/api/audio/5/14/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَإِنَّ الفُجَّارَ لَفِي جَحِيمٍ ۝",
+            "latin": "WA'INNA ALFUJJAARO LAFII JAHIIMIN",
+            "tts": "وَإِنَّ الفُجَّارَ لَفِي جَحِيمٍ",
+            "audio": "/api/audio/5/14/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "سُبحَانَ الَّذِي سَخَّرَ لَنَا هَذَا ۝",
+            "latin": "SUBHAANA ALLADZII SAKHKHORO LANAA HAADZAA",
+            "tts": "سُبحَانَ الَّذِي سَخَّرَ لَنَا هَذَا",
+            "audio": "/api/audio/5/14/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "وَمَا كُنَّا لَهُ مُقرِنِينَ ۝",
+            "latin": "WAMAA KUNNAA LAHU MUQRINIINA",
+            "tts": "وَمَا كُنَّا لَهُ مُقرِنِينَ",
+            "audio": "/api/audio/5/14/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-15",
+      "jilid": 5,
+      "halaman": 15,
+      "judul_materi": "Latihan Terpadu Jilid 5 Halaman 15",
+      "instruksi": {
+        "teks_arab": "بَدَّلَ",
+        "latin": "",
+        "catatan_guru": "Waqaf, Tasydid, Alif Lam, Idgham & Mad",
+        "tts": "بَدَّلَ",
+        "audio_url": "/api/audio/5/15/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "بَدَّلَ",
+            "latin": "BADDALA",
+            "tts": "بَدَّلَ",
+            "audio": "/api/audio/5/15/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "يُبَدِّلُ",
+            "latin": "YUBADDILU",
+            "tts": "يُبَدِّلُ",
+            "audio": "/api/audio/5/15/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "أَذَّنَ",
+            "latin": "ADZDZANA",
+            "tts": "أَذَّنَ",
+            "audio": "/api/audio/5/15/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "يُؤَذِّنُ",
+            "latin": "YU'ADZDZINU",
+            "tts": "يُؤَذِّنُ",
+            "audio": "/api/audio/5/15/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "كَرَّمَ",
+            "latin": "KARROMA",
+            "tts": "كَرَّمَ",
+            "audio": "/api/audio/5/15/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "يُكَرِّمُ",
+            "latin": "YUKARRIMU",
+            "tts": "يُكَرِّمُ",
+            "audio": "/api/audio/5/15/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "وَذَّرَ",
+            "latin": "WADZDZARO",
+            "tts": "وَذَّرَ",
+            "audio": "/api/audio/5/15/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "يُوذَّرُ",
+            "latin": "YUUWADZDZARU",
+            "tts": "يُوذَّرُ",
+            "audio": "/api/audio/5/15/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "فَسَّرَ",
+            "latin": "FASSARO",
+            "tts": "فَسَّرَ",
+            "audio": "/api/audio/5/15/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "يُفَسِّرُ",
+            "latin": "YUFASSIRU",
+            "tts": "يُفَسِّرُ",
+            "audio": "/api/audio/5/15/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "بَشَّرَ",
+            "latin": "BASYSYARO",
+            "tts": "بَشَّرَ",
+            "audio": "/api/audio/5/15/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "يُبَشِّرُ",
+            "latin": "YUBASYSYIRU",
+            "tts": "يُبَشِّرُ",
+            "audio": "/api/audio/5/15/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَاثَرَ الحَيَاةَ الدُّنيَا ۝",
+            "latin": "WAATSARO ALHAYAATA ADDUNYAA",
+            "tts": "وَاثَرَ الحَيَاةَ الدُّنيَا",
+            "audio": "/api/audio/5/15/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "وَكَذَّبَ بِالحُسنَى ۝",
+            "latin": "WAKADZDZABA BILHUSNAA",
+            "tts": "وَكَذَّبَ بِالحُسنَى",
+            "audio": "/api/audio/5/15/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَالمَلَكُ عَلَى أَرجَائِهَا ۝",
+            "latin": "WALMALAKU 'ALAA ARJAAA'IHAA",
+            "tts": "وَالمَلَكُ عَلَى أَرجَائِهَا",
+            "audio": "/api/audio/5/15/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "فَكَذَّبُوهُ فَعَقَرُوهَا ۝",
+            "latin": "FAKADZDZABUUHU FA'AQORUUHAA",
+            "tts": "فَكَذَّبُوهُ فَعَقَرُوهَا",
+            "audio": "/api/audio/5/15/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "فِي صُحُفٍ مُّكَرَّمَةٍ ۝",
+            "latin": "FII SHUHUFIN MUKARROMATIN",
+            "tts": "فِي صُحُفٍ مُّكَرَّمَةٍ",
+            "audio": "/api/audio/5/15/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "مَّرفُوعَةٍ مُّطَهَّرَةٍ ۝",
+            "latin": "MARFUU'ATIN MUTHOHHAROTIN",
+            "tts": "مَّرفُوعَةٍ مُّطَهَّرَةٍ",
+            "audio": "/api/audio/5/15/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "مَا أَوحَى إِلَيكَ ۝",
+            "latin": "MAA AUWHAA ILAIKA",
+            "tts": "مَا أَوحَى إِلَيكَ",
+            "audio": "/api/audio/5/15/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "سَنَدعُ الزَّبَانِيَةَ ۝",
+            "latin": "SANAD'U AZZABAANIYATA",
+            "tts": "سَنَدعُ الزَّبَانِيَةَ",
+            "audio": "/api/audio/5/15/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "وَهُوَ السَّمِيعُ العَلِيمُ ۝",
+            "latin": "WAHUWA ASSAMII'U AL'ALIIMU",
+            "tts": "وَهُوَ السَّمِيعُ العَلِيمُ",
+            "audio": "/api/audio/5/15/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "لَنَكُونَنَّ مِنَ الشَّاكِرِينَ ۝",
+            "latin": "LANAKUUNANNA MINA ASYSYAAKIRIINA",
+            "tts": "لَنَكُونَنَّ مِنَ الشَّاكِرِينَ",
+            "audio": "/api/audio/5/15/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-16",
+      "jilid": 5,
+      "halaman": 16,
+      "judul_materi": "Latihan Terpadu Jilid 5 Halaman 16",
+      "instruksi": {
+        "teks_arab": "نَصَّحَ",
+        "latin": "",
+        "catatan_guru": "Waqaf, Tasydid, Alif Lam, Idgham & Mad",
+        "tts": "نَصَّحَ",
+        "audio_url": "/api/audio/5/16/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "نَصَّحَ",
+            "latin": "NASHSHOHA",
+            "tts": "نَصَّحَ",
+            "audio": "/api/audio/5/16/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "يُنَصِّحُ",
+            "latin": "YUNASHSHIHU",
+            "tts": "يُنَصِّحُ",
+            "audio": "/api/audio/5/16/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "فَضَّلَ",
+            "latin": "FADHDHALA",
+            "tts": "فَضَّلَ",
+            "audio": "/api/audio/5/16/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "يُفَضِّلُ",
+            "latin": "YUFADHDHILU",
+            "tts": "يُفَضِّلُ",
+            "audio": "/api/audio/5/16/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "خَطَّأَ",
+            "latin": "KHATHTHO'A",
+            "tts": "خَطَّأَ",
+            "audio": "/api/audio/5/16/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "يُخَطِّئُ",
+            "latin": "YUKHATHTHI'U",
+            "tts": "يُخَطِّئُ",
+            "audio": "/api/audio/5/16/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "نَظَّفَ",
+            "latin": "NAZHZHAFA",
+            "tts": "نَظَّفَ",
+            "audio": "/api/audio/5/16/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "يُنَظِّفُ",
+            "latin": "YUNAZHZHIFU",
+            "tts": "يُنَظِّفُ",
+            "audio": "/api/audio/5/16/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "صَعَّبَ",
+            "latin": "SHO''ABA",
+            "tts": "صَعَّبَ",
+            "audio": "/api/audio/5/16/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "يُصَعِّبُ",
+            "latin": "YUSHO''IBU",
+            "tts": "يُصَعِّبُ",
+            "audio": "/api/audio/5/16/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "صَغَّرَ",
+            "latin": "SHOGHGHORO",
+            "tts": "صَغَّرَ",
+            "audio": "/api/audio/5/16/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "يُصَغِّرُ",
+            "latin": "YUSHOGHGHIRU",
+            "tts": "يُصَغِّرُ",
+            "audio": "/api/audio/5/16/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَالسَّمَاءِ وَالطَّارِقِ ۝",
+            "latin": "WASSAMAA'I WATHTHOORIQI",
+            "tts": "وَالسَّمَاءِ وَالطَّارِقِ",
+            "audio": "/api/audio/5/16/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "وَمَا أَدرَاكَ مَا الطَّارِقُ ۝",
+            "latin": "WAMAA ADROOKA MAATHTHOORIQU",
+            "tts": "وَمَا أَدرَاكَ مَا الطَّارِقُ",
+            "audio": "/api/audio/5/16/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَإِذَا الجَحِيمُ سُعِّرَت ۝",
+            "latin": "WA'IDZAA ALJAHIIMU SU''IROT",
+            "tts": "وَإِذَا الجَحِيمُ سُعِّرَت",
+            "audio": "/api/audio/5/16/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "وَإِذَا الجَنَّةُ أُزلِفَت ۝",
+            "latin": "WA'IDZAA ALJANNATU UZLIFAT",
+            "tts": "وَإِذَا الجَنَّةُ أُزلِفَت",
+            "audio": "/api/audio/5/16/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَمَا هُم عَنهَا بِغَائِبِينَ ۝",
+            "latin": "WAMAA HUM 'ANHAA BIGHOO'IBIINA",
+            "tts": "وَمَا هُم عَنهَا بِغَائِبِينَ",
+            "audio": "/api/audio/5/16/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "إِنَّ الَّذِينَ يَغُضُّونَ أَصوَاتَهُم ۝",
+            "latin": "INNA ALLADZIINA YAGHUDHDHUUNA ASHWAATAHUM",
+            "tts": "إِنَّ الَّذِينَ يَغُضُّونَ أَصوَاتَهُم",
+            "audio": "/api/audio/5/16/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَالحَقُّنِي بِالصَّالِحِينَ ۝",
+            "latin": "WALHAQQNII BISHSHOOLIHIINA",
+            "tts": "وَالحَقُّنِي بِالصَّالِحِينَ",
+            "audio": "/api/audio/5/16/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "وَإِنَّهُ لَمِنَ الصَّادِقِينَ ۝",
+            "latin": "WA'INNAHU LAMINA ASHSHAADIQIINA",
+            "tts": "وَإِنَّهُ لَمِنَ الصَّادِقِينَ",
+            "audio": "/api/audio/5/16/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "وَبِئسَ مَثوَى الظَّالِمِينَ ۝",
+            "latin": "WABI'SA MATSWAA AZHZHOOLIMIINA",
+            "tts": "وَبِئسَ مَثوَى الظَّالِمِينَ",
+            "audio": "/api/audio/5/16/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "وَالسَّوءُ عَلَى الكَافِرِينَ ۝",
+            "latin": "WASSAU'U 'ALAA ALKAAFIRINA",
+            "tts": "وَالسَّوءُ عَلَى الكَافِرِينَ",
+            "audio": "/api/audio/5/16/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-17",
+      "jilid": 5,
+      "halaman": 17,
+      "judul_materi": "Latihan Terpadu Jilid 5 Halaman 17",
+      "instruksi": {
+        "teks_arab": "خَفَّفَ",
+        "latin": "",
+        "catatan_guru": "Waqaf, Tasydid, Alif Lam, Idgham & Mad",
+        "tts": "خَفَّفَ",
+        "audio_url": "/api/audio/5/17/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "خَفَّفَ",
+            "latin": "KHOFFAFA",
+            "tts": "خَفَّفَ",
+            "audio": "/api/audio/5/17/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "يُخَفِّفُ",
+            "latin": "YUKHOFFIFU",
+            "tts": "يُخَفِّفُ",
+            "audio": "/api/audio/5/17/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "وَقَّظَ",
+            "latin": "WAQQOZHO",
+            "tts": "وَقَّظَ",
+            "audio": "/api/audio/5/17/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "يُوَقِّظُ",
+            "latin": "YUWAQQIZHU",
+            "tts": "يُوَقِّظُ",
+            "audio": "/api/audio/5/17/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "سَكَّنَ",
+            "latin": "SAKKANA",
+            "tts": "سَكَّنَ",
+            "audio": "/api/audio/5/17/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "يُسَكِّنُ",
+            "latin": "YUSAKKINU",
+            "tts": "يُسَكِّنُ",
+            "audio": "/api/audio/5/17/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "عَلَّمَ",
+            "latin": "'ALLAMA",
+            "tts": "عَلَّمَ",
+            "audio": "/api/audio/5/17/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "يُعَلِّمُ",
+            "latin": "YU'ALLIMU",
+            "tts": "يُعَلِّمُ",
+            "audio": "/api/audio/5/17/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "أَمَّنَ",
+            "latin": "AMMANA",
+            "tts": "أَمَّنَ",
+            "audio": "/api/audio/5/17/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "يُؤَمِّنُ",
+            "latin": "YU'AMMINU",
+            "tts": "يُؤَمِّنُ",
+            "audio": "/api/audio/5/17/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "مَنَّعَ",
+            "latin": "MANNA'A",
+            "tts": "مَنَّعَ",
+            "audio": "/api/audio/5/17/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "يُمَنِّعُ",
+            "latin": "YUMANNI'U",
+            "tts": "يُمَنِّعُ",
+            "audio": "/api/audio/5/17/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "كَأَنَّهُم لُؤلُؤٌ مَّكنُونٌ ۝",
+            "latin": "KA'ANNAHUM LU'LU'UN MAKNUUNUN",
+            "tts": "كَأَنَّهُم لُؤلُؤٌ مَّكنُونٌ",
+            "audio": "/api/audio/5/17/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "عَلَى سُرُرٍ مُّتَقَابِلِينَ ۝",
+            "latin": "'ALAA SURURIN MUTAQOOBILIINA",
+            "tts": "عَلَى سُرُرٍ مُّتَقَابِلِينَ",
+            "audio": "/api/audio/5/17/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَلَقَد مَكَّنَّاهُم فِيمَا ۝",
+            "latin": "WALAQOD MAKKANNA AHUM FIIMAA",
+            "tts": "وَلَقَد مَكَّنَّاهُم فِيمَا",
+            "audio": "/api/audio/5/17/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "إِن مَّكَّنَّاكُم فِيهِ ۝",
+            "latin": "IN MAKKANNA AKUM FIIHI",
+            "tts": "إِن مَّكَّنَّاكُم فِيهِ",
+            "audio": "/api/audio/5/17/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "أَرَءَيتَ الَّذِي يَنهَى ۝",
+            "latin": "ARO'AITA ALLADZII YANHAA",
+            "tts": "أَرَءَيتَ الَّذِي يَنهَى",
+            "audio": "/api/audio/5/17/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "عَبدًا إِذَا صَلَّى ۝",
+            "latin": "'ABDAN IDZAA SHOLLAA",
+            "tts": "عَبدًا إِذَا صَلَّى",
+            "audio": "/api/audio/5/17/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "حَقًّا عَلَى المُحسِنِينَ ۝",
+            "latin": "HAQQON 'ALAA ALMUHSINIINA",
+            "tts": "حَقًّا عَلَى المُحسِنِينَ",
+            "audio": "/api/audio/5/17/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "وَإِلَّا تَغفِرلِي وَتَرحَمنِي ۝",
+            "latin": "WA'ILLAA TAGHFIRLII WATARHAMNII",
+            "tts": "وَإِلَّا تَغفِرلِي وَتَرحَمنِي",
+            "audio": "/api/audio/5/17/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "مِن عَسَلٍ مُّصَفًّى ۝",
+            "latin": "MIN 'ASALIN MUSHOFFAN",
+            "tts": "مِن عَسَلٍ مُّصَفًّى",
+            "audio": "/api/audio/5/17/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "وَاتَّبَعَ هَوَاهُ فَتَردَى ۝",
+            "latin": "WATTABA'A HAWAAHU FATARODAA",
+            "tts": "وَاتَّبَعَ هَوَاهُ فَتَردَى",
+            "audio": "/api/audio/5/17/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-18",
+      "jilid": 5,
+      "halaman": 18,
+      "judul_materi": "Latihan Terpadu Jilid 5 Halaman 18",
+      "instruksi": {
+        "teks_arab": "وَالشَّمسِ وَضُحَاهَا ۝",
+        "latin": "",
+        "catatan_guru": "Waqaf, Tasydid, Alif Lam, Idgham & Mad",
+        "tts": "وَالشَّمسِ وَضُحَاهَا",
+        "audio_url": "/api/audio/5/18/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَالشَّمسِ وَضُحَاهَا ۝",
+            "latin": "WASYSYAMSI WADHUHAAHAA",
+            "tts": "وَالشَّمسِ وَضُحَاهَا",
+            "audio": "/api/audio/5/18/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "وَالقَمَرِ إِذَا تَلَاهَا ۝",
+            "latin": "WALQOMARI IDZAA TALAAHAA",
+            "tts": "وَالقَمَرِ إِذَا تَلَاهَا",
+            "audio": "/api/audio/5/18/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "الَّذِي خَلَقَ فَسَوَّى ۝",
+            "latin": "ALLADZII KHOLAQO FASAWWAA",
+            "tts": "الَّذِي خَلَقَ فَسَوَّى",
+            "audio": "/api/audio/5/18/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "وَالَّذِي قَدَّرَ فَهَدَى ۝",
+            "latin": "WALLADZII QODDARO FAHADAA",
+            "tts": "وَالَّذِي قَدَّرَ فَهَدَى",
+            "audio": "/api/audio/5/18/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَإِبرَاهِيمَ الَّذِي وَفَّى ۝",
+            "latin": "WA'IBROOHIIMA ALLADZII WAFFAA",
+            "tts": "وَإِبرَاهِيمَ الَّذِي وَفَّى",
+            "audio": "/api/audio/5/18/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "أَفَرَءَيتَ اللَّاتَ وَالعُزَّى ۝",
+            "latin": "AFARO'AITA ALLAATA WAL'UZZAA",
+            "tts": "أَفَرَءَيتَ اللَّاتَ وَالعُزَّى",
+            "audio": "/api/audio/5/18/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَالنَّجمِ إِذَا هَوَى ۝",
+            "latin": "WANNAJMI IDZAA HAWAA",
+            "tts": "وَالنَّجمِ إِذَا هَوَى",
+            "audio": "/api/audio/5/18/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "مَا ضَلَّ صَاحِبُكُم وَمَا غَوَى ۝",
+            "latin": "MAA DHOLLA SHOOHIBUKUM WAMAA GHOWAA",
+            "tts": "مَا ضَلَّ صَاحِبُكُم وَمَا غَوَى",
+            "audio": "/api/audio/5/18/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَإِذَا الأَرضُ مُدَّت ۝",
+            "latin": "WA'IDZAA ALARDHU MUDDAT",
+            "tts": "وَإِذَا الأَرضُ مُدَّت",
+            "audio": "/api/audio/5/18/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "وَأَلقَت مَا فِيهَا وَتَخَلَّت ۝",
+            "latin": "WA'ALQOT MAA FIIHAA TAKHOLLAT",
+            "tts": "وَأَلقَت مَا فِيهَا وَتَخَلَّت",
+            "audio": "/api/audio/5/18/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "إِنَّهُ عَلَى رَجعِهِ لَقَادِرٌ ۝",
+            "latin": "INNAHU 'ALAA ROJ'IHI LAQOODIRUN",
+            "tts": "إِنَّهُ عَلَى رَجعِهِ لَقَادِرٌ",
+            "audio": "/api/audio/5/18/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "يَومَ تُبلَى السَّرَائِرُ ۝",
+            "latin": "YAUMA TUBLAA ASSAROO'IRU",
+            "tts": "يَومَ تُبلَى السَّرَائِرُ",
+            "audio": "/api/audio/5/18/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَفَاكِهَةٍ مِّمَّا يَتَخَيَّرُونَ ۝",
+            "latin": "WAFAAKIHATIN MIMMAA YATAKHOYYARUUNA",
+            "tts": "وَفَاكِهَةٍ مِّمَّا يَتَخَيَّرُونَ",
+            "audio": "/api/audio/5/18/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "وَلَحمِ طَيرٍ مِّمَّا يَشتَهُونَ ۝",
+            "latin": "WALAHMI THOIRIN MIMMAA YASYTAHUUNA",
+            "tts": "وَلَحمِ طَيرٍ مِّمَّا يَشتَهُونَ",
+            "audio": "/api/audio/5/18/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "وَرَبُّ أَبَائِكُمُ الأَوَّلِينَ ۝",
+            "latin": "WAROBBU AABAAA'IKUMU ALAWWALIINA",
+            "tts": "وَرَبُّ أَبَائِكُمُ الأَوَّلِينَ",
+            "audio": "/api/audio/5/18/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "هُوَ التَّوَّابُ الرَّحِيمُ ۝",
+            "latin": "HUWA ATTAWWAABU ARROHIIMU",
+            "tts": "هُوَ التَّوَّابُ الرَّحِيمُ",
+            "audio": "/api/audio/5/18/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-19",
+      "jilid": 5,
+      "halaman": 19,
+      "judul_materi": "Materi AKFARTUM BA'DA IIMAANIKUM (أَكفَرتُم بَعدَ إِيمَانِكُم)",
+      "instruksi": {
+        "teks_arab": "أَكفَرتُم بَعدَ إِيمَانِكُم",
+        "latin": "AKFARTUM BA'DA IIMAANIKUM",
+        "catatan_guru": "Nun sukun/tanwin ketemu ba dibaca dengung.",
+        "tts": "أَكفَرتُم بَعدَ إِيمَانِكُم",
+        "audio_url": "/api/audio/5/19/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "فَبَشِّرهُم بِعَذَابٍ أَلِيمٍ ۝",
+            "latin": "FABASYSYIRHUM BI'ADZAABIN ALIIMIN",
+            "tts": "فَبَشِّرهُم بِعَذَابٍ أَلِيمٍ",
+            "audio": "/api/audio/5/19/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "وَزَوَّجنَهُم بِحُورٍ عِينٍ ۝",
+            "latin": "WAZAWWAJNAAHUM BIHUURIN 'IININ",
+            "tts": "وَزَوَّجنَهُم بِحُورٍ عِينٍ",
+            "audio": "/api/audio/5/19/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "نَوَّرَ - يُنَوِّرُ",
+            "latin": "NAWWARO - YUNAWWIRU",
+            "tts": "نَوَّرَ ، يُنَوِّرُ",
+            "audio": "/api/audio/5/19/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "سَهَّلَ - يُسَهِّلُ",
+            "latin": "SAHHALA - YUSAHHILU",
+            "tts": "سَهَّلَ ، يُسَهِّلُ",
+            "audio": "/api/audio/5/19/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "بَيَّنَ - يُبَيِّنُ",
+            "latin": "BAYYANA - YUBAYYINU",
+            "tts": "بَيَّنَ ، يُبَيِّنُ",
+            "audio": "/api/audio/5/19/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "نَبَّأَ - يُنَبِّئُ",
+            "latin": "NABBA'A - YUNABBI'U",
+            "tts": "نَبَّأَ ، يُنَبِّئُ",
+            "audio": "/api/audio/5/19/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "إِلَّا أَسَاطِيرُ الأَوَّلِينَ ۝",
+            "latin": "ILLAA ASAATHIIRU ALAWWALIINA",
+            "tts": "إِلَّا أَسَاطِيرُ الأَوَّلِينَ",
+            "audio": "/api/audio/5/19/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "كَأَنَّهُنَّ بَيضٌ مَّكنُونٌ ۝",
+            "latin": "KA'ANNAHUNNA BAIDHUN MAKNUUNUN",
+            "tts": "كَأَنَّهُنَّ بَيضٌ مَّكنُونٌ",
+            "audio": "/api/audio/5/19/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "عَلَيهِم بِالإِثمِ وَالعُدوَانِ ۝",
+            "latin": "'ALAIHIM BILITSMI WAL'UDWAANI",
+            "tts": "عَلَيهِم بِالإِثمِ وَالعُدوَانِ",
+            "audio": "/api/audio/5/19/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "وَهُوَ خَيرُ الرَّازِقِينَ ۝",
+            "latin": "WAHUWA KHOIRU ARROOZI QIINA",
+            "tts": "وَهُوَ خَيرُ الرَّازِقِينَ",
+            "audio": "/api/audio/5/19/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَيُطَهِّرَكُم تَطهيرًا ۝",
+            "latin": "WAYUTHOHHIRUKUM TATHHIIRON",
+            "tts": "وَيُطَهِّرَكُم تَطهيرًا",
+            "audio": "/api/audio/5/19/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَإِنَّكَ لَمِنَ المُرسَلِينَ ۝",
+            "latin": "WA'INNAKA LAMINA ALMURSALIINA",
+            "tts": "وَإِنَّكَ لَمِنَ المُرسَلِينَ",
+            "audio": "/api/audio/5/19/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَكَفَّرَ عَنهُم سَيِّئَاتِهِم ۝",
+            "latin": "WAKAFFARO 'ANHUM SAYYI'AATIHIM",
+            "tts": "وَكَفَّرَ عَنهُم سَيِّئَاتِهِم",
+            "audio": "/api/audio/5/19/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "وَتَوَفَّنَا مَعَ الأَبرَارِ ۝",
+            "latin": "WATAWAFFANAA MA'A ALABROORI",
+            "tts": "وَتَوَفَّنَا مَعَ الأَبرَارِ",
+            "audio": "/api/audio/5/19/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-20",
+      "jilid": 5,
+      "halaman": 20,
+      "judul_materi": "Latihan Terpadu Jilid 5 Halaman 20",
+      "instruksi": {
+        "teks_arab": "لَا يُكَلِّفُ",
+        "latin": "",
+        "catatan_guru": "Waqaf, Tasydid, Alif Lam, Idgham & Mad",
+        "tts": "لَا يُكَلِّفُ",
+        "audio_url": "/api/audio/5/20/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "لَا يُكَلِّفُ",
+            "latin": "LAA YUKALLIFU",
+            "tts": "لَا يُكَلِّفُ",
+            "audio": "/api/audio/5/20/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "وَلَا تُحَمِّلنَا",
+            "latin": "WALAA TUHAMMILNAA",
+            "tts": "وَلَا تُحَمِّلنَا",
+            "audio": "/api/audio/5/20/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "رَبَّنَا اطمِس",
+            "latin": "ROBBANAA ATHMIS",
+            "tts": "رَبَّنَا اطمِس",
+            "audio": "/api/audio/5/20/b1-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "إِلَّا ذُرِّيَّةً",
+            "latin": "ILLAA DZURRIYYATAN",
+            "tts": "إِلَّا ذُرِّيَّةً",
+            "audio": "/api/audio/5/20/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "فِي شَكٍّ",
+            "latin": "FII SYAKKIN",
+            "tts": "فِي شَكٍّ",
+            "audio": "/api/audio/5/20/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "فَالمُدَّثِّرُ",
+            "latin": "FALMUDDATSTSIRU",
+            "tts": "فَالمُدَّثِّرُ",
+            "audio": "/api/audio/5/20/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "يَفِرُّ المَرءُ",
+            "latin": "YAFIRRU ALMAR'U",
+            "tts": "يَفِرُّ المَرءُ",
+            "audio": "/api/audio/5/20/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "هُوَ الطَّاغُوتُ",
+            "latin": "HUWA ATHTHOOGHUUTU",
+            "tts": "هُوَ الطَّاغُوتُ",
+            "audio": "/api/audio/5/20/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "مِنَ الشَّيطَانِ",
+            "latin": "MINA ASYSYAITHOONI",
+            "tts": "مِنَ الشَّيطَانِ",
+            "audio": "/api/audio/5/20/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "الضَّلَالَةَ",
+            "latin": "ADHDHOLAALATA",
+            "tts": "الضَّلَالَةَ",
+            "audio": "/api/audio/5/20/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "بِالغُدُوِّ",
+            "latin": "BILGHUDUWWI",
+            "tts": "بِالغُدُوِّ",
+            "audio": "/api/audio/5/20/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "أَمِنَ السُّفَهَاءُ",
+            "latin": "AMINA ASSUFAHAA'U",
+            "tts": "أَمِنَ السُّفَهَاءُ",
+            "audio": "/api/audio/5/20/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "جُيُوبِهِنَّ",
+            "latin": "JUYUUBIHINNA",
+            "tts": "جُيُوبِهِنَّ",
+            "audio": "/api/audio/5/20/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "أَو أَبَائِهِنَّ",
+            "latin": "AU AABAAA'IHINNA",
+            "tts": "أَو أَبَائِهِنَّ",
+            "audio": "/api/audio/5/20/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "أَوِ التَّابِعِينَ",
+            "latin": "AWI ATTAABI'IINA",
+            "tts": "أَوِ التَّابِعِينَ",
+            "audio": "/api/audio/5/20/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "لَا شَرقِيَّةٍ",
+            "latin": "LAA SYARQIYYATIN",
+            "tts": "لَا شَرقِيَّةٍ",
+            "audio": "/api/audio/5/20/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "لِلمُتَّقِينَ",
+            "latin": "LILMUTTAQIINA",
+            "tts": "لِلمُتَّقِينَ",
+            "audio": "/api/audio/5/20/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "الَّذِينَ اشتَرَوُا",
+            "latin": "ALLADZIINA ASYTAROU",
+            "tts": "الَّذِينَ اشتَرَوُا",
+            "audio": "/api/audio/5/20/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "ثُمَّ اقضُوا",
+            "latin": "TSUMMA AQDHOO",
+            "tts": "ثُمَّ اقضُوا",
+            "audio": "/api/audio/5/20/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "وَمَلَائِكَتِهِ",
+            "latin": "WAMALAAA'IKATIHI",
+            "tts": "وَمَلَائِكَتِهِ",
+            "audio": "/api/audio/5/20/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "فِي السَّرَّاءِ",
+            "latin": "FIISSARROO'I",
+            "tts": "فِي السَّرَّاءِ",
+            "audio": "/api/audio/5/20/b7-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "وَالضَّرَّاءِ",
+            "latin": "WADHDHORROO'I",
+            "tts": "وَالضَّرَّاءِ",
+            "audio": "/api/audio/5/20/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "أُولَئِكَ هُمُ",
+            "latin": "UULAA'IKA HUMU",
+            "tts": "أُولَئِكَ هُمُ",
+            "audio": "/api/audio/5/20/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-21",
+      "jilid": 5,
+      "halaman": 21,
+      "judul_materi": "Latihan Terpadu Jilid 5 Halaman 21",
+      "instruksi": {
+        "teks_arab": "قَد أَفلَحَ المُؤمِنُونَ ① الَّذِينَ هُم فِي صَلَاتِهِم خَاشِعُونَ",
+        "latin": "",
+        "catatan_guru": "Waqaf, Tasydid, Alif Lam, Idgham & Mad",
+        "tts": "قَد أَفلَحَ المُؤمِنُونَ ① الَّذِينَ هُم فِي صَلَاتِهِم خَاشِعُونَ",
+        "audio_url": "/api/audio/5/21/intro.mp3"
+      },
+      "layout_kolom": 1,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "قَد أَفلَحَ المُؤمِنُونَ ① الَّذِينَ هُم فِي صَلَاتِهِم خَاشِعُونَ",
+            "latin": "QOD AFLAHA ALMU'MINUUNA 1 ALLADZIINA HUM FII SHOLAATIHIM KHOOSYI'UUNA",
+            "tts": "قَد أَفلَحَ المُؤمِنُونَ ① الَّذِينَ هُم فِي صَلَاتِهِم خَاشِعُونَ",
+            "audio": "/api/audio/5/21/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "وَالَّذِينَ هُم عَنِ اللَّغوِ مُعرِضُونَ ② وَالَّذِينَ هُم",
+            "latin": "WALLADZIINA HUM 'ANI ALLAGHWI MU'RIDHUUNA 2 WALLADZIINA HUM",
+            "tts": "وَالَّذِينَ هُم عَنِ اللَّغوِ مُعرِضُونَ ② وَالَّذِينَ هُم",
+            "audio": "/api/audio/5/21/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "لِلزَّكَاةِ فَاعِلُونَ ④ وَالَّذِينَ هُم لِفُرُوجِهِم حَافِظُونَ ⑤",
+            "latin": "LIZZAKAATI FAA'ILUUNA 4 WALLADZIINA HUM LIFURUUJIHIM HAAFIZHUUNA 5",
+            "tts": "لِلزَّكَاةِ فَاعِلُونَ ④ وَالَّذِينَ هُم لِفُرُوجِهِم حَافِظُونَ ⑤",
+            "audio": "/api/audio/5/21/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "إِلَّا عَلَى أَزوَاجِهِم أَو مَا مَلَكَت أَيمَانُهُم فَإِنَّهُم",
+            "latin": "ILLAA 'ALAA AZWAAJIHIM AU MAA MALAKAT AIMAANUHUM FA'INNAHUM",
+            "tts": "إِلَّا عَلَى أَزوَاجِهِم أَو مَا مَلَكَت أَيمَانُهُم فَإِنَّهُم",
+            "audio": "/api/audio/5/21/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "غَيرُ مَلُومِينَ ⑥ فَمَنِ ابتَغَى وَرَاءَ ذَلِكَ فَأُولَئِكَ هُمُ",
+            "latin": "GHOIRU MALUUMIINA 6 FAMANI IBTAGHOO WAROO'A DZAALIKA FA'UULAA'IKA HUMU",
+            "tts": "غَيرُ مَلُومِينَ ⑥ فَمَنِ ابتَغَى وَرَاءَ ذَلِكَ فَأُولَئِكَ هُمُ",
+            "audio": "/api/audio/5/21/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "العَادُونَ ⑦ وَالَّذِينَ هُم لِأَمَانَاتِهِم وَعَهدِهِم رَاعُونَ ⑧",
+            "latin": "AL'AADUUNA 7 WALLADZIINA HUM LI'AMAANAATIHIM WA'AHDIHIM ROO'UUNA 8",
+            "tts": "العَادُونَ ⑦ وَالَّذِينَ هُم لِأَمَانَاتِهِم وَعَهدِهِم رَاعُونَ ⑧",
+            "audio": "/api/audio/5/21/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَالَّذِينَ هُم عَلَى صَلَوَاتِهِم يُحَافِظُونَ ⑨ أُولَئِكَ هُمُ",
+            "latin": "WALLADZIINA HUM 'ALAA SHOLAWAATIHIM YUHAAFIZHUUNA 9 UULAA'IKA HUMU",
+            "tts": "وَالَّذِينَ هُم عَلَى صَلَوَاتِهِم يُحَافِظُونَ ⑨ أُولَئِكَ هُمُ",
+            "audio": "/api/audio/5/21/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "الوَارِثُونَ ⑩ الَّذِينَ يَرِثُونَ الفِردَوسَ هُم فِيهَا خَالِدُونَ ⑪",
+            "latin": "ALWAARITSUUNA 10 ALLADZIINA YARITSUUNA ALFIRDUSA HUM FIIHAA KHOOLIDUUNA 11",
+            "tts": "الوَارِثُونَ ⑩ الَّذِينَ يَرِثُونَ الفِردَوسَ هُم فِيهَا خَالِدُونَ ⑪",
+            "audio": "/api/audio/5/21/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-22",
+      "jilid": 5,
+      "halaman": 22,
+      "judul_materi": "Bila sebelumnya berharakat A atau U maka dibaca LOH",
+      "instruksi": {
+        "teks_arab": "قُل هُوَ اللهُ أَحَدٌ ۝",
+        "latin": "",
+        "catatan_guru": "Bila sebelumnya berharakat A atau U maka dibaca LOH. Contoh: WALLOHU - ROSULULLOHI.",
+        "tts": "قُل هُوَ اللهُ أَحَدٌ",
+        "audio_url": "/api/audio/5/22/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "قُل هُوَ اللهُ أَحَدٌ ۝",
+            "latin": "QUL HUWA ALLOHU AHADUN",
+            "tts": "قُل هُوَ اللهُ أَحَدٌ",
+            "audio": "/api/audio/5/22/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "اللهُ الصَّمَدُ ۝",
+            "latin": "ALLOHU ASHSHOMADU",
+            "tts": "اللهُ الصَّمَدُ",
+            "audio": "/api/audio/5/22/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "الَّذِينَ طَغَوا فِي البِلَادِ ۝",
+            "latin": "ALLADZIINA THOGHOU FILBILAADI",
+            "tts": "الَّذِينَ طَغَوا فِي البِلَادِ",
+            "audio": "/api/audio/5/22/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "فَأَكثَرُوا فِيهَا الفَسَادَ ۝",
+            "latin": "FA'AKTSARUU FIIHAA ALFASAADA",
+            "tts": "فَأَكثَرُوا فِيهَا الفَسَادَ",
+            "audio": "/api/audio/5/22/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "تِلكَ أَيَاتُ اللهِ ۝",
+            "latin": "TILKA AAYAATULLOHI",
+            "tts": "تِلكَ أَيَاتُ اللهِ",
+            "audio": "/api/audio/5/22/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "فَإِذَا هُم بِالسَّاهِرَةِ ۝",
+            "latin": "FA'IDZAA HUM BISSAAHIROTI",
+            "tts": "فَإِذَا هُم بِالسَّاهِرَةِ",
+            "audio": "/api/audio/5/22/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "يَصلَونَهَا يَومَ الدِّينِ ۝",
+            "latin": "YASHLOUNAHAA YAUMA ADDIINI",
+            "tts": "يَصلَونَهَا يَومَ الدِّينِ",
+            "audio": "/api/audio/5/22/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "فَضَّلَ اللهُ المُجَاهِدِينَ ۝",
+            "latin": "FADHDHALALLOHU ALMUJAAHIDIINA",
+            "tts": "فَضَّلَ اللهُ المُجَاهِدِينَ",
+            "audio": "/api/audio/5/22/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَاللهُ وَلِيُّ المُؤمِنِينَ ۝",
+            "latin": "WALLOHU WALIYYU ALMU'MINIINA",
+            "tts": "وَاللهُ وَلِيُّ المُؤمِنِينَ",
+            "audio": "/api/audio/5/22/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "وَرَبُّ العَرشِ العَظِيمِ ۝",
+            "latin": "WAROBBU AL'ARSYI AL'AZHIIMI",
+            "tts": "وَرَبُّ العَرشِ العَظِيمِ",
+            "audio": "/api/audio/5/22/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "تِلكَ حُدُودُ اللهِ ۝",
+            "latin": "TILKA HUDUUDULLOHI",
+            "tts": "تِلكَ حُدُودُ اللهِ",
+            "audio": "/api/audio/5/22/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "يُبَيِّنُ اللهُ أَيَاتِهِ ۝",
+            "latin": "YUBAYYINULLOHU AAYAATIHI",
+            "tts": "يُبَيِّنُ اللهُ أَيَاتِهِ",
+            "audio": "/api/audio/5/22/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَاتَّقُوا اللهَ الَّذِي تَسَاءَلُونَ بِهِ وَالأَرحَامَ ۝",
+            "latin": "WATTAQUULLOHA ALLADZII TASAA'ALUUNA BIHI WALARHAAMA",
+            "tts": "وَاتَّقُوا اللهَ الَّذِي تَسَاءَلُونَ بِهِ وَالأَرحَامَ",
+            "audio": "/api/audio/5/22/b7-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-23",
+      "jilid": 5,
+      "halaman": 23,
+      "judul_materi": "Bila sebelumnya berharakat i maka dibaca LAH",
+      "instruksi": {
+        "teks_arab": "بِسمِ اللهِ",
+        "latin": "",
+        "catatan_guru": "Bila sebelumnya berharakat i maka dibaca LAH. Contoh: LILLAHI - BILLAHI.",
+        "tts": "بِسمِ اللهِ",
+        "audio_url": "/api/audio/5/23/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "بِسمِ اللهِ",
+            "latin": "BISMILLAAHI",
+            "tts": "بِسمِ اللهِ",
+            "audio": "/api/audio/5/23/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "وَالحَمدُ لِلهِ",
+            "latin": "WALHAMDU LILLAAHI",
+            "tts": "وَالحَمدُ لِلهِ",
+            "audio": "/api/audio/5/23/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "لَا قُوَّةَ إِلَّا بِاللهِ ۝",
+            "latin": "LAA QUWWATA ILLAA BILLAAHI",
+            "tts": "لَا قُوَّةَ إِلَّا بِاللهِ",
+            "audio": "/api/audio/5/23/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "خَلَقَ المَوتَ وَالحَيَاةَ ۝",
+            "latin": "KHOLAQO ALMAUTA WALHAYAATA",
+            "tts": "خَلَقَ المَوتَ وَالحَيَاةَ",
+            "audio": "/api/audio/5/23/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "أَفَأَمِنُوا مَكرَ اللهِ ۝",
+            "latin": "AFA'AMINUU MAKRO ALLOHI",
+            "tts": "أَفَأَمِنُوا مَكرَ اللهِ",
+            "audio": "/api/audio/5/23/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَيُرسِلُ عَلَيكُم حَفَظَةً ۝",
+            "latin": "WAYURSILU 'ALAIKUM HAFAZHOTAN",
+            "tts": "وَيُرسِلُ عَلَيكُم حَفَظَةً",
+            "audio": "/api/audio/5/23/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَهُوَ بِكُلِّ شَيءٍ عَلِيمٌ ۝",
+            "latin": "WAHUWA BIKULLI SYAI'IN 'ALIIMUN",
+            "tts": "وَهُوَ بِكُلِّ شَيءٍ عَلِيمٌ",
+            "audio": "/api/audio/5/23/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "وَهُوَ العَلِيُّ العَظِيمُ ۝",
+            "latin": "WAHUWA AL'ALIYYU AL'AZHIIMU",
+            "tts": "وَهُوَ العَلِيُّ العَظِيمُ",
+            "audio": "/api/audio/5/23/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "يُحَاسِبكُم بِهِ اللهُ ۝",
+            "latin": "YUHAASIBKUM BIHI ALLAHU",
+            "tts": "يُحَاسِبكُم بِهِ اللهُ",
+            "audio": "/api/audio/5/23/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "وَاللهُ بِمَا تَعمَلُونَ عَلِيمٌ ۝",
+            "latin": "WALLOHU BIMAA TA'MALUUNA 'ALIIMUN",
+            "tts": "وَاللهُ بِمَا تَعمَلُونَ عَلِيمٌ",
+            "audio": "/api/audio/5/23/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "قُلِ اللهُ أَسرَعُ مَكرًا ۝",
+            "latin": "QULILLAHU ASRO'U MAKRON",
+            "tts": "قُلِ اللهُ أَسرَعُ مَكرًا",
+            "audio": "/api/audio/5/23/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَكَفَى بِاللهِ شَهِيدًا ۝",
+            "latin": "WAKAFAA BILLAHI SYAHIIDAN",
+            "tts": "وَكَفَى بِاللهِ شَهِيدًا",
+            "audio": "/api/audio/5/23/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَالَّذِي أَخرَجَ المَرعَى ۝",
+            "latin": "WALLADZII AKHROJA ALMAR'AA",
+            "tts": "وَالَّذِي أَخرَجَ المَرعَى",
+            "audio": "/api/audio/5/23/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "فَجَعَلَهُ غُثَاءً أَحوَى ۝",
+            "latin": "FAJA'ALAHU GHUTSAA'AN AHWAA",
+            "tts": "فَجَعَلَهُ غُثَاءً أَحوَى",
+            "audio": "/api/audio/5/23/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-24",
+      "jilid": 5,
+      "halaman": 24,
+      "judul_materi": "Masuk dengan suara tak dengung",
+      "instruksi": {
+        "teks_arab": "نْ ← ل",
+        "latin": "",
+        "catatan_guru": "Masuk dengan suara tak dengung. Jadi suara nun/tanwin, hilang.",
+        "tts": "نْ ← ل",
+        "audio_url": "/api/audio/5/24/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "مِن - رَّأَى",
+            "latin": "MIN - RO'AA",
+            "tts": "مِن ، رَّأَى",
+            "audio": "/api/audio/5/24/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "مِن - رِّزقٍ",
+            "latin": "MIN - RIZQIN",
+            "tts": "مِن ، رِّزقٍ",
+            "audio": "/api/audio/5/24/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "مِن - رَّبِّهِم",
+            "latin": "MIN - ROBBIHIM",
+            "tts": "مِن ، رَّبِّهِم",
+            "audio": "/api/audio/5/24/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "مِن - رَّسُولِهِ",
+            "latin": "MIN - ROSUULIHI",
+            "tts": "مِن ، رَّسُولِهِ",
+            "audio": "/api/audio/5/24/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَاللهُ غَفُورٌ رَّحِيمٌ ۝",
+            "latin": "WALLOHU GHOFUURUN ROHIIMUN",
+            "tts": "وَاللهُ غَفُورٌ رَّحِيمٌ",
+            "audio": "/api/audio/5/24/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَاللهُ غَفُورٌ حَلِيمٌ ۝",
+            "latin": "WALLOHU GHOFUURUN HALIIMUN",
+            "tts": "وَاللهُ غَفُورٌ حَلِيمٌ",
+            "audio": "/api/audio/5/24/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "أَن رَّآهُ استَغنَى ۝",
+            "latin": "AN RO'AAHU ISTAGHNAA",
+            "tts": "أَن رَّآهُ استَغنَى",
+            "audio": "/api/audio/5/24/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "إِنَّ إِلَى رَبِّكَ الرُّجعَى ۝",
+            "latin": "INNA ILAA ROBBIKA ARRUJ'AA",
+            "tts": "إِنَّ إِلَى رَبِّكَ الرُّجعَى",
+            "audio": "/api/audio/5/24/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "لَهُ شِهَابٌ ثَاقِبٌ ۝",
+            "latin": "LAHU SYIHAABUN TSAAQIBUN",
+            "tts": "لَهُ شِهَابٌ ثَاقِبٌ",
+            "audio": "/api/audio/5/24/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "فَلِلَّهِ الآخِرَةُ وَالأُولَى ۝",
+            "latin": "FALLILLAAHI ALAAKHIROTU WALUULAA",
+            "tts": "فَلِلَّهِ الآخِرَةُ وَالأُولَى",
+            "audio": "/api/audio/5/24/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "عَلَى اللهِ تَوَكَّلنَا ۝",
+            "latin": "'ALAA ALLOHI TAWAKKALNAA",
+            "tts": "عَلَى اللهِ تَوَكَّلنَا",
+            "audio": "/api/audio/5/24/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَاللهِ الأَسمَاءُ الحُسنَى ۝",
+            "latin": "WALLOHI ALASMAA'U ALHUSNAA",
+            "tts": "وَاللهِ الأَسمَاءُ الحُسنَى",
+            "audio": "/api/audio/5/24/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "فِي عِيشَةٍ رَّاضِيَةٍ ۝",
+            "latin": "FII 'IISYATIN ROODHIYATIN",
+            "tts": "فِي عِيشَةٍ رَّاضِيَةٍ",
+            "audio": "/api/audio/5/24/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "فَهَزَمُوهُم بِإِذنِ اللهِ ۝",
+            "latin": "FAHAZAMUUHUM BI'IDZNILLAAHI",
+            "tts": "فَهَزَمُوهُم بِإِذنِ اللهِ",
+            "audio": "/api/audio/5/24/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-25",
+      "jilid": 5,
+      "halaman": 25,
+      "judul_materi": "Masuk dengan suara tak dengung",
+      "instruksi": {
+        "teks_arab": "نْ ← ل",
+        "latin": "",
+        "catatan_guru": "Masuk dengan suara tak dengung. Jadi suara nun/tanwin, hilang.",
+        "tts": "نْ ← ل",
+        "audio_url": "/api/audio/5/25/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَمِن - لَّم",
+            "latin": "WAMIN - LLAM",
+            "tts": "وَمِن ، لَّم",
+            "audio": "/api/audio/5/25/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "خَيرٌ - لَّكُم",
+            "latin": "KHOIRUN - LLAKUM",
+            "tts": "خَيرٌ ، لَّكُم",
+            "audio": "/api/audio/5/25/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "ذِكرٌ لِّلْعَالَمِينَ ۝",
+            "latin": "DZIKRUN LIL'AALAMIINA",
+            "tts": "ذِكرٌ لِّلْعَالَمِينَ",
+            "audio": "/api/audio/5/25/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "إِنَّهُ بِهِم رَءُوفٌ رَّحِيمٌ ۝",
+            "latin": "INNAHU BIHIM RO'UUFUN ROHIIMUN",
+            "tts": "إِنَّهُ بِهِم رَءُوفٌ رَّحِيمٌ",
+            "audio": "/api/audio/5/25/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "يَومَئِذٍ لِّلمُكَذِّبِينَ ۝",
+            "latin": "YAUWAMA'IDZIN LILMUKADZDZIBIINA",
+            "tts": "يَومَئِذٍ لِّلمُكَذِّبِينَ",
+            "audio": "/api/audio/5/25/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَاللهُ غَنِيٌّ حَلِيمٌ ۝",
+            "latin": "WALLOHU GHONIYYUN HALIIMUN",
+            "tts": "وَاللهُ غَنِيٌّ حَلِيمٌ",
+            "audio": "/api/audio/5/25/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "فَمَن لَّم يَجِد فَصِيَامُ ثَلَاثَةِ أَيَّامٍ ۝",
+            "latin": "FAMAN LLAM YAJID FASHIYAAMU TSALAATSATI AYYAAMIN",
+            "tts": "فَمَن لَّم يَجِد فَصِيَامُ ثَلَاثَةِ أَيَّامٍ",
+            "audio": "/api/audio/5/25/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "فَإِن لَّم يَكُن لَّهُ وَلَدٌ ۝",
+            "latin": "FA'IN LLAM YAKUN LLAHU WALADUN",
+            "tts": "فَإِن لَّم يَكُن لَّهُ وَلَدٌ",
+            "audio": "/api/audio/5/25/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "فَرِيضَةً مِّنَ اللهِ ۝",
+            "latin": "FARIIDHOTAN MMINALLOHI",
+            "tts": "فَرِيضَةً مِّنَ اللهِ",
+            "audio": "/api/audio/5/25/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَلَكِن لَّا تَشعُرُونَ ۝",
+            "latin": "WALAAKIN LLAA TASY'URUUNA",
+            "tts": "وَلَكِن لَّا تَشعُرُونَ",
+            "audio": "/api/audio/5/25/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "مِن مَّغرَمٍ مُّثقَلُونَ ۝",
+            "latin": "MIN MMAGHROMIN MMUTSQOLUUNA",
+            "tts": "مِن مَّغرَمٍ مُّثقَلُونَ",
+            "audio": "/api/audio/5/25/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "خَيرٌ لَّكَ مِنَ الأُولَى ۝",
+            "latin": "KHOIRUN LLAKA MINA ALUULAA",
+            "tts": "خَيرٌ لَّكَ مِنَ الأُولَى",
+            "audio": "/api/audio/5/25/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "يَعلَمُ السِّرَّ وَأَخفَى ۝",
+            "latin": "YA'LAMU ASSIRRO WA'AKHFAA",
+            "tts": "يَعلَمُ السِّرَّ وَأَخفَى",
+            "audio": "/api/audio/5/25/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-26",
+      "jilid": 5,
+      "halaman": 26,
+      "judul_materi": "Latihan Terpadu Jilid 5 Halaman 26",
+      "instruksi": {
+        "teks_arab": "أَلَم نَجعَل لَّهُ عَينَينِ ۝",
+        "latin": "",
+        "catatan_guru": "Waqaf, Tasydid, Alif Lam, Idgham & Mad",
+        "tts": "أَلَم نَجعَل لَّهُ عَينَينِ",
+        "audio_url": "/api/audio/5/26/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "أَلَم نَجعَل لَّهُ عَينَينِ ۝",
+            "latin": "ALAM NAJ'AL LLAHU 'AINAINI",
+            "tts": "أَلَم نَجعَل لَّهُ عَينَينِ",
+            "audio": "/api/audio/5/26/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "وَهَدَينَهُ النَّجدَينِ ۝",
+            "latin": "WAHADAINAAHU ANNAJDAINI",
+            "tts": "وَهَدَينَهُ النَّجدَينِ",
+            "audio": "/api/audio/5/26/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "طَائِفَةٌ مِّنَ المُؤمِنِينَ ۝",
+            "latin": "THOO'IFATUN MMINA ALMU'MINIINA",
+            "tts": "طَائِفَةٌ مِّنَ المُؤمِنِينَ",
+            "audio": "/api/audio/5/26/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "وَإِنَّ عَلَيكُم لَحَافِظِينَ ۝",
+            "latin": "WA'INNA 'ALAIKUM LAHAAFIZHIINA",
+            "tts": "وَإِنَّ عَلَيكُم لَحَافِظِينَ",
+            "audio": "/api/audio/5/26/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "يُوبِلْنَا إِنَّا كُنَّا طَاغِينَ ۝",
+            "latin": "YUUBILNAA INNAA KUNNAA THAAGHIINA",
+            "tts": "يُوبِلْنَا إِنَّا كُنَّا طَاغِينَ",
+            "audio": "/api/audio/5/26/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "تُوصُونَ بِهَا أَو دِينٍ ۝",
+            "latin": "TUUSHUUNA BIHAA AU DIININ",
+            "tts": "تُوصُونَ بِهَا أَو دِينٍ",
+            "audio": "/api/audio/5/26/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَهُوَ خَيرُ الرَّازِقِينَ ۝",
+            "latin": "WAHUWA KHOIRU ARROOZI QIINA",
+            "tts": "وَهُوَ خَيرُ الرَّازِقِينَ",
+            "audio": "/api/audio/5/26/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "إِنَّا إِلَى اللهِ رَاغِبُونَ ۝",
+            "latin": "INNAA ILALLOHI ROOGHIBUUNA",
+            "tts": "إِنَّا إِلَى اللهِ رَاغِبُونَ",
+            "audio": "/api/audio/5/26/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "بَعدَ القَومِ لَا يُؤمِنُونَ ۝",
+            "latin": "BA'DA ALQOUWMI LAA YU'MINUUNA",
+            "tts": "بَعدَ القَومِ لَا يُؤمِنُونَ",
+            "audio": "/api/audio/5/26/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "فَاتَّقُوا اللهَ وَأَطِيعُونِ ۝",
+            "latin": "FATTAQULLOHA WA'ATHII'UUNI",
+            "tts": "فَاتَّقُوا اللهَ وَأَطِيعُونِ",
+            "audio": "/api/audio/5/26/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَمَا مَسَّنَا مِن لُّغُوبٍ ۝",
+            "latin": "WAMAA MASSANAA MIN LUGHUUBIN",
+            "tts": "وَمَا مَسَّنَا مِن لُّغُوبٍ",
+            "audio": "/api/audio/5/26/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "قُتِلَ أَصحَابُ الأُخدُودِ ۝",
+            "latin": "QUTILA ASHHAABU ALUKHDUUDI",
+            "tts": "قُتِلَ أَصحَابُ الأُخدُودِ",
+            "audio": "/api/audio/5/26/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "مِن أَيِّ شَيءٍ خَلَقَهُ ۝",
+            "latin": "MIN AYYI SYAI'IN KHOLAQOHU",
+            "tts": "مِن أَيِّ شَيءٍ خَلَقَهُ",
+            "audio": "/api/audio/5/26/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "إِلَّا مَن رَّحِمَ اللهُ ۝",
+            "latin": "ILLAA MAN RROHIMA ALLOHU",
+            "tts": "إِلَّا مَن رَّحِمَ اللهُ",
+            "audio": "/api/audio/5/26/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "سَيَقُولُونَ لِلهِ ۝",
+            "latin": "SAYAQUULUUNA LILLAAHI",
+            "tts": "سَيَقُولُونَ لِلهِ",
+            "audio": "/api/audio/5/26/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "يُؤتِي مَالَهُ يَتَزَكَّى ۝",
+            "latin": "YU'TII MAALAHU YATAZAKKAA",
+            "tts": "يُؤتِي مَالَهُ يَتَزَكَّى",
+            "audio": "/api/audio/5/26/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-27",
+      "jilid": 5,
+      "halaman": 27,
+      "judul_materi": "Materi WALAA ADDHOOLLIINA (وَلَا الضَّالِّينَ)",
+      "instruksi": {
+        "teks_arab": "وَلَا الضَّالِّينَ",
+        "latin": "WALAA ADDHOOLLIINA",
+        "catatan_guru": "Bacaan harus panjang 6 harakat baru diikuti dengan tasydid.",
+        "tts": "وَلَا الضَّالِّينَ",
+        "audio_url": "/api/audio/5/27/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "جَاءَتِ الطَّامَّةُ الكُبرَى ۝",
+            "latin": "JAAA'ATI ATHTHOOMMATU ALKUBROO",
+            "tts": "جَاءَتِ الطَّامَّةُ الكُبرَى",
+            "audio": "/api/audio/5/27/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "إِنَّ مَعَ العُسرِ يُسرًا ۝",
+            "latin": "INNA MA'A AL'USRI YUSRON",
+            "tts": "إِنَّ مَعَ العُسرِ يُسرًا",
+            "audio": "/api/audio/5/27/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "وَلَم يَكُن لَّهُ كُفُوًا أَحَدٌ ۝",
+            "latin": "WALAM YAKUN LLAHU KUFUWAN AHADUN",
+            "tts": "وَلَم يَكُن لَّهُ كُفُوًا أَحَدٌ",
+            "audio": "/api/audio/5/27/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "وَاللهُ غَنِيٌّ حَمِيدٌ ۝",
+            "latin": "WALLOHU GHONIYYUN HAMIIDUN",
+            "tts": "وَاللهُ غَنِيٌّ حَمِيدٌ",
+            "audio": "/api/audio/5/27/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "فَإِذَا جَاءَتِ الصَّاخَّةُ ۝",
+            "latin": "FA'IDZAA JAAA'ATI ASHSHOOKHKHOTU",
+            "tts": "فَإِذَا جَاءَتِ الصَّاخَّةُ",
+            "audio": "/api/audio/5/27/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَالأَمرُ يَومَئِذٍ لِلهِ ۝",
+            "latin": "WALAMRU YAUWAMA'IDZIN LILLAAHI",
+            "tts": "وَالأَمرُ يَومَئِذٍ لِلهِ",
+            "audio": "/api/audio/5/27/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَكُلُوا مِن رِّزقِهِ ۝",
+            "latin": "WAKULUU MIN RIZQIHI",
+            "tts": "وَكُلُوا مِن رِّزقِهِ",
+            "audio": "/api/audio/5/27/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "إِنَّ اللهَ بَالِغُ أَمرِهِ ۝",
+            "latin": "INNALLOHA BAALIGHU AMRIHI",
+            "tts": "إِنَّ اللهَ بَالِغُ أَمرِهِ",
+            "audio": "/api/audio/5/27/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "بَل هُوَ خَيرٌ لَّكُم ۝",
+            "latin": "BAL HUWA KHOIRUN LLAKUM",
+            "tts": "بَل هُوَ خَيرٌ لَّكُم",
+            "audio": "/api/audio/5/27/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "الشَّيطَانُ سَوَّلَ لَهُم ۝",
+            "latin": "ASYSYAITHOONU SAWWALA LAHUM",
+            "tts": "الشَّيطَانُ سَوَّلَ لَهُم",
+            "audio": "/api/audio/5/27/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَإِنَّا لَنَحنُ الصَّافُّونَ ۝",
+            "latin": "WA'INNAA LANAHNU ASHSHAAFFUUNA",
+            "tts": "وَإِنَّا لَنَحنُ الصَّافُّونَ",
+            "audio": "/api/audio/5/27/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَاللهُ وَلِيُّ المُتَّقِينَ ۝",
+            "latin": "WALLOHU WALIYYU ALMUTTAQIINA",
+            "tts": "وَاللهُ وَلِيُّ المُتَّقِينَ",
+            "audio": "/api/audio/5/27/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "الَّذِي يَدُعُّ اليَتِيمَ ۝",
+            "latin": "ALLADZII YADU''U ALYATIIMA",
+            "tts": "الَّذِي يَدُعُّ اليَتِيمَ",
+            "audio": "/api/audio/5/27/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "إِنَّهُ كَانَ مِنَ الضَّالِّينَ ۝",
+            "latin": "INNAHU KAANA MINA ADDHOOLLIINA",
+            "tts": "إِنَّهُ كَانَ مِنَ الضَّالِّينَ",
+            "audio": "/api/audio/5/27/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-28",
+      "jilid": 5,
+      "halaman": 28,
+      "judul_materi": "Latihan Terpadu Jilid 5 Halaman 28",
+      "instruksi": {
+        "teks_arab": "إِن أَرَدنَا إِلَّا الحُسنَى ۝",
+        "latin": "",
+        "catatan_guru": "Waqaf, Tasydid, Alif Lam, Idgham & Mad",
+        "tts": "إِن أَرَدنَا إِلَّا الحُسنَى",
+        "audio_url": "/api/audio/5/28/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "إِن أَرَدنَا إِلَّا الحُسنَى ۝",
+            "latin": "IN ARODNAA ILLALHUSNAA",
+            "tts": "إِن أَرَدنَا إِلَّا الحُسنَى",
+            "audio": "/api/audio/5/28/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "إِنَّ إِلَى رَبِّكَ الرُّجعَى ۝",
+            "latin": "INNA ILAA ROBBIKA ARRUJ'AA",
+            "tts": "إِنَّ إِلَى رَبِّكَ الرُّجعَى",
+            "audio": "/api/audio/5/28/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "وَالصَّافَّاتِ صَفًّا ۝",
+            "latin": "WASHSHOOFFAATI SHOFFAN",
+            "tts": "وَالصَّافَّاتِ صَفًّا",
+            "audio": "/api/audio/5/28/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "فَالزَّاجِرَاتِ زَجرًا ۝",
+            "latin": "FAZZAAJIROOTI ZAJRON",
+            "tts": "فَالزَّاجِرَاتِ زَجرًا",
+            "audio": "/api/audio/5/28/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَكَفَى بِاللهِ شَهِيدًا ۝",
+            "latin": "WAKAFAA BILLAHI SYAHIIDAN",
+            "tts": "وَكَفَى بِاللهِ شَهِيدًا",
+            "audio": "/api/audio/5/28/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَالمُؤتَفِكَةَ أَهوَى ۝",
+            "latin": "WALMU'TAFIKATA AHWAA",
+            "tts": "وَالمُؤتَفِكَةَ أَهوَى",
+            "audio": "/api/audio/5/28/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "نِسَاؤُكُم حَرثٌ لَّكُم ۝",
+            "latin": "NISAAA'UKUM HARTSUN LLAKUM",
+            "tts": "نِسَاؤُكُم حَرثٌ لَّكُم",
+            "audio": "/api/audio/5/28/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "مَتَاعًا لَّكُم وَلِأَنعَامِكُم ۝",
+            "latin": "MATAA'AN LLAKUM WALI'AN'AAMIKUM",
+            "tts": "مَتَاعًا لَّكُم وَلِأَنعَامِكُم",
+            "audio": "/api/audio/5/28/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "فُضِّلُوا بِرَادِّي رِزقِهِم ۝",
+            "latin": "FUDHDHILUU BIROODDII RIZQIHIM",
+            "tts": "فُضِّلُوا بِرَادِّي رِزقِهِم",
+            "audio": "/api/audio/5/28/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "أَلَا إِنَّهَا قُربَةٌ لَّهُم ۝",
+            "latin": "ALAAA INNAHAA QURBATUN LLAHUM",
+            "tts": "أَلَا إِنَّهَا قُربَةٌ لَّهُم",
+            "audio": "/api/audio/5/28/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَقُومُوا لِلهِ قَانِتِينَ ۝",
+            "latin": "WAQUUMUU LILLAAHI QOONITIINA",
+            "tts": "وَقُومُوا لِلهِ قَانِتِينَ",
+            "audio": "/api/audio/5/28/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "إِنَّ اللهَ مَعَ الصَّابِرِينَ ۝",
+            "latin": "INNALLOHA MA'A ASHSHOOBIRIINA",
+            "tts": "إِنَّ اللهَ مَعَ الصَّابِرِينَ",
+            "audio": "/api/audio/5/28/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "إِنَّ اللهَ سَمِيعٌ عَلِيمٌ ۝",
+            "latin": "INNALLOHA SAMII'UN 'ALIIMUN",
+            "tts": "إِنَّ اللهَ سَمِيعٌ عَلِيمٌ",
+            "audio": "/api/audio/5/28/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "وَأَنَّ اللهَ تَوَّابٌ حَكِيمٌ ۝",
+            "latin": "WA'ANNALLOHA TAWWABBUN HAKIIMUN",
+            "tts": "وَأَنَّ اللهَ تَوَّابٌ حَكِيمٌ",
+            "audio": "/api/audio/5/28/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "حَتَّى تَأتِيَهُمُ البَيِّنَةُ ۝",
+            "latin": "HATTAA TA'TIIHIMU ALBAYYINATU",
+            "tts": "حَتَّى تَأتِيَهُمُ البَيِّنَةُ",
+            "audio": "/api/audio/5/28/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "خَافِضَةٌ رَّافِعَةٌ ۝",
+            "latin": "KHOOFIDHOTUN ROOFI'ATUN",
+            "tts": "خَافِضَةٌ رَّافِعَةٌ",
+            "audio": "/api/audio/5/28/b8-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-29",
+      "jilid": 5,
+      "halaman": 29,
+      "judul_materi": "Evaluasi & Pemantapan (EBTA) Jilid 5",
+      "instruksi": {
+        "teks_arab": "لَا إِلَهَ إِلَّا اللهُ ۝",
+        "latin": "",
+        "catatan_guru": "EBTA. Bila telah benar semuanya walaupun pelan pembacanya boleh dinaikkan ke jilid 6.",
+        "tts": "لَا إِلَهَ إِلَّا اللهُ",
+        "audio_url": "/api/audio/5/29/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "لَا إِلَهَ إِلَّا اللهُ ۝",
+            "latin": "LAA ILAAHA ILLALLOHU",
+            "tts": "لَا إِلَهَ إِلَّا اللهُ",
+            "audio": "/api/audio/5/29/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "مُحَمَّدٌ رَّسُولُ اللهِ ۝",
+            "latin": "MUHAMMADUN ROSUULULLOHI",
+            "tts": "مُحَمَّدٌ رَّسُولُ اللهِ",
+            "audio": "/api/audio/5/29/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "الَّذِينَ يُؤمِنُونَ بِالغَيبِ ۝",
+            "latin": "ALLADZIINA YU'MINUUNA BILGHOIBI",
+            "tts": "الَّذِينَ يُؤمِنُونَ بِالغَيبِ",
+            "audio": "/api/audio/5/29/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "وَيُقِيمُونَ الصَّلَاةَ ۝",
+            "latin": "WAYUQIIMUUNA ASHSHOLAATA",
+            "tts": "وَيُقِيمُونَ الصَّلَاةَ",
+            "audio": "/api/audio/5/29/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَيُؤتُونَ الزَّكَاةَ ۝",
+            "latin": "WAYU'TUUNA AZZAKAATA",
+            "tts": "وَيُؤتُونَ الزَّكَاةَ",
+            "audio": "/api/audio/5/29/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "إِنَّ الفَضلَ بِيَدِ اللهِ ۝",
+            "latin": "INNALFADHLA BIYADILLAAHI",
+            "tts": "إِنَّ الفَضلَ بِيَدِ اللهِ",
+            "audio": "/api/audio/5/29/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "لِكُلِّ أَوَّابٍ حَفِيظٍ ۝",
+            "latin": "LIKULLI AWWABIN HAFIIZHIN",
+            "tts": "لِكُلِّ أَوَّابٍ حَفِيظٍ",
+            "audio": "/api/audio/5/29/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "وَهُوَ اللَّطِيفُ الخَبِيرُ ۝",
+            "latin": "WAHUWA ALLATHIIFU ALKHOBIIRU",
+            "tts": "وَهُوَ اللَّطِيفُ الخَبِيرُ",
+            "audio": "/api/audio/5/29/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "إِن هُم إِلَّا يَظُنُّونَ ۝",
+            "latin": "IN HUM ILLAA YAZHUNNUUNA",
+            "tts": "إِن هُم إِلَّا يَظُنُّونَ",
+            "audio": "/api/audio/5/29/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "فَرَاهُ فِي سَوَاءِ الجَحِيمِ ۝",
+            "latin": "FARO'AAHU FII SAWAAA'I ALJAHIIMI",
+            "tts": "فَرَاهُ فِي سَوَاءِ الجَحِيمِ",
+            "audio": "/api/audio/5/29/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَيلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍ ۝",
+            "latin": "WAILUN LLIKULLI HUMAZATIN LUMAZATIN",
+            "tts": "وَيلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍ",
+            "audio": "/api/audio/5/29/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "هُم أَصحَابُ المَشأَمَةِ ۝",
+            "latin": "HUM ASHHAABU ALMASY'AMATI",
+            "tts": "هُم أَصحَابُ المَشأَمَةِ",
+            "audio": "/api/audio/5/29/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "نَارُ اللهِ المُوقَدَةُ ۝",
+            "latin": "NAARULLOHILMUUQODATU",
+            "tts": "نَارُ اللهِ المُوقَدَةُ",
+            "audio": "/api/audio/5/29/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "الَّتِي تَطَّلِعُ عَلَى الأَفئِدَةِ ۝",
+            "latin": "ALLATII TATHTHOLI'U 'ALAA ALAF'IDATI",
+            "tts": "الَّتِي تَطَّلِعُ عَلَى الأَفئِدَةِ",
+            "audio": "/api/audio/5/29/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    },
+    {
+      "id": "iqra-5-hal-30",
+      "jilid": 5,
+      "halaman": 30,
+      "judul_materi": "MAAF! Bila belum benar semuanya sebaiknya tak segan mengulang",
+      "instruksi": {
+        "teks_arab": "وَإِن لَّم تَغفِر لَنَا وَتَرحَمنَا لَنَكُونَنَّ مِنَ الخَاسِرِينَ ۝",
+        "latin": "",
+        "catatan_guru": "MAAF! Bila belum benar semuanya sebaiknya tak segan mengulang.",
+        "tts": "وَإِن لَّم تَغفِر لَنَا وَتَرحَمنَا لَنَكُونَنَّ مِنَ الخَاسِرِينَ",
+        "audio_url": "/api/audio/5/30/intro.mp3"
+      },
+      "layout_kolom": 1,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَإِن لَّم تَغفِر لَنَا وَتَرحَمنَا لَنَكُونَنَّ مِنَ الخَاسِرِينَ ۝",
+            "latin": "WA'IN LLAM TAGHFIR LANAA WATARHAMNAA LANAKUUNANNA MINA ALKHOOSIRIINA",
+            "tts": "وَإِن لَّم تَغفِر لَنَا وَتَرحَمنَا لَنَكُونَنَّ مِنَ الخَاسِرِينَ",
+            "audio": "/api/audio/5/30/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "فَطَافَ عَلَيهِم طَائِفٌ مِّن رَّبِّكَ وَهُم نَائِمُونَ ۝",
+            "latin": "FATHOOFA 'ALAIHIM THOO'IFUN MMIN ROBBIKA WAHUM NAAA'IMUUNA",
+            "tts": "فَطَافَ عَلَيهِم طَائِفٌ مِّن رَّبِّكَ وَهُم نَائِمُونَ",
+            "audio": "/api/audio/5/30/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَإِذَا رَأَوهُم قَالُوا إِنَّ هَؤُلَاءِ لَضَالُّونَ ۝",
+            "latin": "WA'IDZAA RO'AUWHUM QOOLUU INNA HAA'ULAAA'I LADHOOLLUUNA",
+            "tts": "وَإِذَا رَأَوهُم قَالُوا إِنَّ هَؤُلَاءِ لَضَالُّونَ",
+            "audio": "/api/audio/5/30/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَلَا نُكَذِّبُ بِأَيَاتِ رَبِّنَا وَنَكُونَ مِنَ المُؤمِنِينَ ۝",
+            "latin": "WALAA NUKADZDZIBU BI'AAYAATI ROBBINAA WANAKUUNA MINA ALMU'MINIINA",
+            "tts": "وَلَا نُكَذِّبُ بِأَيَاتِ رَبِّنَا وَنَكُونَ مِنَ المُؤمِنِينَ",
+            "audio": "/api/audio/5/30/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "فَلَمَّا جَاءَهُم بِآيَاتِنَا إِذَا هُم مِّنهَا يَضحَكُونَ ۝",
+            "latin": "FALAMMAA JAAA'AHUM BI'AAYAATINAA IDZAA HUM MMINHAA YADHHAKUUNA",
+            "tts": "فَلَمَّا جَاءَهُم بِآيَاتِنَا إِذَا هُم مِّنهَا يَضحَكُونَ",
+            "audio": "/api/audio/5/30/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَرَأَيتَ النَّاسَ يَدخُلُونَ فِي دِينِ اللهِ أَفوَاجًا ۝",
+            "latin": "WARO'AITA ANNAASA YADKHULUUNA FII DIINILLAAHI AFWAAJAN",
+            "tts": "وَرَأَيتَ النَّاسَ يَدخُلُونَ فِي دِينِ اللهِ أَفوَاجًا",
+            "audio": "/api/audio/5/30/b6-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "فَسَبِّح بِحَمدِ رَبِّكَ وَاستَغفِرهُ إِنَّهُ كَانَ تَوَّابًا ۝",
+            "latin": "FASABBIH BIHAMDI ROBBIKA WASTAGHFIRHU INNAHU KAANA TAWWABBAN",
+            "tts": "فَسَبِّح بِحَمدِ رَبِّكَ وَاستَغفِرهُ إِنَّهُ كَانَ تَوَّابًا",
+            "audio": "/api/audio/5/30/b7-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan penekanan pada Tasydid, dengung pada Ghunnah/Idgham, dan ketepatan panjang bacaan 2, 5, hingga 6 harakat."
+    }
+  ]
+}

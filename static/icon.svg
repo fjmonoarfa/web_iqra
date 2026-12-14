@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#1B4332"/>
+  <rect x="10" y="10" width="108" height="108" rx="20" fill="none" stroke="#FDFBF7" stroke-opacity="0.28" stroke-width="3"/>
+  <text x="64" y="82" text-anchor="middle" fill="#FDFBF7" font-family="serif" font-size="60" font-weight="bold">اقرأ</text>
+</svg>

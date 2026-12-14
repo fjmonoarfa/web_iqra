@@ -1,0 +1,80 @@
+<div class="overlay-backdrop" data-backdrop-close="get">
+  <div class="modal-card" role="dialog" aria-label="Sinkronisasi Akun Google">
+    <div class="modal-header">
+      <h2 class="modal-title">Sinkronisasi Histori Belajar (Gmail)</h2>
+      <button type="button"
+              class="icon-btn"
+              style="min-height:32px; padding:0.2rem 0.55rem;"
+              hx-get="/hx/close-modal"
+              hx-target="#modal-root"
+              hx-swap="innerHTML">
+        ✕
+      </button>
+    </div>
+
+    {% if current_user %}
+      <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:0.85rem;">
+        {% if current_user.picture %}
+          <img src="{{ current_user.picture }}" alt="" style="width:42px; height:42px; border-radius:50%;">
+        {% endif %}
+        <div>
+          <strong>{{ current_user.name }}</strong>
+          <div style="font-size:0.82rem; color:var(--text-muted);">{{ current_user.email }}</div>
+        </div>
+      </div>
+      <p style="margin:0 0 0.9rem; font-size:0.88rem;">
+        Seluruh histori belajar, tanda lulus, dan catatan evaluasi tersimpan di profil akun Google Anda.
+      </p>
+      <form action="/auth/logout" method="post" style="display:flex; justify-content:flex-end; gap:0.5rem;">
+        <button type="button"
+                class="pill-btn"
+                hx-get="/hx/close-modal"
+                hx-target="#modal-root"
+                hx-swap="innerHTML">Tutup</button>
+        <button type="submit" class="pill-btn pill-btn-repeat">Keluar Akun</button>
+      </form>
+    {% elif google_oauth_enabled %}
+      <p style="margin:0 0 0.85rem; font-size:0.88rem; line-height:1.55;">
+        Masuk dengan akun Google (Gmail) agar seluruh histori belajar, halaman lulus, dan catatan evaluasi dari sesi tamu otomatis tersimpan ke akun Anda.
+      </p>
+      {% if not is_registered %}
+        <div class="eval-box" style="margin-top:0; margin-bottom:0.9rem; border-color:var(--highlight-border);">
+          <p class="eval-box-title">Catatan Redirect URI Localhost</p>
+          <p class="eval-box-text" style="font-size:0.8rem; line-height:1.5;">
+            File <code>client_secret_*.json</code> saat ini hanya mendaftarkan:<br>
+            {% for u in google_registered_uris %}
+              <code>{{ u }}</code><br>
+            {% endfor %}
+            Untuk login dari alamat ini, pastikan <code>{{ redirect_uri }}</code> juga ditambahkan di <em>Authorized redirect URIs</em> Google Cloud Console.
+          </p>
+        </div>
+      {% endif %}
+      <div style="display:flex; justify-content:flex-end; gap:0.5rem;">
+        <button type="button"
+                class="pill-btn"
+                hx-get="/hx/close-modal"
+                hx-target="#modal-root"
+                hx-swap="innerHTML">Nanti Saja</button>
+        <a href="/auth/google" class="pill-btn pill-btn-primary">Lanjutkan dengan Google</a>
+      </div>
+    {% else %}
+      <p style="margin:0 0 0.75rem; font-size:0.88rem; line-height:1.55;">
+        Saat ini aplikasi berjalan dalam <strong>Mode Tamu Lokal</strong> — seluruh histori belajar Anda tetap terekam otomatis di database SQLite lokal.
+      </p>
+      <div class="eval-box" style="margin-top:0; margin-bottom:1rem;">
+        <p class="eval-box-title">Cara Mengaktifkan Login Gmail (Google OAuth 2.0)</p>
+        <p class="eval-box-text" style="font-size:0.8rem; line-height:1.5;">
+          Letakkan file <code>client_secret_*.json</code> atau set <code>GOOGLE_CLIENT_ID</code> &amp; <code>GOOGLE_CLIENT_SECRET</code> dengan Authorized Redirect URI:<br>
+          <code>{{ redirect_uri }}</code>
+        </p>
+      </div>
+      <div style="display:flex; justify-content:flex-end;">
+        <button type="button"
+                class="pill-btn pill-btn-primary"
+                hx-get="/hx/close-modal"
+                hx-target="#modal-root"
+                hx-swap="innerHTML">Mengerti</button>
+      </div>
+    {% endif %}
+  </div>
+</div>

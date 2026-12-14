@@ -1,0 +1,65 @@
+<header class="top-bar">
+  <div class="top-bar-inner">
+    <a href="/" hx-get="/" hx-target="#app-main" hx-push-url="true" class="brand-link">
+      <span class="brand-badge">اقرأ</span>
+      <span>← Beranda</span>
+    </a>
+    <div class="toolbar-group">
+      {% include "partials/theme_button.html" %}
+      <button type="button" class="icon-btn" title="Pengaturan" hx-get="/hx/settings?current_view=histori"
+        hx-target="#modal-root" hx-swap="innerHTML">
+        ⚙
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="home-container">
+  <div class="hero-banner" style="margin-bottom:1.25rem;">
+    <div>
+      <h1 class="hero-title">Histori Belajar Mengaji</h1>
+      <p class="hero-subtitle">
+        Catatan kronologis halaman yang dibaca, kelulusan, dan evaluasi harian Anda.
+      </p>
+    </div>
+    <div class="hero-actions">
+      {% if current_user %}
+      <div class="stat-chip" style="background:var(--lulus-bg); color:var(--lulus-text); border-color:transparent;">
+        ✓ Tersinkron: <strong>{{ current_user.email }}</strong>
+      </div>
+      <form action="/auth/logout" method="post" style="display:inline;">
+        <button type="submit" class="pill-btn">Keluar</button>
+      </form>
+      {% else %}
+      {% set google_btn_label = 'Masuk dengan Google (Simpan Histori)' %}
+      {% include "partials/google_btn.html" %}
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="quick-nav-strip">
+    <span class="stat-chip">📖 Total Aktivitas: <strong>{{ history.total_events }}</strong></span>
+    <span class="stat-chip">📅 Hari Aktif Mengaji: <strong>{{ history.active_days }}</strong></span>
+    <span class="stat-chip">✓ Halaman Lulus: <strong>{{ summary.total_lulus }} / 182</strong></span>
+    <a href="/belajar/{{ settings.last_jilid }}/{{ settings.last_halaman }}"
+      hx-get="/belajar/{{ settings.last_jilid }}/{{ settings.last_halaman }}" hx-target="#app-main" hx-push-url="true"
+      class="stat-chip">
+      ▶ Terakhir: Jilid {{ settings.last_jilid }} • Hal. {{ settings.last_halaman }}
+    </a>
+  </div>
+
+  {% if history.events %}
+  {% set events = history.events %}
+  {% include "partials/history_list.html" %}
+  {% else %}
+  <div class="eval-box" style="text-align:center; padding:2rem;">
+    <p style="margin:0 0 0.5rem; font-weight:700;">Belum ada riwayat aktivitas belajar.</p>
+    <p class="eval-box-text" style="margin-bottom:1rem;">Mulai baca Jilid 1–6, lalu setiap halaman dan kelulusan Anda
+      akan tercatat otomatis di sini.</p>
+    <a href="/belajar/1/1" hx-get="/belajar/1/1" hx-target="#app-main" hx-push-url="true"
+      class="pill-btn pill-btn-primary">
+      Mulai Iqra 1 • Halaman 1
+    </a>
+  </div>
+  {% endif %}
+</section>

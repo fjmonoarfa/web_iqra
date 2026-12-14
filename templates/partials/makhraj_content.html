@@ -1,0 +1,52 @@
+<header class="top-bar">
+  <div class="top-bar-inner">
+    <a href="/"
+       hx-get="/"
+       hx-target="#app-main"
+       hx-push-url="true"
+       class="brand-link">
+      <span class="brand-badge">اقرأ</span>
+      <span>← Beranda</span>
+    </a>
+    <div class="toolbar-group">
+      {% include "partials/theme_button.html" %}
+      <button type="button"
+              class="icon-btn"
+              title="Pengaturan"
+              hx-get="/hx/settings?current_view=makhraj"
+              hx-target="#modal-root"
+              hx-swap="innerHTML">
+        ⚙
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="home-container">
+  <div class="hero-banner" style="margin-bottom:1.25rem;">
+    <div>
+      <h1 class="hero-title">Panduan Makhraj Dasar (28 Huruf Hijaiyah)</h1>
+      <p class="hero-subtitle">
+        Ketuk kartu huruf untuk mendengarkan contoh pelafalan Fathah, Kasrah, dan Dhammah serta memahami tempat keluarnya huruf (Makharijul Huruf).
+      </p>
+    </div>
+  </div>
+
+  <div class="makhraj-grid">
+    {% for item in letters %}
+      <button type="button"
+              class="makhraj-card"
+              data-play-url="/api/audio/makhraj/{{ loop.index0 }}.mp3?style={{ settings.audio_style }}"
+              data-play-tts="{% if settings.audio_style != "ar_qari" %}{{ item.nama ~ ", " ~ item.bunyi }}{% else %}{{ item.contoh | replace(from="-", to="، ") }}{% endif %}">
+        <div class="makhraj-top">
+          <span class="makhraj-letter">{{ item.huruf }}</span>
+          <span class="stat-chip" style="padding:0.2rem 0.6rem; font-size:0.75rem;">🔊 {{ item.bunyi }}</span>
+        </div>
+        <strong style="font-size:0.95rem;">{{ item.nama }}</strong>
+        <span style="font-size:0.78rem; font-weight:700; color:var(--highlight-border);">{{ item.makhraj }}</span>
+        <span style="font-size:0.82rem; color:var(--text-muted); line-height:1.45;">{{ item.catatan }}</span>
+        <span class="arabic-inline" style="font-size:1.35rem; margin-top:0.2rem;">{{ item.contoh }}</span>
+      </button>
+    {% endfor %}
+  </div>
+</section>

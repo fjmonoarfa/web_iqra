@@ -1,0 +1,6 @@
+/target
+.flask_secret
+.session_secret
+iqra_progress.db*
+client_secret_*.json
+.env

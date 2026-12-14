@@ -1,0 +1,6656 @@
+{
+  "meta": {
+    "jilid": 2,
+    "judul": "Iqra 2",
+    "subjudul": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+    "warna": "#27AE60",
+    "warna_soft": "#EAFAF1",
+    "deskripsi": "Latihan huruf hijaiyah bersambung di awal, tengah, dan akhir serta pengenalan bacaan panjang (Mad Thabi'i Alif).",
+    "total_halaman": 30,
+    "default_catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+  },
+  "halaman": [
+    {
+      "id": "iqra-2-hal-01",
+      "jilid": 2,
+      "halaman": 1,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 1",
+      "instruksi": {
+        "teks_arab": "بَ تَ = بَتَ",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "بَ تَ ، بَتَ",
+        "audio_url": "/api/audio/2/1/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "بَ تَ = بَتَ",
+            "latin": "BA TA = BATA",
+            "tts": "بَ تَ ، بَتَ",
+            "audio": "/api/audio/2/1/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "بَ دَ = بَدَ",
+            "latin": "BA DA = BADA",
+            "tts": "بَ دَ ، بَدَ",
+            "audio": "/api/audio/2/1/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "تَ رَ = تَرَ",
+            "latin": "TA RO = TARO",
+            "tts": "تَ رَ ، تَرَ",
+            "audio": "/api/audio/2/1/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "تَ وَ = تَوَ",
+            "latin": "TA WA = TAWA",
+            "tts": "تَ وَ ، تَوَ",
+            "audio": "/api/audio/2/1/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "تَتَ",
+            "latin": "TATA",
+            "tts": "تَتَ",
+            "audio": "/api/audio/2/1/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "تَدَ",
+            "latin": "TADA",
+            "tts": "تَدَ",
+            "audio": "/api/audio/2/1/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "بَرَ",
+            "latin": "BARO",
+            "tts": "بَرَ",
+            "audio": "/api/audio/2/1/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "بَوَ",
+            "latin": "BAWA",
+            "tts": "بَوَ",
+            "audio": "/api/audio/2/1/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "بَبَ",
+            "latin": "BABA",
+            "tts": "بَبَ",
+            "audio": "/api/audio/2/1/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "بَذَ",
+            "latin": "BADZA",
+            "tts": "بَذَ",
+            "audio": "/api/audio/2/1/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "تَرَ",
+            "latin": "TARO",
+            "tts": "تَرَ",
+            "audio": "/api/audio/2/1/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "تَزَ",
+            "latin": "TAZA",
+            "tts": "تَزَ",
+            "audio": "/api/audio/2/1/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "بَ ثَ",
+            "latin": "BA TSA",
+            "tts": "بَ ثَ",
+            "audio": "/api/audio/2/1/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "تَ ذَ",
+            "latin": "TA DZA",
+            "tts": "تَ ذَ",
+            "audio": "/api/audio/2/1/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "ثَ ثَ",
+            "latin": "TSA TSA",
+            "tts": "ثَ ثَ",
+            "audio": "/api/audio/2/1/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "زَ ثَ",
+            "latin": "ZA TSA",
+            "tts": "زَ ثَ",
+            "audio": "/api/audio/2/1/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "بَ بَا",
+            "latin": "BA BAA",
+            "tts": "بَ بَا",
+            "audio": "/api/audio/2/1/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "بَاتَ",
+            "latin": "BAATA",
+            "tts": "بَاتَ",
+            "audio": "/api/audio/2/1/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "تَ اَ",
+            "latin": "TA A",
+            "tts": "تَ اَ",
+            "audio": "/api/audio/2/1/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "تَاتَ",
+            "latin": "TAATA",
+            "tts": "تَاتَ",
+            "audio": "/api/audio/2/1/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "ثَبَ",
+            "latin": "TSABA",
+            "tts": "ثَبَ",
+            "audio": "/api/audio/2/1/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "ثَرَ",
+            "latin": "TSARO",
+            "tts": "ثَرَ",
+            "audio": "/api/audio/2/1/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "بَرَ",
+            "latin": "BARO",
+            "tts": "بَرَ",
+            "audio": "/api/audio/2/1/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "تَوَ",
+            "latin": "TAWA",
+            "tts": "تَوَ",
+            "audio": "/api/audio/2/1/b7-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "طَ هَ",
+            "latin": "THO HA",
+            "tts": "طَ هَ",
+            "audio": "/api/audio/2/1/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "جَ كَ",
+            "latin": "JA KA",
+            "tts": "جَ كَ",
+            "audio": "/api/audio/2/1/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "كَيَ",
+            "latin": "KAYA",
+            "tts": "كَيَ",
+            "audio": "/api/audio/2/1/b8-k3.mp3"
+          },
+          {
+            "id": "b8-k4",
+            "ar": "جَ سَ",
+            "latin": "JA SA",
+            "tts": "جَ سَ",
+            "audio": "/api/audio/2/1/b8-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-02",
+      "jilid": 2,
+      "halaman": 2,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 2",
+      "instruksi": {
+        "teks_arab": "نَ = نَـ",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "نَ ، نَـ",
+        "audio_url": "/api/audio/2/2/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "نَ = نَـ",
+            "latin": "NA = NA",
+            "tts": "نَ ، نَـ",
+            "audio": "/api/audio/2/2/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "نَ بَ = نَبَ",
+            "latin": "NA BA = NABA",
+            "tts": "نَ بَ ، نَبَ",
+            "audio": "/api/audio/2/2/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "نَنَ",
+            "latin": "NANA",
+            "tts": "نَنَ",
+            "audio": "/api/audio/2/2/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "نَتَنَ",
+            "latin": "NATANA",
+            "tts": "نَتَنَ",
+            "audio": "/api/audio/2/2/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "نَبَبَ",
+            "latin": "NABABA",
+            "tts": "نَبَبَ",
+            "audio": "/api/audio/2/2/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "بَنَنَ",
+            "latin": "BANANA",
+            "tts": "بَنَنَ",
+            "audio": "/api/audio/2/2/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "نَبَتَ",
+            "latin": "NABATA",
+            "tts": "نَبَتَ",
+            "audio": "/api/audio/2/2/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "بَنَتَ",
+            "latin": "BANATA",
+            "tts": "بَنَتَ",
+            "audio": "/api/audio/2/2/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "تَبَنَ",
+            "latin": "TABANA",
+            "tts": "تَبَنَ",
+            "audio": "/api/audio/2/2/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "نَتَبَ",
+            "latin": "NATABA",
+            "tts": "نَتَبَ",
+            "audio": "/api/audio/2/2/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "رَبَنَ",
+            "latin": "RABANA",
+            "tts": "رَبَنَ",
+            "audio": "/api/audio/2/2/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "بَنَرَ",
+            "latin": "BANARO",
+            "tts": "بَنَرَ",
+            "audio": "/api/audio/2/2/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "بَذَنَ",
+            "latin": "BADZANA",
+            "tts": "بَذَنَ",
+            "audio": "/api/audio/2/2/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "نَبَذَ",
+            "latin": "NABADZA",
+            "tts": "نَبَذَ",
+            "audio": "/api/audio/2/2/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "بَدَرَ",
+            "latin": "BADARO",
+            "tts": "بَدَرَ",
+            "audio": "/api/audio/2/2/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "نَذَرَ",
+            "latin": "NADZARO",
+            "tts": "نَذَرَ",
+            "audio": "/api/audio/2/2/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "ذَنَبَ",
+            "latin": "DZANABA",
+            "tts": "ذَنَبَ",
+            "audio": "/api/audio/2/2/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "وَنَذَ",
+            "latin": "WANADZA",
+            "tts": "وَنَذَ",
+            "audio": "/api/audio/2/2/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "ذَرَحَ",
+            "latin": "DZAROHA",
+            "tts": "ذَرَحَ",
+            "audio": "/api/audio/2/2/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "نَزَعَ",
+            "latin": "NAZA'A",
+            "tts": "نَزَعَ",
+            "audio": "/api/audio/2/2/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "نَبَأَ",
+            "latin": "NABA'A",
+            "tts": "نَبَأَ",
+            "audio": "/api/audio/2/2/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "نَبَأَ",
+            "latin": "NABA'A",
+            "tts": "نَبَأَ",
+            "audio": "/api/audio/2/2/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "ثَبَتَ",
+            "latin": "TSABATA",
+            "tts": "ثَبَتَ",
+            "audio": "/api/audio/2/2/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "تَثَبَ",
+            "latin": "TATSABA",
+            "tts": "تَثَبَ",
+            "audio": "/api/audio/2/2/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "وَنَأَ",
+            "latin": "WANA'A",
+            "tts": "وَنَأَ",
+            "audio": "/api/audio/2/2/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "نَوَفَ",
+            "latin": "NAWAFA",
+            "tts": "نَوَفَ",
+            "audio": "/api/audio/2/2/b7-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "بَدَنَ",
+            "latin": "BADANA",
+            "tts": "بَدَنَ",
+            "audio": "/api/audio/2/2/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "دَنَتَ",
+            "latin": "DANATA",
+            "tts": "دَنَتَ",
+            "audio": "/api/audio/2/2/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "وَنَنَ",
+            "latin": "WANANA",
+            "tts": "وَنَنَ",
+            "audio": "/api/audio/2/2/b8-k3.mp3"
+          },
+          {
+            "id": "b8-k4",
+            "ar": "نَوَنَ",
+            "latin": "NAWANA",
+            "tts": "نَوَنَ",
+            "audio": "/api/audio/2/2/b8-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-03",
+      "jilid": 2,
+      "halaman": 3,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 3",
+      "instruksi": {
+        "teks_arab": "يَ = يَـ",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "يَ ، يَـ",
+        "audio_url": "/api/audio/2/3/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "يَ = يَـ",
+            "latin": "YA = YA",
+            "tts": "يَ ، يَـ",
+            "audio": "/api/audio/2/3/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "يَ تَ = يَتَ",
+            "latin": "YA TA = YATA",
+            "tts": "يَ تَ ، يَتَ",
+            "audio": "/api/audio/2/3/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "رَبَيَ",
+            "latin": "RABAYA",
+            "tts": "رَبَيَ",
+            "audio": "/api/audio/2/3/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "يَبَرَ",
+            "latin": "YABARO",
+            "tts": "يَبَرَ",
+            "audio": "/api/audio/2/3/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "رَنَيَ",
+            "latin": "RANAYA",
+            "tts": "رَنَيَ",
+            "audio": "/api/audio/2/3/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "يَنَرَ",
+            "latin": "YANARO",
+            "tts": "يَنَرَ",
+            "audio": "/api/audio/2/3/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "بَيَنَ",
+            "latin": "BAYANA",
+            "tts": "بَيَنَ",
+            "audio": "/api/audio/2/3/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "نَبَيَ",
+            "latin": "NABAYA",
+            "tts": "نَبَيَ",
+            "audio": "/api/audio/2/3/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "يَدَنَ",
+            "latin": "YADANA",
+            "tts": "يَدَنَ",
+            "audio": "/api/audio/2/3/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "دَنَيَ",
+            "latin": "DANAYA",
+            "tts": "دَنَيَ",
+            "audio": "/api/audio/2/3/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "ذَهَبَ",
+            "latin": "DZAHABA",
+            "tts": "ذَهَبَ",
+            "audio": "/api/audio/2/3/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "نَزَلَ",
+            "latin": "NAZALA",
+            "tts": "نَزَلَ",
+            "audio": "/api/audio/2/3/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "نَذَرَ",
+            "latin": "NADZARO",
+            "tts": "نَذَرَ",
+            "audio": "/api/audio/2/3/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "يَدَيَ",
+            "latin": "YADAYA",
+            "tts": "يَدَيَ",
+            "audio": "/api/audio/2/3/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "أَزَغَ",
+            "latin": "AZAGHO",
+            "tts": "أَزَغَ",
+            "audio": "/api/audio/2/3/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "بَتَرَ",
+            "latin": "BATARO",
+            "tts": "بَتَرَ",
+            "audio": "/api/audio/2/3/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "زَيَنَ",
+            "latin": "ZAYANA",
+            "tts": "زَيَنَ",
+            "audio": "/api/audio/2/3/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "زَنَيَ",
+            "latin": "ZANAYA",
+            "tts": "زَنَيَ",
+            "audio": "/api/audio/2/3/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "أَثَثَ",
+            "latin": "ATSATSA",
+            "tts": "أَثَثَ",
+            "audio": "/api/audio/2/3/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "ثَنَأَ",
+            "latin": "TSANA'A",
+            "tts": "ثَنَأَ",
+            "audio": "/api/audio/2/3/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "يَابَ",
+            "latin": "YAABA",
+            "tts": "يَابَ",
+            "audio": "/api/audio/2/3/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "أَيَتَ",
+            "latin": "AYATA",
+            "tts": "أَيَتَ",
+            "audio": "/api/audio/2/3/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "رَزَقَ",
+            "latin": "RAZAQO",
+            "tts": "رَزَقَ",
+            "audio": "/api/audio/2/3/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "نَظَرَ",
+            "latin": "NAZHARO",
+            "tts": "نَظَرَ",
+            "audio": "/api/audio/2/3/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "أَتَيَ",
+            "latin": "ATAYA",
+            "tts": "أَتَيَ",
+            "audio": "/api/audio/2/3/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "وَنَدَ",
+            "latin": "WANADA",
+            "tts": "وَنَدَ",
+            "audio": "/api/audio/2/3/b7-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "يَيَ",
+            "latin": "YAYA",
+            "tts": "يَيَ",
+            "audio": "/api/audio/2/3/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "نَمَ",
+            "latin": "NAMA",
+            "tts": "نَمَ",
+            "audio": "/api/audio/2/3/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "سَيَ",
+            "latin": "SAYA",
+            "tts": "سَيَ",
+            "audio": "/api/audio/2/3/b8-k3.mp3"
+          },
+          {
+            "id": "b8-k4",
+            "ar": "يَنَ",
+            "latin": "YANA",
+            "tts": "يَنَ",
+            "audio": "/api/audio/2/3/b8-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-04",
+      "jilid": 2,
+      "halaman": 4,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 4",
+      "instruksi": {
+        "teks_arab": "جَ رَ = جَرَ",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "جَ رَ ، جَرَ",
+        "audio_url": "/api/audio/2/4/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "جَ رَ = جَرَ",
+            "latin": "JA RO = JARO",
+            "tts": "جَ رَ ، جَرَ",
+            "audio": "/api/audio/2/4/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "حَجَرَ",
+            "latin": "HAJARO",
+            "tts": "حَجَرَ",
+            "audio": "/api/audio/2/4/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "بَجَ",
+            "latin": "BAJA",
+            "tts": "بَجَ",
+            "audio": "/api/audio/2/4/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "جَبَ",
+            "latin": "JABA",
+            "tts": "جَبَ",
+            "audio": "/api/audio/2/4/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "حَدَ",
+            "latin": "HADA",
+            "tts": "حَدَ",
+            "audio": "/api/audio/2/4/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "نَدَ",
+            "latin": "NADA",
+            "tts": "نَدَ",
+            "audio": "/api/audio/2/4/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "شَجَ",
+            "latin": "SYAJA",
+            "tts": "شَجَ",
+            "audio": "/api/audio/2/4/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "هَوَ",
+            "latin": "HAWA",
+            "tts": "هَوَ",
+            "audio": "/api/audio/2/4/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "حَزَ",
+            "latin": "HAZA",
+            "tts": "حَزَ",
+            "audio": "/api/audio/2/4/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "يَتَ",
+            "latin": "YATA",
+            "tts": "يَتَ",
+            "audio": "/api/audio/2/4/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "نَجَ",
+            "latin": "NAJA",
+            "tts": "نَجَ",
+            "audio": "/api/audio/2/4/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "حَيَ",
+            "latin": "HAYA",
+            "tts": "حَيَ",
+            "audio": "/api/audio/2/4/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "جَسَ",
+            "latin": "JASA",
+            "tts": "جَسَ",
+            "audio": "/api/audio/2/4/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "يَشَ",
+            "latin": "YASYA",
+            "tts": "يَشَ",
+            "audio": "/api/audio/2/4/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "مَثَ",
+            "latin": "MATSA",
+            "tts": "مَثَ",
+            "audio": "/api/audio/2/4/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "رَصَ",
+            "latin": "ROSHO",
+            "tts": "رَصَ",
+            "audio": "/api/audio/2/4/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "يَضَ",
+            "latin": "YADHO",
+            "tts": "يَضَ",
+            "audio": "/api/audio/2/4/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "حَطَ",
+            "latin": "HATHO",
+            "tts": "حَطَ",
+            "audio": "/api/audio/2/4/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "ظَنَ",
+            "latin": "ZHONA",
+            "tts": "ظَنَ",
+            "audio": "/api/audio/2/4/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "دَعَ",
+            "latin": "DA'A",
+            "tts": "دَعَ",
+            "audio": "/api/audio/2/4/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "غَزَ",
+            "latin": "GHOZA",
+            "tts": "غَزَ",
+            "audio": "/api/audio/2/4/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "نَفَ",
+            "latin": "NAFA",
+            "tts": "نَفَ",
+            "audio": "/api/audio/2/4/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "يَقَ",
+            "latin": "YAQO",
+            "tts": "يَقَ",
+            "audio": "/api/audio/2/4/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "جَكَ",
+            "latin": "JAKA",
+            "tts": "جَكَ",
+            "audio": "/api/audio/2/4/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "حَلَ",
+            "latin": "HALA",
+            "tts": "حَلَ",
+            "audio": "/api/audio/2/4/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "يَبَيَ",
+            "latin": "YABAYA",
+            "tts": "يَبَيَ",
+            "audio": "/api/audio/2/4/b7-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "هَذَ",
+            "latin": "HADZA",
+            "tts": "هَذَ",
+            "audio": "/api/audio/2/4/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "يَتَمَ",
+            "latin": "YATAMA",
+            "tts": "يَتَمَ",
+            "audio": "/api/audio/2/4/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "نَجَحَ",
+            "latin": "NAJAHA",
+            "tts": "نَجَحَ",
+            "audio": "/api/audio/2/4/b8-k3.mp3"
+          },
+          {
+            "id": "b8-k4",
+            "ar": "جَيَ",
+            "latin": "JAYA",
+            "tts": "جَيَ",
+            "audio": "/api/audio/2/4/b8-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-05",
+      "jilid": 2,
+      "halaman": 5,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 5",
+      "instruksi": {
+        "teks_arab": "سَ دَ = سَدَ",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "سَ دَ ، سَدَ",
+        "audio_url": "/api/audio/2/5/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "سَ دَ = سَدَ",
+            "latin": "SA DA = SADA",
+            "tts": "سَ دَ ، سَدَ",
+            "audio": "/api/audio/2/5/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "شَ رَ = شَرَ",
+            "latin": "SYA RO = SYARO",
+            "tts": "شَ رَ ، شَرَ",
+            "audio": "/api/audio/2/5/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "صَ دَ = صَدَ",
+            "latin": "SHO DA = SHODA",
+            "tts": "صَ دَ ، صَدَ",
+            "audio": "/api/audio/2/5/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "ضَ رَ = ضَرَ",
+            "latin": "DHO RO = DHORO",
+            "tts": "ضَ رَ ، ضَرَ",
+            "audio": "/api/audio/2/5/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "سَنَ",
+            "latin": "SANA",
+            "tts": "سَنَ",
+            "audio": "/api/audio/2/5/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "بَسَ",
+            "latin": "BASA",
+            "tts": "بَسَ",
+            "audio": "/api/audio/2/5/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "شَتَ",
+            "latin": "SYATA",
+            "tts": "شَتَ",
+            "audio": "/api/audio/2/5/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "يَسَ",
+            "latin": "YASA",
+            "tts": "يَسَ",
+            "audio": "/api/audio/2/5/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "شَرَ",
+            "latin": "SYARO",
+            "tts": "شَرَ",
+            "audio": "/api/audio/2/5/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "صَحَ",
+            "latin": "SHOHA",
+            "tts": "صَحَ",
+            "audio": "/api/audio/2/5/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "نَمَ",
+            "latin": "NAMA",
+            "tts": "نَمَ",
+            "audio": "/api/audio/2/5/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "عَذَ",
+            "latin": "'ADZA",
+            "tts": "عَذَ",
+            "audio": "/api/audio/2/5/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "سَيَ",
+            "latin": "SAYA",
+            "tts": "سَيَ",
+            "audio": "/api/audio/2/5/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "صَلَ",
+            "latin": "SHOLA",
+            "tts": "صَلَ",
+            "audio": "/api/audio/2/5/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "عَوَ",
+            "latin": "'AWA",
+            "tts": "عَوَ",
+            "audio": "/api/audio/2/5/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "شَقَ",
+            "latin": "SYAQO",
+            "tts": "شَقَ",
+            "audio": "/api/audio/2/5/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "نَظَ",
+            "latin": "NAZHO",
+            "tts": "نَظَ",
+            "audio": "/api/audio/2/5/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "ضَفَ",
+            "latin": "DHOFA",
+            "tts": "ضَفَ",
+            "audio": "/api/audio/2/5/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "طَهَ",
+            "latin": "THOHA",
+            "tts": "طَهَ",
+            "audio": "/api/audio/2/5/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "نَزَ",
+            "latin": "NAZA",
+            "tts": "نَزَ",
+            "audio": "/api/audio/2/5/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "قَكَ",
+            "latin": "QOKA",
+            "tts": "قَكَ",
+            "audio": "/api/audio/2/5/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "خَشَ",
+            "latin": "KHOSYA",
+            "tts": "خَشَ",
+            "audio": "/api/audio/2/5/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "نَذَ",
+            "latin": "NADZA",
+            "tts": "نَذَ",
+            "audio": "/api/audio/2/5/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "صَدَ",
+            "latin": "SHODA",
+            "tts": "صَدَ",
+            "audio": "/api/audio/2/5/b7-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "جَمَ",
+            "latin": "JAMA",
+            "tts": "جَمَ",
+            "audio": "/api/audio/2/5/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "شَأَ",
+            "latin": "SYA'A",
+            "tts": "شَأَ",
+            "audio": "/api/audio/2/5/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "يَيَ",
+            "latin": "YAYA",
+            "tts": "يَيَ",
+            "audio": "/api/audio/2/5/b8-k3.mp3"
+          },
+          {
+            "id": "b8-k4",
+            "ar": "يَضَ",
+            "latin": "YADHO",
+            "tts": "يَضَ",
+            "audio": "/api/audio/2/5/b8-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-06",
+      "jilid": 2,
+      "halaman": 6,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 6",
+      "instruksi": {
+        "teks_arab": "عَ دَ = عَدَ",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "عَ دَ ، عَدَ",
+        "audio_url": "/api/audio/2/6/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "عَ دَ = عَدَ",
+            "latin": "'A DA = 'ADA",
+            "tts": "عَ دَ ، عَدَ",
+            "audio": "/api/audio/2/6/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "بَ عَ = بَعَ",
+            "latin": "BA 'A = BA'A",
+            "tts": "بَ عَ ، بَعَ",
+            "audio": "/api/audio/2/6/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "بَ عَ دَ = بَعَدَ",
+            "latin": "BA 'A DA = BA'ADA",
+            "tts": "بَ عَ دَ ، بَعَدَ",
+            "audio": "/api/audio/2/6/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "رَعَتَ",
+            "latin": "RO'ATA",
+            "tts": "رَعَتَ",
+            "audio": "/api/audio/2/6/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "تَعَرَ",
+            "latin": "TA'ARO",
+            "tts": "تَعَرَ",
+            "audio": "/api/audio/2/6/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "عَتَرَ",
+            "latin": "'ATARO",
+            "tts": "عَتَرَ",
+            "audio": "/api/audio/2/6/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "رَتَعَ",
+            "latin": "ROTA'A",
+            "tts": "رَتَعَ",
+            "audio": "/api/audio/2/6/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "عَبَصَ",
+            "latin": "'ABASHO",
+            "tts": "عَبَصَ",
+            "audio": "/api/audio/2/6/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "صَعَبَ",
+            "latin": "SHA'ABA",
+            "tts": "صَعَبَ",
+            "audio": "/api/audio/2/6/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "يَغَضَ",
+            "latin": "YAGHODHO",
+            "tts": "يَغَضَ",
+            "audio": "/api/audio/2/6/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "غَيَضَ",
+            "latin": "GHOYADHO",
+            "tts": "غَيَضَ",
+            "audio": "/api/audio/2/6/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "حَذَرَ",
+            "latin": "HADZARO",
+            "tts": "حَذَرَ",
+            "audio": "/api/audio/2/6/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "جَعَلَ",
+            "latin": "JA'ALA",
+            "tts": "جَعَلَ",
+            "audio": "/api/audio/2/6/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "شَطَكَ",
+            "latin": "SYATHOKA",
+            "tts": "شَطَكَ",
+            "audio": "/api/audio/2/6/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "نَبَغَ",
+            "latin": "NABAGHO",
+            "tts": "نَبَغَ",
+            "audio": "/api/audio/2/6/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "غَيَنَ",
+            "latin": "GHOYANA",
+            "tts": "غَيَنَ",
+            "audio": "/api/audio/2/6/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "ثَغَفَ",
+            "latin": "TSAGHOFA",
+            "tts": "ثَغَفَ",
+            "audio": "/api/audio/2/6/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "عَتَقَ",
+            "latin": "'ATAQO",
+            "tts": "عَتَقَ",
+            "audio": "/api/audio/2/6/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "مَنَعَ",
+            "latin": "MANA'A",
+            "tts": "مَنَعَ",
+            "audio": "/api/audio/2/6/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "ثَقَلَ",
+            "latin": "TSAQOLA",
+            "tts": "ثَقَلَ",
+            "audio": "/api/audio/2/6/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "نَظَمَ",
+            "latin": "NAZHOMA",
+            "tts": "نَظَمَ",
+            "audio": "/api/audio/2/6/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "رَهَقَ",
+            "latin": "ROHAQO",
+            "tts": "رَهَقَ",
+            "audio": "/api/audio/2/6/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "وَسَعَ",
+            "latin": "WASA'A",
+            "tts": "وَسَعَ",
+            "audio": "/api/audio/2/6/b7-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "عَزَلَ",
+            "latin": "'AZALA",
+            "tts": "عَزَلَ",
+            "audio": "/api/audio/2/6/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "نَعَسَ",
+            "latin": "NA'ASA",
+            "tts": "نَعَسَ",
+            "audio": "/api/audio/2/6/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "غَوَضَ",
+            "latin": "GHOWADHO",
+            "tts": "غَوَضَ",
+            "audio": "/api/audio/2/6/b8-k3.mp3"
+          },
+          {
+            "id": "b8-k4",
+            "ar": "يَغَضَ",
+            "latin": "YAGHODHO",
+            "tts": "يَغَضَ",
+            "audio": "/api/audio/2/6/b8-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-07",
+      "jilid": 2,
+      "halaman": 7,
+      "judul_materi": "Jika bacaan sering dipanjang-panjangkan karena berpikir membacan",
+      "instruksi": {
+        "teks_arab": "غَاعَ",
+        "latin": "",
+        "catatan_guru": "Jika bacaan sering dipanjang-panjangkan karena berpikir membacanya putus-putus saja !",
+        "tts": "غَاعَ",
+        "audio_url": "/api/audio/2/7/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "غَاعَ",
+            "latin": "GHOA'A",
+            "tts": "غَاعَ",
+            "audio": "/api/audio/2/7/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "خَطَبَ",
+            "latin": "KHOTHOBA",
+            "tts": "خَطَبَ",
+            "audio": "/api/audio/2/7/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "هَدَمَ",
+            "latin": "HADAMA",
+            "tts": "هَدَمَ",
+            "audio": "/api/audio/2/7/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "رَخَقَ",
+            "latin": "ROKHOQO",
+            "tts": "رَخَقَ",
+            "audio": "/api/audio/2/7/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "عَظَمَ",
+            "latin": "'AZHOMA",
+            "tts": "عَظَمَ",
+            "audio": "/api/audio/2/7/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "صَرَفَ",
+            "latin": "SHOROFA",
+            "tts": "صَرَفَ",
+            "audio": "/api/audio/2/7/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "عَنَقَ",
+            "latin": "'ANAQO",
+            "tts": "عَنَقَ",
+            "audio": "/api/audio/2/7/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "يَسَعَ",
+            "latin": "YASA'A",
+            "tts": "يَسَعَ",
+            "audio": "/api/audio/2/7/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَجَدَ",
+            "latin": "WAJADA",
+            "tts": "وَجَدَ",
+            "audio": "/api/audio/2/7/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "شَغَلَ",
+            "latin": "SYAGHOLA",
+            "tts": "شَغَلَ",
+            "audio": "/api/audio/2/7/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "غَسَقَ",
+            "latin": "GHOSAQO",
+            "tts": "غَسَقَ",
+            "audio": "/api/audio/2/7/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "ضَحَكَ",
+            "latin": "DHOHAKA",
+            "tts": "ضَحَكَ",
+            "audio": "/api/audio/2/7/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "طَلَبَ",
+            "latin": "THOLABA",
+            "tts": "طَلَبَ",
+            "audio": "/api/audio/2/7/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "أَخَذَ",
+            "latin": "AKHODZA",
+            "tts": "أَخَذَ",
+            "audio": "/api/audio/2/7/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "وَضَعَ",
+            "latin": "WADHO'A",
+            "tts": "وَضَعَ",
+            "audio": "/api/audio/2/7/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "ظَجَرَ",
+            "latin": "ZHOJARO",
+            "tts": "ظَجَرَ",
+            "audio": "/api/audio/2/7/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "عَبَسَ",
+            "latin": "'ABASA",
+            "tts": "عَبَسَ",
+            "audio": "/api/audio/2/7/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "بَتَقَ",
+            "latin": "BATAQO",
+            "tts": "بَتَقَ",
+            "audio": "/api/audio/2/7/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "فَتَحَ",
+            "latin": "FATAHA",
+            "tts": "فَتَحَ",
+            "audio": "/api/audio/2/7/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "ذَطَعَ",
+            "latin": "DZATHO'A",
+            "tts": "ذَطَعَ",
+            "audio": "/api/audio/2/7/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "صَعَدَ",
+            "latin": "SHO'ADA",
+            "tts": "صَعَدَ",
+            "audio": "/api/audio/2/7/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "طَعَنَ",
+            "latin": "THO'ANA",
+            "tts": "طَعَنَ",
+            "audio": "/api/audio/2/7/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "شَبَرَ",
+            "latin": "SYABARO",
+            "tts": "شَبَرَ",
+            "audio": "/api/audio/2/7/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "غَضَبَ",
+            "latin": "GHODHOBA",
+            "tts": "غَضَبَ",
+            "audio": "/api/audio/2/7/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "غَزَرَ",
+            "latin": "GHOZARO",
+            "tts": "غَزَرَ",
+            "audio": "/api/audio/2/7/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "حَسَنَ",
+            "latin": "HASANA",
+            "tts": "حَسَنَ",
+            "audio": "/api/audio/2/7/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "نَشَطَ",
+            "latin": "NASYATHO",
+            "tts": "نَشَطَ",
+            "audio": "/api/audio/2/7/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "رَجَعَ",
+            "latin": "ROJA'A",
+            "tts": "رَجَعَ",
+            "audio": "/api/audio/2/7/b7-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-08",
+      "jilid": 2,
+      "halaman": 8,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 8",
+      "instruksi": {
+        "teks_arab": "نَ فَ قَ = نَفَقَ",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "نَ فَ قَ ، نَفَقَ",
+        "audio_url": "/api/audio/2/8/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "نَ فَ قَ = نَفَقَ",
+            "latin": "NA FA QO = NAFAQO",
+            "tts": "نَ فَ قَ ، نَفَقَ",
+            "audio": "/api/audio/2/8/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "فَ قَ مَ = فَقَمَ",
+            "latin": "FA QO MA = FAQOMA",
+            "tts": "فَ قَ مَ ، فَقَمَ",
+            "audio": "/api/audio/2/8/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "قَ فَ لَ = قَفَلَ",
+            "latin": "QO FA LA = QOFALA",
+            "tts": "قَ فَ لَ ، قَفَلَ",
+            "audio": "/api/audio/2/8/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "فَرَعَ",
+            "latin": "FARO'A",
+            "tts": "فَرَعَ",
+            "audio": "/api/audio/2/8/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "نَفَلَ",
+            "latin": "NAFALA",
+            "tts": "نَفَلَ",
+            "audio": "/api/audio/2/8/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "قَبَحَ",
+            "latin": "QOBAHA",
+            "tts": "قَبَحَ",
+            "audio": "/api/audio/2/8/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "وَقَعَ",
+            "latin": "WAQO'A",
+            "tts": "وَقَعَ",
+            "audio": "/api/audio/2/8/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "فَصَحَ",
+            "latin": "FASHOHA",
+            "tts": "فَصَحَ",
+            "audio": "/api/audio/2/8/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "جَرَمَ",
+            "latin": "JAROMA",
+            "tts": "جَرَمَ",
+            "audio": "/api/audio/2/8/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "وَزَكَ",
+            "latin": "WAZAKA",
+            "tts": "وَزَكَ",
+            "audio": "/api/audio/2/8/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "تَذَرَ",
+            "latin": "TADZARO",
+            "tts": "تَذَرَ",
+            "audio": "/api/audio/2/8/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "هَيَرَ",
+            "latin": "HAYARO",
+            "tts": "هَيَرَ",
+            "audio": "/api/audio/2/8/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "يَخَضَ",
+            "latin": "YAKHODHO",
+            "tts": "يَخَضَ",
+            "audio": "/api/audio/2/8/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "شَرَعَ",
+            "latin": "SYARO'A",
+            "tts": "شَرَعَ",
+            "audio": "/api/audio/2/8/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "نَظَفَ",
+            "latin": "NAZHOFA",
+            "tts": "نَظَفَ",
+            "audio": "/api/audio/2/8/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "يَدَكَ",
+            "latin": "YADAKA",
+            "tts": "يَدَكَ",
+            "audio": "/api/audio/2/8/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "ضَغَطَ",
+            "latin": "DHOGHOTHO",
+            "tts": "ضَغَطَ",
+            "audio": "/api/audio/2/8/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "ثَقَلَ",
+            "latin": "TSAQOLA",
+            "tts": "ثَقَلَ",
+            "audio": "/api/audio/2/8/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "شَفَعَ",
+            "latin": "SYAFA'A",
+            "tts": "شَفَعَ",
+            "audio": "/api/audio/2/8/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "عَظَمَ",
+            "latin": "'AZHOMA",
+            "tts": "عَظَمَ",
+            "audio": "/api/audio/2/8/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "يَسَرَ",
+            "latin": "YASARO",
+            "tts": "يَسَرَ",
+            "audio": "/api/audio/2/8/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "طَبَقَ",
+            "latin": "THOBAQO",
+            "tts": "طَبَقَ",
+            "audio": "/api/audio/2/8/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "نَفَرَ",
+            "latin": "NAFARO",
+            "tts": "نَفَرَ",
+            "audio": "/api/audio/2/8/b7-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "عَقَمَ",
+            "latin": "'AQOMA",
+            "tts": "عَقَمَ",
+            "audio": "/api/audio/2/8/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "فَرَدَ",
+            "latin": "FARODA",
+            "tts": "فَرَدَ",
+            "audio": "/api/audio/2/8/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "فَرَشَ",
+            "latin": "FAROSYA",
+            "tts": "فَرَشَ",
+            "audio": "/api/audio/2/8/b8-k3.mp3"
+          },
+          {
+            "id": "b8-k4",
+            "ar": "بَعَيَ",
+            "latin": "BA'AYA",
+            "tts": "بَعَيَ",
+            "audio": "/api/audio/2/8/b8-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-09",
+      "jilid": 2,
+      "halaman": 9,
+      "judul_materi": "Membacanya boleh PUTUS-PUTUS Meskipun digandeng hurufnya",
+      "instruksi": {
+        "teks_arab": "سَأَلَ",
+        "latin": "",
+        "catatan_guru": "Membacanya boleh PUTUS-PUTUS Meskipun digandeng hurufnya",
+        "tts": "سَأَلَ",
+        "audio_url": "/api/audio/2/9/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "سَأَلَ",
+            "latin": "SA'ALA",
+            "tts": "سَأَلَ",
+            "audio": "/api/audio/2/9/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "نَصَحَ",
+            "latin": "NASHOHA",
+            "tts": "نَصَحَ",
+            "audio": "/api/audio/2/9/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "بَيَعَ",
+            "latin": "BAYA'A",
+            "tts": "بَيَعَ",
+            "audio": "/api/audio/2/9/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "يَقَنَ",
+            "latin": "YAQONA",
+            "tts": "يَقَنَ",
+            "audio": "/api/audio/2/9/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "عَطَدَ",
+            "latin": "'ATHODA",
+            "tts": "عَطَدَ",
+            "audio": "/api/audio/2/9/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "بَرَزَ",
+            "latin": "BAROZA",
+            "tts": "بَرَزَ",
+            "audio": "/api/audio/2/9/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "وَقَبَ",
+            "latin": "WAQOBA",
+            "tts": "وَقَبَ",
+            "audio": "/api/audio/2/9/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "صَرَفَ",
+            "latin": "SHOROFA",
+            "tts": "صَرَفَ",
+            "audio": "/api/audio/2/9/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "خَرَجَ",
+            "latin": "KHOROJA",
+            "tts": "خَرَجَ",
+            "audio": "/api/audio/2/9/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "سَفَقَ",
+            "latin": "SAFAQO",
+            "tts": "سَفَقَ",
+            "audio": "/api/audio/2/9/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "ذَهَبَ",
+            "latin": "DZAHABA",
+            "tts": "ذَهَبَ",
+            "audio": "/api/audio/2/9/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "جَعَلَ",
+            "latin": "JA'ALA",
+            "tts": "جَعَلَ",
+            "audio": "/api/audio/2/9/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "غَسَقَ",
+            "latin": "GHOSAQO",
+            "tts": "غَسَقَ",
+            "audio": "/api/audio/2/9/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "فَتَكَ",
+            "latin": "FATAKA",
+            "tts": "فَتَكَ",
+            "audio": "/api/audio/2/9/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "وَضَعَ",
+            "latin": "WADHO'A",
+            "tts": "وَضَعَ",
+            "audio": "/api/audio/2/9/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "نَفَسَ",
+            "latin": "NAFASA",
+            "tts": "نَفَسَ",
+            "audio": "/api/audio/2/9/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "بَعَثَ",
+            "latin": "BA'ATSA",
+            "tts": "بَعَثَ",
+            "audio": "/api/audio/2/9/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "خَتَمَ",
+            "latin": "KHOTAMA",
+            "tts": "خَتَمَ",
+            "audio": "/api/audio/2/9/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "سَفَلَ",
+            "latin": "SAFALA",
+            "tts": "سَفَلَ",
+            "audio": "/api/audio/2/9/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "حَشَرَ",
+            "latin": "HASYARO",
+            "tts": "حَشَرَ",
+            "audio": "/api/audio/2/9/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "شَطِيَ",
+            "latin": "SYATHOYA",
+            "tts": "شَطِيَ",
+            "audio": "/api/audio/2/9/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "جَزَعَ",
+            "latin": "JAZA'A",
+            "tts": "جَزَعَ",
+            "audio": "/api/audio/2/9/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "فَقَدَ",
+            "latin": "FAQODA",
+            "tts": "فَقَدَ",
+            "audio": "/api/audio/2/9/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "نَظَمَ",
+            "latin": "NAZHOMA",
+            "tts": "نَظَمَ",
+            "audio": "/api/audio/2/9/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "غَفَاكَ",
+            "latin": "GHOFAAKA",
+            "tts": "غَفَاكَ",
+            "audio": "/api/audio/2/9/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "صَعَبَ",
+            "latin": "SHO'ABA",
+            "tts": "صَعَبَ",
+            "audio": "/api/audio/2/9/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "وَسَقَ",
+            "latin": "WASAQO",
+            "tts": "وَسَقَ",
+            "audio": "/api/audio/2/9/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "حَيَثَ",
+            "latin": "HAYATSA",
+            "tts": "حَيَثَ",
+            "audio": "/api/audio/2/9/b7-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-10",
+      "jilid": 2,
+      "halaman": 10,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 10",
+      "instruksi": {
+        "teks_arab": "كَ تَ بَ = كَتَبَ",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "كَ تَ بَ ، كَتَبَ",
+        "audio_url": "/api/audio/2/10/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "كَ تَ بَ = كَتَبَ",
+            "latin": "KA TA BA = KATABA",
+            "tts": "كَ تَ بَ ، كَتَبَ",
+            "audio": "/api/audio/2/10/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "سَ كَ تَ = سَكَتَ = سَكَتَ",
+            "latin": "SA KA TA = SAKATA = SAKATA",
+            "tts": "سَ كَ تَ ، سَكَتَ ، سَكَتَ",
+            "audio": "/api/audio/2/10/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "كَذَبَ",
+            "latin": "KADZABA",
+            "tts": "كَذَبَ",
+            "audio": "/api/audio/2/10/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "أَكَلَ",
+            "latin": "AKALA",
+            "tts": "أَكَلَ",
+            "audio": "/api/audio/2/10/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "حَكَمَ",
+            "latin": "HAKAMA",
+            "tts": "حَكَمَ",
+            "audio": "/api/audio/2/10/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "تَرَكَ",
+            "latin": "TAROKA",
+            "tts": "تَرَكَ",
+            "audio": "/api/audio/2/10/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "كَفَرَ",
+            "latin": "KAFARO",
+            "tts": "كَفَرَ",
+            "audio": "/api/audio/2/10/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "نَقَضَ",
+            "latin": "NAQODHO",
+            "tts": "نَقَضَ",
+            "audio": "/api/audio/2/10/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "نَكَحَ",
+            "latin": "NAKAHA",
+            "tts": "نَكَحَ",
+            "audio": "/api/audio/2/10/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "فَتَيَ",
+            "latin": "FATAYA",
+            "tts": "فَتَيَ",
+            "audio": "/api/audio/2/10/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "كَدَرَ",
+            "latin": "KADARO",
+            "tts": "كَدَرَ",
+            "audio": "/api/audio/2/10/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "حَفَظَ",
+            "latin": "HAFAZHO",
+            "tts": "حَفَظَ",
+            "audio": "/api/audio/2/10/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "زَكَأَ",
+            "latin": "ZAKA'A",
+            "tts": "زَكَأَ",
+            "audio": "/api/audio/2/10/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "خَطِيَ",
+            "latin": "KHOTHOYA",
+            "tts": "خَطِيَ",
+            "audio": "/api/audio/2/10/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "كَتَعَ",
+            "latin": "KATA'A",
+            "tts": "كَتَعَ",
+            "audio": "/api/audio/2/10/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "ضَرَبَ",
+            "latin": "DHOROBA",
+            "tts": "ضَرَبَ",
+            "audio": "/api/audio/2/10/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "ثَنَأَ",
+            "latin": "TSANA'A",
+            "tts": "ثَنَأَ",
+            "audio": "/api/audio/2/10/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "مَعَكَ",
+            "latin": "MA'AKA",
+            "tts": "مَعَكَ",
+            "audio": "/api/audio/2/10/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "كَشَفَ",
+            "latin": "KASYAFA",
+            "tts": "كَشَفَ",
+            "audio": "/api/audio/2/10/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "غَسَقَ",
+            "latin": "GHOSAQO",
+            "tts": "غَسَقَ",
+            "audio": "/api/audio/2/10/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "وَيَرَ",
+            "latin": "WAYARO",
+            "tts": "وَيَرَ",
+            "audio": "/api/audio/2/10/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "فَصَلَ",
+            "latin": "FASHOLA",
+            "tts": "فَصَلَ",
+            "audio": "/api/audio/2/10/b7-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "كَظَمَ",
+            "latin": "KAZHOMA",
+            "tts": "كَظَمَ",
+            "audio": "/api/audio/2/10/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "خَدَكَ",
+            "latin": "KHODAKA",
+            "tts": "خَدَكَ",
+            "audio": "/api/audio/2/10/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "هَكَذَ",
+            "latin": "HAKADZA",
+            "tts": "هَكَذَ",
+            "audio": "/api/audio/2/10/b8-k3.mp3"
+          },
+          {
+            "id": "b8-k4",
+            "ar": "يَدَكَ",
+            "latin": "YADAKA",
+            "tts": "يَدَكَ",
+            "audio": "/api/audio/2/10/b8-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-11",
+      "jilid": 2,
+      "halaman": 11,
+      "judul_materi": "Bila di muka/di tengah Bukan ا tapi ل",
+      "instruksi": {
+        "teks_arab": "لَ",
+        "latin": "",
+        "catatan_guru": "Bila di muka/di tengah Bukan ا tapi ل",
+        "tts": "لَ",
+        "audio_url": "/api/audio/2/11/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "لَ",
+            "latin": "LA",
+            "tts": "لَ",
+            "audio": "/api/audio/2/11/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "لَنَا",
+            "latin": "LANAA",
+            "tts": "لَنَا",
+            "audio": "/api/audio/2/11/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "اَ",
+            "latin": "A",
+            "tts": "اَ",
+            "audio": "/api/audio/2/11/b1-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "لَ بَ دَ = لَبَدَ",
+            "latin": "LA BA DA = LABADA",
+            "tts": "لَ بَ دَ ، لَبَدَ",
+            "audio": "/api/audio/2/11/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "لَ ا = لَا = لَا",
+            "latin": "LA A = LAA = LAA",
+            "tts": "لَ ا ، لَا ، لَا",
+            "audio": "/api/audio/2/11/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "جَلَلَ",
+            "latin": "JALALA",
+            "tts": "جَلَلَ",
+            "audio": "/api/audio/2/11/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "جَلَلَ",
+            "latin": "JALALA",
+            "tts": "جَلَلَ",
+            "audio": "/api/audio/2/11/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "لَاجَلَ",
+            "latin": "LAAJALA",
+            "tts": "لَاجَلَ",
+            "audio": "/api/audio/2/11/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "لَسَأَلَ",
+            "latin": "LASA'ALA",
+            "tts": "لَسَأَلَ",
+            "audio": "/api/audio/2/11/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "لَضَلَلَ",
+            "latin": "LADHOLALA",
+            "tts": "لَضَلَلَ",
+            "audio": "/api/audio/2/11/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "لَنَبَا",
+            "latin": "LANABAA",
+            "tts": "لَنَبَا",
+            "audio": "/api/audio/2/11/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "وَمَلَا",
+            "latin": "WAMALAA",
+            "tts": "وَمَلَا",
+            "audio": "/api/audio/2/11/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "لَاكَلَ",
+            "latin": "LAAKALA",
+            "tts": "لَاكَلَ",
+            "audio": "/api/audio/2/11/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "فَبَلَغَ",
+            "latin": "FABALAGHO",
+            "tts": "فَبَلَغَ",
+            "audio": "/api/audio/2/11/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "لَسَاكَ",
+            "latin": "LASAAKA",
+            "tts": "لَسَاكَ",
+            "audio": "/api/audio/2/11/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَخَطَأَ",
+            "latin": "WAKHOTHO'A",
+            "tts": "وَخَطَأَ",
+            "audio": "/api/audio/2/11/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "وَخَلَا",
+            "latin": "WAKHOLAA",
+            "tts": "وَخَلَا",
+            "audio": "/api/audio/2/11/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "سَأَلَكَ",
+            "latin": "SA'ALAKA",
+            "tts": "سَأَلَكَ",
+            "audio": "/api/audio/2/11/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "لَلَامَ",
+            "latin": "LALAAMA",
+            "tts": "لَلَامَ",
+            "audio": "/api/audio/2/11/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "وَحَلَلَ",
+            "latin": "WAHALALA",
+            "tts": "وَحَلَلَ",
+            "audio": "/api/audio/2/11/b7-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-12",
+      "jilid": 2,
+      "halaman": 12,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 12",
+      "instruksi": {
+        "teks_arab": "جَ مَعَ = جَمَعَ",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "جَ مَعَ ، جَمَعَ",
+        "audio_url": "/api/audio/2/12/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "جَ مَعَ = جَمَعَ",
+            "latin": "JA MA'A = JAMA'A",
+            "tts": "جَ مَعَ ، جَمَعَ",
+            "audio": "/api/audio/2/12/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "عَمَدَ",
+            "latin": "'AMADA",
+            "tts": "عَمَدَ",
+            "audio": "/api/audio/2/12/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "صَمَدَ",
+            "latin": "SHOMADA",
+            "tts": "صَمَدَ",
+            "audio": "/api/audio/2/12/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "ظَلَمَ",
+            "latin": "ZHOLAMA",
+            "tts": "ظَلَمَ",
+            "audio": "/api/audio/2/12/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "لَاخَذَ",
+            "latin": "LAAKHODZA",
+            "tts": "لَاخَذَ",
+            "audio": "/api/audio/2/12/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "هَمَزَ",
+            "latin": "HAMAZA",
+            "tts": "هَمَزَ",
+            "audio": "/api/audio/2/12/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "نَفَحَ",
+            "latin": "NAFAHA",
+            "tts": "نَفَحَ",
+            "audio": "/api/audio/2/12/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "غَنَمَ",
+            "latin": "GHONAMA",
+            "tts": "غَنَمَ",
+            "audio": "/api/audio/2/12/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "لَاسَدَ",
+            "latin": "LAASADA",
+            "tts": "لَاسَدَ",
+            "audio": "/api/audio/2/12/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "يَمَنَ",
+            "latin": "YAMANA",
+            "tts": "يَمَنَ",
+            "audio": "/api/audio/2/12/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "بَلَغَ",
+            "latin": "BALAGHO",
+            "tts": "بَلَغَ",
+            "audio": "/api/audio/2/12/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "ظَمَا",
+            "latin": "ZHOMAA",
+            "tts": "ظَمَا",
+            "audio": "/api/audio/2/12/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "لَامَرَ",
+            "latin": "LAAMARO",
+            "tts": "لَامَرَ",
+            "audio": "/api/audio/2/12/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "كَمَدَ",
+            "latin": "KAMADA",
+            "tts": "كَمَدَ",
+            "audio": "/api/audio/2/12/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "طَمَعَ",
+            "latin": "THOMA'A",
+            "tts": "طَمَعَ",
+            "audio": "/api/audio/2/12/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "ضَوَيَ",
+            "latin": "DHOWAYA",
+            "tts": "ضَوَيَ",
+            "audio": "/api/audio/2/12/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "لَاقَمَ",
+            "latin": "LAAQOMA",
+            "tts": "لَاقَمَ",
+            "audio": "/api/audio/2/12/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "زَمَلَ",
+            "latin": "ZAMALA",
+            "tts": "زَمَلَ",
+            "audio": "/api/audio/2/12/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "صَنَعَ",
+            "latin": "SHONA'A",
+            "tts": "صَنَعَ",
+            "audio": "/api/audio/2/12/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "مَلَكَ",
+            "latin": "MALAKA",
+            "tts": "مَلَكَ",
+            "audio": "/api/audio/2/12/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "لَاذَنَ",
+            "latin": "LAADZANA",
+            "tts": "لَاذَنَ",
+            "audio": "/api/audio/2/12/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "هَجَمَ",
+            "latin": "HAJAMA",
+            "tts": "هَجَمَ",
+            "audio": "/api/audio/2/12/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "كَذَبَ",
+            "latin": "KADZABA",
+            "tts": "كَذَبَ",
+            "audio": "/api/audio/2/12/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "هَشَمَ",
+            "latin": "HASYAMA",
+            "tts": "هَشَمَ",
+            "audio": "/api/audio/2/12/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "لَالَلَ",
+            "latin": "LAALALA",
+            "tts": "لَالَلَ",
+            "audio": "/api/audio/2/12/b7-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "ضَحَمَ",
+            "latin": "DHOHAMA",
+            "tts": "ضَحَمَ",
+            "audio": "/api/audio/2/12/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "بَشَمَ",
+            "latin": "BASYAMA",
+            "tts": "بَشَمَ",
+            "audio": "/api/audio/2/12/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "قَلَمَ",
+            "latin": "QOLAMA",
+            "tts": "قَلَمَ",
+            "audio": "/api/audio/2/12/b8-k3.mp3"
+          },
+          {
+            "id": "b8-k4",
+            "ar": "لَاكَلَ",
+            "latin": "LAAKALA",
+            "tts": "لَاكَلَ",
+            "audio": "/api/audio/2/12/b8-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-13",
+      "jilid": 2,
+      "halaman": 13,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 13",
+      "instruksi": {
+        "teks_arab": "نَ هَرَ = نَهَرَ",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "نَ هَرَ ، نَهَرَ",
+        "audio_url": "/api/audio/2/13/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "نَ هَرَ = نَهَرَ",
+            "latin": "NA HARO = NAHARO",
+            "tts": "نَ هَرَ ، نَهَرَ",
+            "audio": "/api/audio/2/13/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "شَ هَدَ = شَهَدَ",
+            "latin": "SYA HADA = SYAHADA",
+            "tts": "شَ هَدَ ، شَهَدَ",
+            "audio": "/api/audio/2/13/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "هَ لَكَ = هَلَكَ",
+            "latin": "HA LAKA = HALAKA",
+            "tts": "هَ لَكَ ، هَلَكَ",
+            "audio": "/api/audio/2/13/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "رَهَقَ",
+            "latin": "ROHAQO",
+            "tts": "رَهَقَ",
+            "audio": "/api/audio/2/13/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "كَهَنَ",
+            "latin": "KAHANA",
+            "tts": "كَهَنَ",
+            "audio": "/api/audio/2/13/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "سَهَيَ",
+            "latin": "SAHAYA",
+            "tts": "سَهَيَ",
+            "audio": "/api/audio/2/13/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "لَالَفَ",
+            "latin": "LAALAFA",
+            "tts": "لَالَفَ",
+            "audio": "/api/audio/2/13/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "ضَهَشَ",
+            "latin": "DHOHASYA",
+            "tts": "ضَهَشَ",
+            "audio": "/api/audio/2/13/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "كَهَلَ",
+            "latin": "KAHALA",
+            "tts": "كَهَلَ",
+            "audio": "/api/audio/2/13/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "هَيَمَ",
+            "latin": "HAYAMA",
+            "tts": "هَيَمَ",
+            "audio": "/api/audio/2/13/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "لَاخَذَ",
+            "latin": "LAAKHODZA",
+            "tts": "لَاخَذَ",
+            "audio": "/api/audio/2/13/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "لَهَبَ",
+            "latin": "LAHABA",
+            "tts": "لَهَبَ",
+            "audio": "/api/audio/2/13/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "عَهَدَ",
+            "latin": "'AHADA",
+            "tts": "عَهَدَ",
+            "audio": "/api/audio/2/13/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "ظَهَشَ",
+            "latin": "ZHOHASYA",
+            "tts": "ظَهَشَ",
+            "audio": "/api/audio/2/13/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "لَاجَزَ",
+            "latin": "LAAJAZA",
+            "tts": "لَاجَزَ",
+            "audio": "/api/audio/2/13/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "طَلَعَ",
+            "latin": "THOLA'A",
+            "tts": "طَلَعَ",
+            "audio": "/api/audio/2/13/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "قَهَرَ",
+            "latin": "QOHARO",
+            "tts": "قَهَرَ",
+            "audio": "/api/audio/2/13/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "هَمَسَ",
+            "latin": "HAMASA",
+            "tts": "هَمَسَ",
+            "audio": "/api/audio/2/13/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "لَافَلَ",
+            "latin": "LAAFALA",
+            "tts": "لَافَلَ",
+            "audio": "/api/audio/2/13/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "مَنَ",
+            "latin": "MANA",
+            "tts": "مَنَ",
+            "audio": "/api/audio/2/13/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "كَلَ",
+            "latin": "KALA",
+            "tts": "كَلَ",
+            "audio": "/api/audio/2/13/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "سَيَ",
+            "latin": "SAYA",
+            "tts": "سَيَ",
+            "audio": "/api/audio/2/13/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "كَيَ",
+            "latin": "KAYA",
+            "tts": "كَيَ",
+            "audio": "/api/audio/2/13/b7-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "مَاكَ",
+            "latin": "MAAKA",
+            "tts": "مَاكَ",
+            "audio": "/api/audio/2/13/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "سَهَجَ",
+            "latin": "SAHAJA",
+            "tts": "سَهَجَ",
+            "audio": "/api/audio/2/13/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "سَهَجَ",
+            "latin": "SAHAJA",
+            "tts": "سَهَجَ",
+            "audio": "/api/audio/2/13/b8-k3.mp3"
+          },
+          {
+            "id": "b8-k4",
+            "ar": "سَجَ",
+            "latin": "SAJA",
+            "tts": "سَجَ",
+            "audio": "/api/audio/2/13/b8-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-14",
+      "jilid": 2,
+      "halaman": 14,
+      "judul_materi": "Bila perlu boleh dikenalkan nama huruf ALIF Bacalah Panjang aa",
+      "instruksi": {
+        "teks_arab": "aa .... = اَا",
+        "latin": "",
+        "catatan_guru": "Bila perlu boleh dikenalkan nama huruf ALIF Bacalah Panjang aa .... baa .... Mulai halaman yang ada \"mad\" ini, membacanya sebaiknya sudah mulai bersambung. Namun bila ada yang cenderung memanjangkan yang semestinya dibaca pendek, maka agar ditegur/diarahkan dengan: \"Membacanya putus saja\". Dan bila santri memanjangkan bacaan karena sambil berpikir huruf di depannya, maka harap dibaca putus pula. Terdiam sejenak tidak mengapa.",
+        "tts": "، اَا",
+        "audio_url": "/api/audio/2/14/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "aa .... = اَا",
+            "latin": "AA .... = AA",
+            "tts": "، اَا",
+            "audio": "/api/audio/2/14/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "baa .... = بَا",
+            "latin": "BAA .... = BAA",
+            "tts": "، بَا",
+            "audio": "/api/audio/2/14/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "مَا",
+            "latin": "MAA",
+            "tts": "مَا",
+            "audio": "/api/audio/2/14/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "هَا",
+            "latin": "HAA",
+            "tts": "هَا",
+            "audio": "/api/audio/2/14/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "ذَا",
+            "latin": "DZAA",
+            "tts": "ذَا",
+            "audio": "/api/audio/2/14/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "لَا",
+            "latin": "LAA",
+            "tts": "لَا",
+            "audio": "/api/audio/2/14/b2-k4.mp3"
+          },
+          {
+            "id": "b2-k5",
+            "ar": "كَا",
+            "latin": "KAA",
+            "tts": "كَا",
+            "audio": "/api/audio/2/14/b2-k5.mp3"
+          },
+          {
+            "id": "b2-k6",
+            "ar": "نَا",
+            "latin": "NAA",
+            "tts": "نَا",
+            "audio": "/api/audio/2/14/b2-k6.mp3"
+          },
+          {
+            "id": "b2-k7",
+            "ar": "رَا",
+            "latin": "ROA",
+            "tts": "رَا",
+            "audio": "/api/audio/2/14/b2-k7.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "بَاتَ",
+            "latin": "BAATA",
+            "tts": "بَاتَ",
+            "audio": "/api/audio/2/14/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "تَابَ",
+            "latin": "TAABA",
+            "tts": "تَابَ",
+            "audio": "/api/audio/2/14/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "يَانَ",
+            "latin": "YAANA",
+            "tts": "يَانَ",
+            "audio": "/api/audio/2/14/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "نَايَ",
+            "latin": "NAAYA",
+            "tts": "نَايَ",
+            "audio": "/api/audio/2/14/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "تَنَ",
+            "latin": "TANA",
+            "tts": "تَنَ",
+            "audio": "/api/audio/2/14/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "تَانَ",
+            "latin": "TAANA",
+            "tts": "تَانَ",
+            "audio": "/api/audio/2/14/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "نَتَ",
+            "latin": "NATA",
+            "tts": "نَتَ",
+            "audio": "/api/audio/2/14/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "نَاتَ",
+            "latin": "NAATA",
+            "tts": "نَاتَ",
+            "audio": "/api/audio/2/14/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "يَبَ",
+            "latin": "YABA",
+            "tts": "يَبَ",
+            "audio": "/api/audio/2/14/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "يَابَ",
+            "latin": "YAABA",
+            "tts": "يَابَ",
+            "audio": "/api/audio/2/14/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "بَيَ",
+            "latin": "BAYA",
+            "tts": "بَيَ",
+            "audio": "/api/audio/2/14/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "بَايَ",
+            "latin": "BAAYA",
+            "tts": "بَايَ",
+            "audio": "/api/audio/2/14/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "بَيَنَ",
+            "latin": "BAYANA",
+            "tts": "بَيَنَ",
+            "audio": "/api/audio/2/14/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "بَايَنَ",
+            "latin": "BAAYANA",
+            "tts": "بَايَنَ",
+            "audio": "/api/audio/2/14/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "بَيَانَ",
+            "latin": "BAYAANA",
+            "tts": "بَيَانَ",
+            "audio": "/api/audio/2/14/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "بَايَنَا",
+            "latin": "BAAYANAA",
+            "tts": "بَايَنَا",
+            "audio": "/api/audio/2/14/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "عَبَدَ",
+            "latin": "'ABADA",
+            "tts": "عَبَدَ",
+            "audio": "/api/audio/2/14/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "عَابَدَ",
+            "latin": "'AABADA",
+            "tts": "عَابَدَ",
+            "audio": "/api/audio/2/14/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "عَبَادَ",
+            "latin": "'ABAADA",
+            "tts": "عَبَادَ",
+            "audio": "/api/audio/2/14/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "عَابَدَا",
+            "latin": "'AABADAA",
+            "tts": "عَابَدَا",
+            "audio": "/api/audio/2/14/b7-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "رَحَمَ",
+            "latin": "ROHAMA",
+            "tts": "رَحَمَ",
+            "audio": "/api/audio/2/14/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "رَاحَمَ",
+            "latin": "ROAHAMA",
+            "tts": "رَاحَمَ",
+            "audio": "/api/audio/2/14/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "رَحَامَ",
+            "latin": "ROHAAMA",
+            "tts": "رَحَامَ",
+            "audio": "/api/audio/2/14/b8-k3.mp3"
+          },
+          {
+            "id": "b8-k4",
+            "ar": "رَاحَمَا",
+            "latin": "ROAHAMAA",
+            "tts": "رَاحَمَا",
+            "audio": "/api/audio/2/14/b8-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-15",
+      "jilid": 2,
+      "halaman": 15,
+      "judul_materi": "Bacaan Harus Jelas Beda MANA PANJANG - MANA PENDEK Bagus Dibaca",
+      "instruksi": {
+        "teks_arab": "ثَابَتَ",
+        "latin": "",
+        "catatan_guru": "Bacaan Harus Jelas Beda MANA PANJANG - MANA PENDEK Bagus Dibaca dengan \"Irama Nyanyian\"",
+        "tts": "ثَابَتَ",
+        "audio_url": "/api/audio/2/15/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "ثَابَتَ",
+            "latin": "TSAABATA",
+            "tts": "ثَابَتَ",
+            "audio": "/api/audio/2/15/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "ثَبَاتَ",
+            "latin": "TSABAATA",
+            "tts": "ثَبَاتَ",
+            "audio": "/api/audio/2/15/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "ثَبَاتَا",
+            "latin": "TSABAATAA",
+            "tts": "ثَبَاتَا",
+            "audio": "/api/audio/2/15/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "ثَابَتَا",
+            "latin": "TSAABATAA",
+            "tts": "ثَابَتَا",
+            "audio": "/api/audio/2/15/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "زَابَدَ",
+            "latin": "ZAABADA",
+            "tts": "زَابَدَ",
+            "audio": "/api/audio/2/15/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "زَبَادَ",
+            "latin": "ZABAADA",
+            "tts": "زَبَادَ",
+            "audio": "/api/audio/2/15/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "زَبَادَا",
+            "latin": "ZABAADAA",
+            "tts": "زَبَادَا",
+            "audio": "/api/audio/2/15/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "زَابَدَا",
+            "latin": "ZAABADAA",
+            "tts": "زَابَدَا",
+            "audio": "/api/audio/2/15/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "تَاوَبَ",
+            "latin": "TAAWABA",
+            "tts": "تَاوَبَ",
+            "audio": "/api/audio/2/15/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "تَوَابَ",
+            "latin": "TAWAABA",
+            "tts": "تَوَابَ",
+            "audio": "/api/audio/2/15/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "تَوَابَا",
+            "latin": "TAWAABAA",
+            "tts": "تَوَابَا",
+            "audio": "/api/audio/2/15/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "تَاوَبَا",
+            "latin": "TAAWABAA",
+            "tts": "تَاوَبَا",
+            "audio": "/api/audio/2/15/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "جَاهَدَ",
+            "latin": "JAAHADA",
+            "tts": "جَاهَدَ",
+            "audio": "/api/audio/2/15/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "فَاعَلَ",
+            "latin": "FAA'ALA",
+            "tts": "فَاعَلَ",
+            "audio": "/api/audio/2/15/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "ثَاقَلَ",
+            "latin": "TSAAQOLA",
+            "tts": "ثَاقَلَ",
+            "audio": "/api/audio/2/15/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "كَاتَبَ",
+            "latin": "KAATABA",
+            "tts": "كَاتَبَ",
+            "audio": "/api/audio/2/15/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "نَاسَأَ",
+            "latin": "NAASA'A",
+            "tts": "نَاسَأَ",
+            "audio": "/api/audio/2/15/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "طَالَبَ",
+            "latin": "THOALABA",
+            "tts": "طَالَبَ",
+            "audio": "/api/audio/2/15/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "غَازَوَ",
+            "latin": "GHOAZAWA",
+            "tts": "غَازَوَ",
+            "audio": "/api/audio/2/15/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "عَالَمَ",
+            "latin": "'AALAMA",
+            "tts": "عَالَمَ",
+            "audio": "/api/audio/2/15/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "حَاسَدَ",
+            "latin": "HAASADA",
+            "tts": "حَاسَدَ",
+            "audio": "/api/audio/2/15/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "نَاعَمَ",
+            "latin": "NAA'AMA",
+            "tts": "نَاعَمَ",
+            "audio": "/api/audio/2/15/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "لَاهَبَ",
+            "latin": "LAAHABA",
+            "tts": "لَاهَبَ",
+            "audio": "/api/audio/2/15/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "ضَالَلَ",
+            "latin": "DHOALALA",
+            "tts": "ضَالَلَ",
+            "audio": "/api/audio/2/15/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "نَانَنَا",
+            "latin": "NAANANAA",
+            "tts": "نَانَنَا",
+            "audio": "/api/audio/2/15/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "نَنَانَ",
+            "latin": "NANAANA",
+            "tts": "نَنَانَ",
+            "audio": "/api/audio/2/15/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "نَنَنَانَ",
+            "latin": "NANANAANA",
+            "tts": "نَنَنَانَ",
+            "audio": "/api/audio/2/15/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "نَنَا",
+            "latin": "NANAA",
+            "tts": "نَنَا",
+            "audio": "/api/audio/2/15/b7-k4.mp3"
+          },
+          {
+            "id": "b7-k5",
+            "ar": "نَنَانَ",
+            "latin": "NANAANA",
+            "tts": "نَنَانَ",
+            "audio": "/api/audio/2/15/b7-k5.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-16",
+      "jilid": 2,
+      "halaman": 16,
+      "judul_materi": "Keliru Baca Panjang - Pendek Adalah KESALAHAN BESAR !!",
+      "instruksi": {
+        "teks_arab": "أَصَابَ",
+        "latin": "",
+        "catatan_guru": "Keliru Baca Panjang - Pendek Adalah KESALAHAN BESAR !!",
+        "tts": "أَصَابَ",
+        "audio_url": "/api/audio/2/16/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "أَصَابَ",
+            "latin": "'ASHOABA",
+            "tts": "أَصَابَ",
+            "audio": "/api/audio/2/16/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "أَعَادَ",
+            "latin": "'A'AADA",
+            "tts": "أَعَادَ",
+            "audio": "/api/audio/2/16/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "خَلَاقَ",
+            "latin": "KHOLAAQO",
+            "tts": "خَلَاقَ",
+            "audio": "/api/audio/2/16/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "ظَهَارَ",
+            "latin": "ZHOHAARO",
+            "tts": "ظَهَارَ",
+            "audio": "/api/audio/2/16/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "يَشَأَ",
+            "latin": "YASYA'A",
+            "tts": "يَشَأَ",
+            "audio": "/api/audio/2/16/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "أَقَامَ",
+            "latin": "'AQOAMA",
+            "tts": "أَقَامَ",
+            "audio": "/api/audio/2/16/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "ظَمَأَ",
+            "latin": "ZHOMA'A",
+            "tts": "ظَمَأَ",
+            "audio": "/api/audio/2/16/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "طَمَعَ",
+            "latin": "THOMA'A",
+            "tts": "طَمَعَ",
+            "audio": "/api/audio/2/16/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "غَاسَقَ",
+            "latin": "GHOASAQO",
+            "tts": "غَاسَقَ",
+            "audio": "/api/audio/2/16/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "قَاتَلَ",
+            "latin": "QOATALA",
+            "tts": "قَاتَلَ",
+            "audio": "/api/audio/2/16/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "وَاعَدَ",
+            "latin": "WAA'ADA",
+            "tts": "وَاعَدَ",
+            "audio": "/api/audio/2/16/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "جَامَعَ",
+            "latin": "JAAMA'A",
+            "tts": "جَامَعَ",
+            "audio": "/api/audio/2/16/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "لَامَنَعَ",
+            "latin": "LAAMANA'A",
+            "tts": "لَامَنَعَ",
+            "audio": "/api/audio/2/16/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "لَاشَرَ",
+            "latin": "LAASYARO",
+            "tts": "لَاشَرَ",
+            "audio": "/api/audio/2/16/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "لَاخَاكَ",
+            "latin": "LAAKHAAKA",
+            "tts": "لَاخَاكَ",
+            "audio": "/api/audio/2/16/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "فَهَمَنَ",
+            "latin": "FAHAMANA",
+            "tts": "فَهَمَنَ",
+            "audio": "/api/audio/2/16/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "نَبَذَ",
+            "latin": "NABADZA",
+            "tts": "نَبَذَ",
+            "audio": "/api/audio/2/16/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "حَلَلَ",
+            "latin": "HALALA",
+            "tts": "حَلَلَ",
+            "audio": "/api/audio/2/16/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "بَلَغَ",
+            "latin": "BALAGHO",
+            "tts": "بَلَغَ",
+            "audio": "/api/audio/2/16/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "زَاهَقَ",
+            "latin": "ZAAHAQO",
+            "tts": "زَاهَقَ",
+            "audio": "/api/audio/2/16/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "أَفَلَا",
+            "latin": "'AFALAA",
+            "tts": "أَفَلَا",
+            "audio": "/api/audio/2/16/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "غَمَدَ",
+            "latin": "GHOMADA",
+            "tts": "غَمَدَ",
+            "audio": "/api/audio/2/16/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "مَلَكَا",
+            "latin": "MALAKAA",
+            "tts": "مَلَكَا",
+            "audio": "/api/audio/2/16/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "فَلَهَا",
+            "latin": "FALAHAA",
+            "tts": "فَلَهَا",
+            "audio": "/api/audio/2/16/b7-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "تَشَابَهَا",
+            "latin": "TASYAABAHAA",
+            "tts": "تَشَابَهَا",
+            "audio": "/api/audio/2/16/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "مَاعَرَفَا",
+            "latin": "MAA'AROFAA",
+            "tts": "مَاعَرَفَا",
+            "audio": "/api/audio/2/16/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "وَصَلَوَاتَ",
+            "latin": "WASHOLAWAATA",
+            "tts": "وَصَلَوَاتَ",
+            "audio": "/api/audio/2/16/b8-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-17",
+      "jilid": 2,
+      "halaman": 17,
+      "judul_materi": "Disiplin PANJANG PENDEK adalah MUTLAK dan PASTI Maka",
+      "instruksi": {
+        "teks_arab": "عَقَدَا",
+        "latin": "",
+        "catatan_guru": "Disiplin PANJANG PENDEK adalah MUTLAK dan PASTI Maka ........ hati-hatilah !",
+        "tts": "عَقَدَا",
+        "audio_url": "/api/audio/2/17/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "عَقَدَا",
+            "latin": "'AQODAA",
+            "tts": "عَقَدَا",
+            "audio": "/api/audio/2/17/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "كَسَبَا",
+            "latin": "KASABAA",
+            "tts": "كَسَبَا",
+            "audio": "/api/audio/2/17/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "خَتَمَا",
+            "latin": "KHOTAMAA",
+            "tts": "خَتَمَا",
+            "audio": "/api/audio/2/17/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "صَمَدَا",
+            "latin": "SHOMADAA",
+            "tts": "صَمَدَا",
+            "audio": "/api/audio/2/17/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "بَعَثَا",
+            "latin": "BA'ATSAA",
+            "tts": "بَعَثَا",
+            "audio": "/api/audio/2/17/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "غَفَلَا",
+            "latin": "GHOFALAA",
+            "tts": "غَفَلَا",
+            "audio": "/api/audio/2/17/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "خَلَفَا",
+            "latin": "KHOLAFAA",
+            "tts": "خَلَفَا",
+            "audio": "/api/audio/2/17/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "جَبَلَا",
+            "latin": "JABALAA",
+            "tts": "جَبَلَا",
+            "audio": "/api/audio/2/17/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "خَاطَبَا",
+            "latin": "KHOATHOBAA",
+            "tts": "خَاطَبَا",
+            "audio": "/api/audio/2/17/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "مَالَهَا",
+            "latin": "MAALAHAA",
+            "tts": "مَالَهَا",
+            "audio": "/api/audio/2/17/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "بَايَنَا",
+            "latin": "BAAYANAA",
+            "tts": "بَايَنَا",
+            "audio": "/api/audio/2/17/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "كَاسَبَا",
+            "latin": "KAASABAA",
+            "tts": "كَاسَبَا",
+            "audio": "/api/audio/2/17/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "خَالَطَ",
+            "latin": "KHOALATHO",
+            "tts": "خَالَطَ",
+            "audio": "/api/audio/2/17/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "عَاظَمَا",
+            "latin": "'AAZHOMAA",
+            "tts": "عَاظَمَا",
+            "audio": "/api/audio/2/17/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "نَاشَرَا",
+            "latin": "NAASYAROA",
+            "tts": "نَاشَرَا",
+            "audio": "/api/audio/2/17/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "عَارَضَا",
+            "latin": "'AARODHOA",
+            "tts": "عَارَضَا",
+            "audio": "/api/audio/2/17/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "لَاعَزَ",
+            "latin": "LAA'AZA",
+            "tts": "لَاعَزَ",
+            "audio": "/api/audio/2/17/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "لَاشَرَ",
+            "latin": "LAASYARO",
+            "tts": "لَاشَرَ",
+            "audio": "/api/audio/2/17/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "لَامَنَ",
+            "latin": "LAAMANA",
+            "tts": "لَامَنَ",
+            "audio": "/api/audio/2/17/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "صَدَقَاتَكَ",
+            "latin": "SHODAQOATAKA",
+            "tts": "صَدَقَاتَكَ",
+            "audio": "/api/audio/2/17/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "آمَانَتَهَا",
+            "latin": "AAMAANATAHAA",
+            "tts": "آمَانَتَهَا",
+            "audio": "/api/audio/2/17/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "فَآمَاتَهَا",
+            "latin": "FAAMAATAHAA",
+            "tts": "فَآمَاتَهَا",
+            "audio": "/api/audio/2/17/b6-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-18",
+      "jilid": 2,
+      "halaman": 18,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 18",
+      "instruksi": {
+        "teks_arab": "هَالَكَ",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "هَالَكَ",
+        "audio_url": "/api/audio/2/18/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "هَالَكَ",
+            "latin": "HAALAKA",
+            "tts": "هَالَكَ",
+            "audio": "/api/audio/2/18/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "هَلَكَتَا",
+            "latin": "HALAKATAA",
+            "tts": "هَلَكَتَا",
+            "audio": "/api/audio/2/18/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "فَهَلَكَ",
+            "latin": "FAHALAKA",
+            "tts": "فَهَلَكَ",
+            "audio": "/api/audio/2/18/b1-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "قَاتَلَ",
+            "latin": "QOATALA",
+            "tts": "قَاتَلَ",
+            "audio": "/api/audio/2/18/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "قَتَلَتَا",
+            "latin": "QOTALATAA",
+            "tts": "قَتَلَتَا",
+            "audio": "/api/audio/2/18/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "فَقَتَلَا",
+            "latin": "FAQOTALAA",
+            "tts": "فَقَتَلَا",
+            "audio": "/api/audio/2/18/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "هَادَمَ",
+            "latin": "HAADAMA",
+            "tts": "هَادَمَ",
+            "audio": "/api/audio/2/18/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "هَدَمَتَا",
+            "latin": "HADAMATAA",
+            "tts": "هَدَمَتَا",
+            "audio": "/api/audio/2/18/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "فَهَدَمَا",
+            "latin": "FAHADAMAA",
+            "tts": "فَهَدَمَا",
+            "audio": "/api/audio/2/18/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "صَارَعَ",
+            "latin": "SHOARO'A",
+            "tts": "صَارَعَ",
+            "audio": "/api/audio/2/18/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "صَرَعَتَا",
+            "latin": "SHORO'ATAA",
+            "tts": "صَرَعَتَا",
+            "audio": "/api/audio/2/18/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "فَصَرَعَا",
+            "latin": "FASHORO'AA",
+            "tts": "فَصَرَعَا",
+            "audio": "/api/audio/2/18/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "ضَارَبَ",
+            "latin": "DHOAROBA",
+            "tts": "ضَارَبَ",
+            "audio": "/api/audio/2/18/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "ضَرَبَتَا",
+            "latin": "DHOROBATAA",
+            "tts": "ضَرَبَتَا",
+            "audio": "/api/audio/2/18/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "فَضَرَبَا",
+            "latin": "FADHOROBAA",
+            "tts": "فَضَرَبَا",
+            "audio": "/api/audio/2/18/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "هَاجَمَ",
+            "latin": "HAAJAMA",
+            "tts": "هَاجَمَ",
+            "audio": "/api/audio/2/18/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "هَجَمَتَا",
+            "latin": "HAJAMATAA",
+            "tts": "هَجَمَتَا",
+            "audio": "/api/audio/2/18/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "فَهَجَمَا",
+            "latin": "FAHAJAMAA",
+            "tts": "فَهَجَمَا",
+            "audio": "/api/audio/2/18/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "قَاوَمَ",
+            "latin": "QOAWAMA",
+            "tts": "قَاوَمَ",
+            "audio": "/api/audio/2/18/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "قَوَمَتَا",
+            "latin": "QOWAMATAA",
+            "tts": "قَوَمَتَا",
+            "audio": "/api/audio/2/18/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "فَقَوَمَا",
+            "latin": "FAQOWAMAA",
+            "tts": "فَقَوَمَا",
+            "audio": "/api/audio/2/18/b7-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "رَاذَلَ",
+            "latin": "ROADZALA",
+            "tts": "رَاذَلَ",
+            "audio": "/api/audio/2/18/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "رَذَلَتَا",
+            "latin": "RODZALATAA",
+            "tts": "رَذَلَتَا",
+            "audio": "/api/audio/2/18/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "فَرَذَلَا",
+            "latin": "FARODZALAA",
+            "tts": "فَرَذَلَا",
+            "audio": "/api/audio/2/18/b8-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-19",
+      "jilid": 2,
+      "halaman": 19,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 19",
+      "instruksi": {
+        "teks_arab": "نَ جَ حَ = نَجَحَ = نَجَحَ",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "نَ جَ حَ ، نَجَحَ ، نَجَحَ",
+        "audio_url": "/api/audio/2/19/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "نَ جَ حَ = نَجَحَ = نَجَحَ",
+            "latin": "NA JA HA = NAJAHA = NAJAHA",
+            "tts": "نَ جَ حَ ، نَجَحَ ، نَجَحَ",
+            "audio": "/api/audio/2/19/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "عَجَلَ",
+            "latin": "'AJALA",
+            "tts": "عَجَلَ",
+            "audio": "/api/audio/2/19/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "سَخَرَ",
+            "latin": "SAKHORO",
+            "tts": "سَخَرَ",
+            "audio": "/api/audio/2/19/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "لَحَدَ",
+            "latin": "LAHADA",
+            "tts": "لَحَدَ",
+            "audio": "/api/audio/2/19/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "فَتَحَ",
+            "latin": "FATAHA",
+            "tts": "فَتَحَ",
+            "audio": "/api/audio/2/19/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "لَحَمَ",
+            "latin": "LAHAMA",
+            "tts": "لَحَمَ",
+            "audio": "/api/audio/2/19/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "نَقَصَ",
+            "latin": "NAQOSHO",
+            "tts": "نَقَصَ",
+            "audio": "/api/audio/2/19/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "مَطَرَ",
+            "latin": "MATHORO",
+            "tts": "مَطَرَ",
+            "audio": "/api/audio/2/19/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "حَضَرَ",
+            "latin": "HADHORO",
+            "tts": "حَضَرَ",
+            "audio": "/api/audio/2/19/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "مَعَهَا",
+            "latin": "MA'AHAA",
+            "tts": "مَعَهَا",
+            "audio": "/api/audio/2/19/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "فَمَتَا",
+            "latin": "FAMATAA",
+            "tts": "فَمَتَا",
+            "audio": "/api/audio/2/19/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "وَعَفَا",
+            "latin": "WA'FAA",
+            "tts": "وَعَفَا",
+            "audio": "/api/audio/2/19/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "تَخَذَا",
+            "latin": "TAKHODZAA",
+            "tts": "تَخَذَا",
+            "audio": "/api/audio/2/19/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "آجَلَ",
+            "latin": "AAJALA",
+            "tts": "آجَلَ",
+            "audio": "/api/audio/2/19/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "سَلَفَ",
+            "latin": "SALAFA",
+            "tts": "سَلَفَ",
+            "audio": "/api/audio/2/19/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "اَبَدَ",
+            "latin": "ABADA",
+            "tts": "اَبَدَ",
+            "audio": "/api/audio/2/19/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "نَجَسَ",
+            "latin": "NAJASA",
+            "tts": "نَجَسَ",
+            "audio": "/api/audio/2/19/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "مَقَامَ",
+            "latin": "MAQOAMA",
+            "tts": "مَقَامَ",
+            "audio": "/api/audio/2/19/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "زَكَأَ",
+            "latin": "ZAKA'A",
+            "tts": "زَكَأَ",
+            "audio": "/api/audio/2/19/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "مَتَاعَ",
+            "latin": "MATAA'A",
+            "tts": "مَتَاعَ",
+            "audio": "/api/audio/2/19/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "بَنَانَ",
+            "latin": "BANAANA",
+            "tts": "بَنَانَ",
+            "audio": "/api/audio/2/19/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "حَمَلَ",
+            "latin": "HAMALA",
+            "tts": "حَمَلَ",
+            "audio": "/api/audio/2/19/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "فَلَحَ",
+            "latin": "FALAHA",
+            "tts": "فَلَحَ",
+            "audio": "/api/audio/2/19/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "غَلَبَ",
+            "latin": "GHOLABA",
+            "tts": "غَلَبَ",
+            "audio": "/api/audio/2/19/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "شَجَرَ",
+            "latin": "SYAJARO",
+            "tts": "شَجَرَ",
+            "audio": "/api/audio/2/19/b7-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "لَاخَذَ",
+            "latin": "LAAKHODZA",
+            "tts": "لَاخَذَ",
+            "audio": "/api/audio/2/19/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "مَلَكَتَا",
+            "latin": "MALAKATAA",
+            "tts": "مَلَكَتَا",
+            "audio": "/api/audio/2/19/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "لَاصَبَا",
+            "latin": "LAASHOBAA",
+            "tts": "لَاصَبَا",
+            "audio": "/api/audio/2/19/b8-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-20",
+      "jilid": 2,
+      "halaman": 20,
+      "judul_materi": "Perhatikan terus PANJANG - PENDEKNYA",
+      "instruksi": {
+        "teks_arab": "مَفَازَهَا",
+        "latin": "",
+        "catatan_guru": "Perhatikan terus PANJANG - PENDEKNYA",
+        "tts": "مَفَازَهَا",
+        "audio_url": "/api/audio/2/20/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "مَفَازَهَا",
+            "latin": "MAFAAZAHAA",
+            "tts": "مَفَازَهَا",
+            "audio": "/api/audio/2/20/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "لَاصَبَا",
+            "latin": "LAASHOBAA",
+            "tts": "لَاصَبَا",
+            "audio": "/api/audio/2/20/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "وَلَالَنَا",
+            "latin": "WALAALANAA",
+            "tts": "وَلَالَنَا",
+            "audio": "/api/audio/2/20/b1-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "اَقَامَهَا",
+            "latin": "AQOOMAHAA",
+            "tts": "اَقَامَهَا",
+            "audio": "/api/audio/2/20/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "تَنَازَعَا",
+            "latin": "TANAAZA'AA",
+            "tts": "تَنَازَعَا",
+            "audio": "/api/audio/2/20/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "طَعَامَهَا",
+            "latin": "THO'AAMAHAA",
+            "tts": "طَعَامَهَا",
+            "audio": "/api/audio/2/20/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "فَهَلَكَ",
+            "latin": "FAHALAKA",
+            "tts": "فَهَلَكَ",
+            "audio": "/api/audio/2/20/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "لَبَعَثَ",
+            "latin": "LABA'ATSA",
+            "tts": "لَبَعَثَ",
+            "audio": "/api/audio/2/20/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "وَتَمَشَ",
+            "latin": "WATAMASYA",
+            "tts": "وَتَمَشَ",
+            "audio": "/api/audio/2/20/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "فَقَتَلَا",
+            "latin": "FAQOTALAA",
+            "tts": "فَقَتَلَا",
+            "audio": "/api/audio/2/20/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "مَلَكَتَا",
+            "latin": "MALAKATAA",
+            "tts": "مَلَكَتَا",
+            "audio": "/api/audio/2/20/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "نَصَحَكَ",
+            "latin": "NASHOHAKA",
+            "tts": "نَصَحَكَ",
+            "audio": "/api/audio/2/20/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "لَاخَافَ",
+            "latin": "LAAKHOAFA",
+            "tts": "لَاخَافَ",
+            "audio": "/api/audio/2/20/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "ظَهَرَهَا",
+            "latin": "ZHOHAROHAA",
+            "tts": "ظَهَرَهَا",
+            "audio": "/api/audio/2/20/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "فَصَوَابَا",
+            "latin": "FASHOWAABAA",
+            "tts": "فَصَوَابَا",
+            "audio": "/api/audio/2/20/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "لَحَرَامَ",
+            "latin": "LAHAROAMA",
+            "tts": "لَحَرَامَ",
+            "audio": "/api/audio/2/20/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "لَقَمَارَ",
+            "latin": "LAQOMAARO",
+            "tts": "لَقَمَارَ",
+            "audio": "/api/audio/2/20/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "فَتَيَاتَ",
+            "latin": "FATAYAATA",
+            "tts": "فَتَيَاتَ",
+            "audio": "/api/audio/2/20/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "مَاسَكَنَ",
+            "latin": "MAASAKANA",
+            "tts": "مَاسَكَنَ",
+            "audio": "/api/audio/2/20/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "لَاغَضَبَ",
+            "latin": "LAAGHODHOBA",
+            "tts": "لَاغَضَبَ",
+            "audio": "/api/audio/2/20/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "يَاسَعَدَ",
+            "latin": "YAASA'DA",
+            "tts": "يَاسَعَدَ",
+            "audio": "/api/audio/2/20/b7-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-21",
+      "jilid": 2,
+      "halaman": 21,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 21",
+      "instruksi": {
+        "teks_arab": "--- = ---ا",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "، ، ، ، ، ، ، ا",
+        "audio_url": "/api/audio/2/21/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "--- = ---ا",
+            "latin": "--- = ---A",
+            "tts": "، ، ، ، ، ، ، ا",
+            "audio": "/api/audio/2/21/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "بَ = بَا",
+            "latin": "BA = BAA",
+            "tts": "بَ ، بَا",
+            "audio": "/api/audio/2/21/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "أَدَمَ",
+            "latin": "'ADAMA",
+            "tts": "أَدَمَ",
+            "audio": "/api/audio/2/21/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "أَمَنَ",
+            "latin": "'AMANA",
+            "tts": "أَمَنَ",
+            "audio": "/api/audio/2/21/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "وَهَذَا",
+            "latin": "WAHADZAA",
+            "tts": "وَهَذَا",
+            "audio": "/api/audio/2/21/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "بَنَهَا",
+            "latin": "BANAHAA",
+            "tts": "بَنَهَا",
+            "audio": "/api/audio/2/21/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "وَذَاكَ",
+            "latin": "WADZAAKA",
+            "tts": "وَذَاكَ",
+            "audio": "/api/audio/2/21/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "نَاعَمَ",
+            "latin": "NAA'AMA",
+            "tts": "نَاعَمَ",
+            "audio": "/api/audio/2/21/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "غَسَالَ",
+            "latin": "GHOSAALA",
+            "tts": "غَسَالَ",
+            "audio": "/api/audio/2/21/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "أَيَتَ",
+            "latin": "'AYATA",
+            "tts": "أَيَتَ",
+            "audio": "/api/audio/2/21/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "نَابَتَ",
+            "latin": "NAABATA",
+            "tts": "نَابَتَ",
+            "audio": "/api/audio/2/21/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "جَاوَزَ",
+            "latin": "JAAWAZA",
+            "tts": "جَاوَزَ",
+            "audio": "/api/audio/2/21/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "كَسَبَا",
+            "latin": "KASABAA",
+            "tts": "كَسَبَا",
+            "audio": "/api/audio/2/21/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "فَارَضَ",
+            "latin": "FAARODHO",
+            "tts": "فَارَضَ",
+            "audio": "/api/audio/2/21/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "جَامَعَ",
+            "latin": "JAAMA'A",
+            "tts": "جَامَعَ",
+            "audio": "/api/audio/2/21/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "خَاطَبَ",
+            "latin": "KHOATHOBA",
+            "tts": "خَاطَبَ",
+            "audio": "/api/audio/2/21/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "وَكَانَا",
+            "latin": "WAKAANAA",
+            "tts": "وَكَانَا",
+            "audio": "/api/audio/2/21/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "تَلَهَا",
+            "latin": "TALAHAA",
+            "tts": "تَلَهَا",
+            "audio": "/api/audio/2/21/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "يَدَانَا",
+            "latin": "YADAANAA",
+            "tts": "يَدَانَا",
+            "audio": "/api/audio/2/21/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "شَرَابَا",
+            "latin": "SYAROABAA",
+            "tts": "شَرَابَا",
+            "audio": "/api/audio/2/21/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "طَحَهَا",
+            "latin": "THOHAHAA",
+            "tts": "طَحَهَا",
+            "audio": "/api/audio/2/21/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "بَنَهَا",
+            "latin": "BANAHAA",
+            "tts": "بَنَهَا",
+            "audio": "/api/audio/2/21/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَذَاتَ",
+            "latin": "WADZAATA",
+            "tts": "وَذَاتَ",
+            "audio": "/api/audio/2/21/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "مَقَامَ",
+            "latin": "MAQOAMA",
+            "tts": "مَقَامَ",
+            "audio": "/api/audio/2/21/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "أَلَافَ",
+            "latin": "'ALAAFA",
+            "tts": "أَلَافَ",
+            "audio": "/api/audio/2/21/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "مَابَ",
+            "latin": "MAABA",
+            "tts": "مَابَ",
+            "audio": "/api/audio/2/21/b7-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "سَمَوَاتَ",
+            "latin": "SAMAWAATA",
+            "tts": "سَمَوَاتَ",
+            "audio": "/api/audio/2/21/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "وَخَطَأَ",
+            "latin": "WAKHOTHO'A",
+            "tts": "وَخَطَأَ",
+            "audio": "/api/audio/2/21/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "صَلَاتَهَا",
+            "latin": "SHOLAATAHAA",
+            "tts": "صَلَاتَهَا",
+            "audio": "/api/audio/2/21/b8-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-22",
+      "jilid": 2,
+      "halaman": 22,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 22",
+      "instruksi": {
+        "teks_arab": "سَجَا = سَجَى",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "سَجَا ، سَجَى",
+        "audio_url": "/api/audio/2/22/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "سَجَا = سَجَى",
+            "latin": "SAJAA = SAJAA",
+            "tts": "سَجَا ، سَجَى",
+            "audio": "/api/audio/2/22/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "وَاتَى",
+            "latin": "WAATAA",
+            "tts": "وَاتَى",
+            "audio": "/api/audio/2/22/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "فَاوَى",
+            "latin": "FAAWAA",
+            "tts": "فَاوَى",
+            "audio": "/api/audio/2/22/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "يَتَامَى",
+            "latin": "YATAAMAA",
+            "tts": "يَتَامَى",
+            "audio": "/api/audio/2/22/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "فَنَادَى",
+            "latin": "FANAADAA",
+            "tts": "فَنَادَى",
+            "audio": "/api/audio/2/22/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "فَهَدَى",
+            "latin": "FAHADAA",
+            "tts": "فَهَدَى",
+            "audio": "/api/audio/2/22/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَعَصَى",
+            "latin": "WA'ASHOA",
+            "tts": "وَعَصَى",
+            "audio": "/api/audio/2/22/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "لَعَلَى",
+            "latin": "LA'ALAA",
+            "tts": "لَعَلَى",
+            "audio": "/api/audio/2/22/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "فَقَضَى",
+            "latin": "FAQODHOA",
+            "tts": "فَقَضَى",
+            "audio": "/api/audio/2/22/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "مَعَاشَا",
+            "latin": "MA'AASYAA",
+            "tts": "مَعَاشَا",
+            "audio": "/api/audio/2/22/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "خَطَايَا",
+            "latin": "KHOTHOAYAA",
+            "tts": "خَطَايَا",
+            "audio": "/api/audio/2/22/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "ثَلَاثَا",
+            "latin": "TSALAATSAA",
+            "tts": "ثَلَاثَا",
+            "audio": "/api/audio/2/22/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "دَحَاهَا",
+            "latin": "DAHAAHAA",
+            "tts": "دَحَاهَا",
+            "audio": "/api/audio/2/22/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "خَالَطَا",
+            "latin": "KHOALATHOA",
+            "tts": "خَالَطَا",
+            "audio": "/api/audio/2/22/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "صَوَابَ",
+            "latin": "SHOWAABA",
+            "tts": "صَوَابَ",
+            "audio": "/api/audio/2/22/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "ضَالَلَ",
+            "latin": "DHOALALA",
+            "tts": "ضَالَلَ",
+            "audio": "/api/audio/2/22/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "سَرَابَ",
+            "latin": "SAROABA",
+            "tts": "سَرَابَ",
+            "audio": "/api/audio/2/22/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "أَخَذَ",
+            "latin": "'AKHODZA",
+            "tts": "أَخَذَ",
+            "audio": "/api/audio/2/22/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "وَعَاظَ",
+            "latin": "WA'AAZHO",
+            "tts": "وَعَاظَ",
+            "audio": "/api/audio/2/22/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "غَمَامَ",
+            "latin": "GHOMAAMA",
+            "tts": "غَمَامَ",
+            "audio": "/api/audio/2/22/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "شَهَادَ",
+            "latin": "SYAHAADA",
+            "tts": "شَهَادَ",
+            "audio": "/api/audio/2/22/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "جَهَالَا",
+            "latin": "JAHAALAA",
+            "tts": "جَهَالَا",
+            "audio": "/api/audio/2/22/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "تَعَالَى",
+            "latin": "TA'AALAA",
+            "tts": "تَعَالَى",
+            "audio": "/api/audio/2/22/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "عَجَابَا",
+            "latin": "'AJAABAA",
+            "tts": "عَجَابَا",
+            "audio": "/api/audio/2/22/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "نَصَارَى",
+            "latin": "NASHOAROA",
+            "tts": "نَصَارَى",
+            "audio": "/api/audio/2/22/b7-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "ثَمَرَاتَ",
+            "latin": "TSAMAROATA",
+            "tts": "ثَمَرَاتَ",
+            "audio": "/api/audio/2/22/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "مَاعَرَفَا",
+            "latin": "MAA'AROFAA",
+            "tts": "مَاعَرَفَا",
+            "audio": "/api/audio/2/22/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "وَبَصَلَهَا",
+            "latin": "WABASHOLAHAA",
+            "tts": "وَبَصَلَهَا",
+            "audio": "/api/audio/2/22/b8-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-23",
+      "jilid": 2,
+      "halaman": 23,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 23",
+      "instruksi": {
+        "teks_arab": "رَعَيَ",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "رَعَيَ",
+        "audio_url": "/api/audio/2/23/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "رَعَيَ",
+            "latin": "RO'AYA",
+            "tts": "رَعَيَ",
+            "audio": "/api/audio/2/23/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "رَعَيَا",
+            "latin": "RO'AYAA",
+            "tts": "رَعَيَا",
+            "audio": "/api/audio/2/23/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "رَاعِيَ",
+            "latin": "ROAA'AYA",
+            "tts": "رَاعِيَ",
+            "audio": "/api/audio/2/23/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "رَعَايَا",
+            "latin": "RO'AAYAA",
+            "tts": "رَعَايَا",
+            "audio": "/api/audio/2/23/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "بَاعَ",
+            "latin": "BAA'A",
+            "tts": "بَاعَ",
+            "audio": "/api/audio/2/23/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "بَيَعَا",
+            "latin": "BAY'AA",
+            "tts": "بَيَعَا",
+            "audio": "/api/audio/2/23/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "بَايِعَ",
+            "latin": "BAAYA'A",
+            "tts": "بَايِعَ",
+            "audio": "/api/audio/2/23/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "بَيَاعَا",
+            "latin": "BAYAA'AA",
+            "tts": "بَيَاعَا",
+            "audio": "/api/audio/2/23/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "قَامَ",
+            "latin": "QOAAMA",
+            "tts": "قَامَ",
+            "audio": "/api/audio/2/23/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "قَوَمَا",
+            "latin": "QOWAMAA",
+            "tts": "قَوَمَا",
+            "audio": "/api/audio/2/23/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "قَاوَمَ",
+            "latin": "QOAAWAMA",
+            "tts": "قَاوَمَ",
+            "audio": "/api/audio/2/23/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "قَوَامَا",
+            "latin": "QOWAAMAA",
+            "tts": "قَوَامَا",
+            "audio": "/api/audio/2/23/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "دَامَ",
+            "latin": "DAAMA",
+            "tts": "دَامَ",
+            "audio": "/api/audio/2/23/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "دَوَمَا",
+            "latin": "DAWAMAA",
+            "tts": "دَوَمَا",
+            "audio": "/api/audio/2/23/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "دَاوَمَ",
+            "latin": "DAAWAMA",
+            "tts": "دَاوَمَ",
+            "audio": "/api/audio/2/23/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "دَوَامَا",
+            "latin": "DAWAAMAA",
+            "tts": "دَوَامَا",
+            "audio": "/api/audio/2/23/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "عَانَ",
+            "latin": "'AAANA",
+            "tts": "عَانَ",
+            "audio": "/api/audio/2/23/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "عَنَيَا",
+            "latin": "'ANAYAA",
+            "tts": "عَنَيَا",
+            "audio": "/api/audio/2/23/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "عَانِيَ",
+            "latin": "'AANAYA",
+            "tts": "عَانِيَ",
+            "audio": "/api/audio/2/23/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "عَنَايَا",
+            "latin": "'ANAAYAA",
+            "tts": "عَنَايَا",
+            "audio": "/api/audio/2/23/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "زَادَ",
+            "latin": "ZAADA",
+            "tts": "زَادَ",
+            "audio": "/api/audio/2/23/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "زَدَيَا",
+            "latin": "ZADAYAA",
+            "tts": "زَدَيَا",
+            "audio": "/api/audio/2/23/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "زَادِيَ",
+            "latin": "ZAADAYA",
+            "tts": "زَادِيَ",
+            "audio": "/api/audio/2/23/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "زَدَايَا",
+            "latin": "ZADAAYAA",
+            "tts": "زَدَايَا",
+            "audio": "/api/audio/2/23/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "حَالَ",
+            "latin": "HAALA",
+            "tts": "حَالَ",
+            "audio": "/api/audio/2/23/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "حَلَوَا",
+            "latin": "HALAWAA",
+            "tts": "حَلَوَا",
+            "audio": "/api/audio/2/23/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "حَالَوَ",
+            "latin": "HAALAWA",
+            "tts": "حَالَوَ",
+            "audio": "/api/audio/2/23/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "حَلَاوَا",
+            "latin": "HALAAWAA",
+            "tts": "حَلَاوَا",
+            "audio": "/api/audio/2/23/b7-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "قَالَ",
+            "latin": "QOALA",
+            "tts": "قَالَ",
+            "audio": "/api/audio/2/23/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "قَلَوَا",
+            "latin": "QOLAWAA",
+            "tts": "قَلَوَا",
+            "audio": "/api/audio/2/23/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "قَالَوَ",
+            "latin": "QOALAWA",
+            "tts": "قَالَوَ",
+            "audio": "/api/audio/2/23/b8-k3.mp3"
+          },
+          {
+            "id": "b8-k4",
+            "ar": "قَلَاوَا",
+            "latin": "QOLAAWAA",
+            "tts": "قَلَاوَا",
+            "audio": "/api/audio/2/23/b8-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-24",
+      "jilid": 2,
+      "halaman": 24,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 24",
+      "instruksi": {
+        "teks_arab": "لَمَا = لَمَا",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "لَمَا ، لَمَا",
+        "audio_url": "/api/audio/2/24/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "لَمَا = لَمَا",
+            "latin": "LAMAA = LAMAA",
+            "tts": "لَمَا ، لَمَا",
+            "audio": "/api/audio/2/24/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "وَمَانَهَا",
+            "latin": "WAMAANAHAA",
+            "tts": "وَمَانَهَا",
+            "audio": "/api/audio/2/24/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "وَلَمَكَ",
+            "latin": "WALAMAKA",
+            "tts": "وَلَمَكَ",
+            "audio": "/api/audio/2/24/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "فَجَزَهَا",
+            "latin": "FAJAZAHAA",
+            "tts": "فَجَزَهَا",
+            "audio": "/api/audio/2/24/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "ضَرَبَتَا",
+            "latin": "DHOROBATAA",
+            "tts": "ضَرَبَتَا",
+            "audio": "/api/audio/2/24/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "فَحَفَظَ",
+            "latin": "FAHAFAZHO",
+            "tts": "فَحَفَظَ",
+            "audio": "/api/audio/2/24/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "جَمَعَمَا",
+            "latin": "JAMA'AMAA",
+            "tts": "جَمَعَمَا",
+            "audio": "/api/audio/2/24/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "سَقَى لَهَا",
+            "latin": "SAQOA LAHAA",
+            "tts": "سَقَى لَهَا",
+            "audio": "/api/audio/2/24/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "وَلَمَقَ",
+            "latin": "WALAMAQO",
+            "tts": "وَلَمَقَ",
+            "audio": "/api/audio/2/24/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "فَافَلَا",
+            "latin": "FAAFALAA",
+            "tts": "فَافَلَا",
+            "audio": "/api/audio/2/24/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "فَرَاشَهَا",
+            "latin": "FAROASYAHAA",
+            "tts": "فَرَاشَهَا",
+            "audio": "/api/audio/2/24/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "وَلَمَطَ",
+            "latin": "WALAMATHO",
+            "tts": "وَلَمَطَ",
+            "audio": "/api/audio/2/24/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "لَطَلَعَا",
+            "latin": "LATHOLA'AA",
+            "tts": "لَطَلَعَا",
+            "audio": "/api/audio/2/24/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "تَنَازَعَا",
+            "latin": "TANAAZA'AA",
+            "tts": "تَنَازَعَا",
+            "audio": "/api/audio/2/24/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "فَخَفَفَ",
+            "latin": "FAKHOFAFA",
+            "tts": "فَخَفَفَ",
+            "audio": "/api/audio/2/24/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "نَذَرَكَا",
+            "latin": "NADZAROKAA",
+            "tts": "نَذَرَكَا",
+            "audio": "/api/audio/2/24/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَمَابَنَى",
+            "latin": "WAMAABANAA",
+            "tts": "وَمَابَنَى",
+            "audio": "/api/audio/2/24/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "وَلَمَحَ",
+            "latin": "WALAMAHA",
+            "tts": "وَلَمَحَ",
+            "audio": "/api/audio/2/24/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "ذَنَبَهَا",
+            "latin": "DZANABAHAA",
+            "tts": "ذَنَبَهَا",
+            "audio": "/api/audio/2/24/b7-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "وَثَاقَهَا",
+            "latin": "WATSAAQOHAA",
+            "tts": "وَثَاقَهَا",
+            "audio": "/api/audio/2/24/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "وَشَفَقَ",
+            "latin": "WASYAFAQO",
+            "tts": "وَشَفَقَ",
+            "audio": "/api/audio/2/24/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "نَبَذَهَا",
+            "latin": "NABADZAHAA",
+            "tts": "نَبَذَهَا",
+            "audio": "/api/audio/2/24/b8-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-25",
+      "jilid": 2,
+      "halaman": 25,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 25",
+      "instruksi": {
+        "teks_arab": "لَمَسَ",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "لَمَسَ",
+        "audio_url": "/api/audio/2/25/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "لَمَسَ",
+            "latin": "LAMASA",
+            "tts": "لَمَسَ",
+            "audio": "/api/audio/2/25/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "جَعَالَ",
+            "latin": "JA'AALA",
+            "tts": "جَعَالَ",
+            "audio": "/api/audio/2/25/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "نَبَاتَا",
+            "latin": "NABAATAA",
+            "tts": "نَبَاتَا",
+            "audio": "/api/audio/2/25/b1-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "غَفَرَ",
+            "latin": "GHOFARO",
+            "tts": "غَفَرَ",
+            "audio": "/api/audio/2/25/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "نَهَارَ",
+            "latin": "NAHAARO",
+            "tts": "نَهَارَ",
+            "audio": "/api/audio/2/25/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "مَعَاشَا",
+            "latin": "MA'AASYAA",
+            "tts": "مَعَاشَا",
+            "audio": "/api/audio/2/25/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "لَمَطَ",
+            "latin": "LAMATHO",
+            "tts": "لَمَطَ",
+            "audio": "/api/audio/2/25/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "حَكَمَا",
+            "latin": "HAKAMAA",
+            "tts": "حَكَمَا",
+            "audio": "/api/audio/2/25/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "رَصَادَ",
+            "latin": "ROSHOADA",
+            "tts": "رَصَادَ",
+            "audio": "/api/audio/2/25/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "لَبَثَ",
+            "latin": "LABATSA",
+            "tts": "لَبَثَ",
+            "audio": "/api/audio/2/25/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "أَصَابَ",
+            "latin": "'ASHOABA",
+            "tts": "أَصَابَ",
+            "audio": "/api/audio/2/25/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "غَسَاقَا",
+            "latin": "GHOSAAQOA",
+            "tts": "غَسَاقَا",
+            "audio": "/api/audio/2/25/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "نَظَرَ",
+            "latin": "NAZHORO",
+            "tts": "نَظَرَ",
+            "audio": "/api/audio/2/25/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "خَطَايَ",
+            "latin": "KHOTHOAYA",
+            "tts": "خَطَايَ",
+            "audio": "/api/audio/2/25/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "مَابَا",
+            "latin": "MAABAA",
+            "tts": "مَابَا",
+            "audio": "/api/audio/2/25/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "لَمَزَ",
+            "latin": "LAMAZA",
+            "tts": "لَمَزَ",
+            "audio": "/api/audio/2/25/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "أَتَاكَ",
+            "latin": "'ATAAKA",
+            "tts": "أَتَاكَ",
+            "audio": "/api/audio/2/25/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "شَرَابَا",
+            "latin": "SYAROABAA",
+            "tts": "شَرَابَا",
+            "audio": "/api/audio/2/25/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "مَلَاكَ",
+            "latin": "MALAAKA",
+            "tts": "مَلَاكَ",
+            "audio": "/api/audio/2/25/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "قَبَاضَ",
+            "latin": "QOBAADHO",
+            "tts": "قَبَاضَ",
+            "audio": "/api/audio/2/25/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "هَدَنَا",
+            "latin": "HADANAA",
+            "tts": "هَدَنَا",
+            "audio": "/api/audio/2/25/b7-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "قَدَرَ",
+            "latin": "QODARO",
+            "tts": "قَدَرَ",
+            "audio": "/api/audio/2/25/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "وَمَالَ",
+            "latin": "WAMAALA",
+            "tts": "وَمَالَ",
+            "audio": "/api/audio/2/25/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "عَذَابَا",
+            "latin": "'ADZAABAA",
+            "tts": "عَذَابَا",
+            "audio": "/api/audio/2/25/b8-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-26",
+      "jilid": 2,
+      "halaman": 26,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 26",
+      "instruksi": {
+        "teks_arab": "يَدْهَا",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "يَدْهَا",
+        "audio_url": "/api/audio/2/26/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "يَدْهَا",
+            "latin": "YADHAA",
+            "tts": "يَدْهَا",
+            "audio": "/api/audio/2/26/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "شَهَادَتَا",
+            "latin": "SYAHAADATAA",
+            "tts": "شَهَادَتَا",
+            "audio": "/api/audio/2/26/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "فَتَعَالَى",
+            "latin": "FATA'AALAA",
+            "tts": "فَتَعَالَى",
+            "audio": "/api/audio/2/26/b1-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "لَمَاطَا",
+            "latin": "LAMAATHOA",
+            "tts": "لَمَاطَا",
+            "audio": "/api/audio/2/26/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "لَفَارِغًا",
+            "latin": "LAFAARAGHAN",
+            "tts": "لَفَارِغًا",
+            "audio": "/api/audio/2/26/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "وَمَتَاعًا",
+            "latin": "WAMATAA'AN",
+            "tts": "وَمَتَاعًا",
+            "audio": "/api/audio/2/26/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "اَثَاتَا",
+            "latin": "ATHAATAA",
+            "tts": "اَثَاتَا",
+            "audio": "/api/audio/2/26/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "لَاذِنَ",
+            "latin": "LAADZINA",
+            "tts": "لَاذِنَ",
+            "audio": "/api/audio/2/26/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "فَمَقَامًا",
+            "latin": "FAMAQOAMAN",
+            "tts": "فَمَقَامًا",
+            "audio": "/api/audio/2/26/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "لَكَانَا",
+            "latin": "LAKAANAA",
+            "tts": "لَكَانَا",
+            "audio": "/api/audio/2/26/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "حَيَاتَهَا",
+            "latin": "HAYAATAHAA",
+            "tts": "حَيَاتَهَا",
+            "audio": "/api/audio/2/26/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "لَاعَازًا",
+            "latin": "LAA'AAZAN",
+            "tts": "لَاعَازًا",
+            "audio": "/api/audio/2/26/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "لَمَاقَا",
+            "latin": "LAMAAQOA",
+            "tts": "لَمَاقَا",
+            "audio": "/api/audio/2/26/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "وَاشَرَا",
+            "latin": "WAASYAROA",
+            "tts": "وَاشَرَا",
+            "audio": "/api/audio/2/26/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "فَصَوَابَا",
+            "latin": "FASHOWAABAA",
+            "tts": "فَصَوَابَا",
+            "audio": "/api/audio/2/26/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "فَنَادَى",
+            "latin": "FANAADAA",
+            "tts": "فَنَادَى",
+            "audio": "/api/audio/2/26/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "طَهَارَهَا",
+            "latin": "THOHAAROHAA",
+            "tts": "طَهَارَهَا",
+            "audio": "/api/audio/2/26/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "وَكَظَامَا",
+            "latin": "WAKAZHOAMAA",
+            "tts": "وَكَظَامَا",
+            "audio": "/api/audio/2/26/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "وَكَانَا",
+            "latin": "WAKAANAA",
+            "tts": "وَكَانَا",
+            "audio": "/api/audio/2/26/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "زَكَتَهَا",
+            "latin": "ZAKATAHAA",
+            "tts": "زَكَتَهَا",
+            "audio": "/api/audio/2/26/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "لَيَدْهَا",
+            "latin": "LAYADHAA",
+            "tts": "لَيَدْهَا",
+            "audio": "/api/audio/2/26/b7-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "لَخَافَا",
+            "latin": "LAKHOAFAA",
+            "tts": "لَخَافَا",
+            "audio": "/api/audio/2/26/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "لَأَشَرَ",
+            "latin": "LA'ASYARO",
+            "tts": "لَأَشَرَ",
+            "audio": "/api/audio/2/26/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "لَضَلَلَا",
+            "latin": "LADHOLALAA",
+            "tts": "لَضَلَلَا",
+            "audio": "/api/audio/2/26/b8-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-27",
+      "jilid": 2,
+      "halaman": 27,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 27",
+      "instruksi": {
+        "teks_arab": "لَامَعَكَ",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "لَامَعَكَ",
+        "audio_url": "/api/audio/2/27/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "لَامَعَكَ",
+            "latin": "LAAMA'AKA",
+            "tts": "لَامَعَكَ",
+            "audio": "/api/audio/2/27/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "عَجَبَا",
+            "latin": "'AJABAA",
+            "tts": "عَجَبَا",
+            "audio": "/api/audio/2/27/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "وَصَعَدَا",
+            "latin": "WASHO'ADAA",
+            "tts": "وَصَعَدَا",
+            "audio": "/api/audio/2/27/b1-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "لَاصَبَرَ",
+            "latin": "LAASHOBARO",
+            "tts": "لَاصَبَرَ",
+            "audio": "/api/audio/2/27/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "شَطَطَا",
+            "latin": "SYATHOTHAA",
+            "tts": "شَطَطَا",
+            "audio": "/api/audio/2/27/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "لَغَسَلَا",
+            "latin": "LAGHOSALAA",
+            "tts": "لَغَسَلَا",
+            "audio": "/api/audio/2/27/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "مَافَضَلَا",
+            "latin": "MAAFADHOLAA",
+            "tts": "مَافَضَلَا",
+            "audio": "/api/audio/2/27/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "حَرَسَا",
+            "latin": "HAROSAA",
+            "tts": "حَرَسَا",
+            "audio": "/api/audio/2/27/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "فَغَدَقَا",
+            "latin": "FAGHODAQOA",
+            "tts": "فَغَدَقَا",
+            "audio": "/api/audio/2/27/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "مَاحَسَنَ",
+            "latin": "MAAHASANA",
+            "tts": "مَاحَسَنَ",
+            "audio": "/api/audio/2/27/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "قَعَدَا",
+            "latin": "QO'ADAA",
+            "tts": "قَعَدَا",
+            "audio": "/api/audio/2/27/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "وَامَدَا",
+            "latin": "WAAMADAA",
+            "tts": "وَامَدَا",
+            "audio": "/api/audio/2/27/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "لَازَهَقَ",
+            "latin": "LAAZAHAQO",
+            "tts": "لَازَهَقَ",
+            "audio": "/api/audio/2/27/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "رَصَدَا",
+            "latin": "ROSHODAA",
+            "tts": "رَصَدَا",
+            "audio": "/api/audio/2/27/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "فَهَرَبَا",
+            "latin": "FAHAROBAA",
+            "tts": "فَهَرَبَا",
+            "audio": "/api/audio/2/27/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "مَاعَظَمَ",
+            "latin": "MAA'AZHOMA",
+            "tts": "مَاعَظَمَ",
+            "audio": "/api/audio/2/27/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "شَهَدَا",
+            "latin": "SYAHADAA",
+            "tts": "شَهَدَا",
+            "audio": "/api/audio/2/27/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "وَثَقَلَا",
+            "latin": "WATSAQOLAA",
+            "tts": "وَثَقَلَا",
+            "audio": "/api/audio/2/27/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "لَامَرَضَ",
+            "latin": "LAAMARODHO",
+            "tts": "لَامَرَضَ",
+            "audio": "/api/audio/2/27/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "رَهَقَا",
+            "latin": "ROHAQOA",
+            "tts": "رَهَقَا",
+            "audio": "/api/audio/2/27/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "فَهَجَرَ",
+            "latin": "FAHAJARO",
+            "tts": "فَهَجَرَ",
+            "audio": "/api/audio/2/27/b7-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "مَاغَدَقَ",
+            "latin": "MAAGHODAQO",
+            "tts": "مَاغَدَقَ",
+            "audio": "/api/audio/2/27/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "خَطَبَا",
+            "latin": "KHOTHOBAA",
+            "tts": "خَطَبَا",
+            "audio": "/api/audio/2/27/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "فَسَجَدَ",
+            "latin": "FASAJADA",
+            "tts": "فَسَجَدَ",
+            "audio": "/api/audio/2/27/b8-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-28",
+      "jilid": 2,
+      "halaman": 28,
+      "judul_materi": "Latihan Terpadu Jilid 2 Halaman 28",
+      "instruksi": {
+        "teks_arab": "لَاذَبَ",
+        "latin": "",
+        "catatan_guru": "Huruf Sambung & Bacaan Mad Thabi'i (Alif)",
+        "tts": "لَاذَبَ",
+        "audio_url": "/api/audio/2/28/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "لَاذَبَ",
+            "latin": "LAADZABA",
+            "tts": "لَاذَبَ",
+            "audio": "/api/audio/2/28/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "وَلَمَ",
+            "latin": "WALAMA",
+            "tts": "وَلَمَ",
+            "audio": "/api/audio/2/28/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "وَسَقَهَا",
+            "latin": "WASAQOHAA",
+            "tts": "وَسَقَهَا",
+            "audio": "/api/audio/2/28/b1-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "وَنَاظَرَ",
+            "latin": "WANAADZHORO",
+            "tts": "وَنَاظَرَ",
+            "audio": "/api/audio/2/28/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "فَحَدَثَ",
+            "latin": "FAHADATSA",
+            "tts": "فَحَدَثَ",
+            "audio": "/api/audio/2/28/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "لَشَرَابًا",
+            "latin": "LASYAROABAN",
+            "tts": "لَشَرَابًا",
+            "audio": "/api/audio/2/28/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "بَنَانَكَ",
+            "latin": "BANAANAKA",
+            "tts": "بَنَانَكَ",
+            "audio": "/api/audio/2/28/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "لَفَسَقَ",
+            "latin": "LAFASAQO",
+            "tts": "لَفَسَقَ",
+            "audio": "/api/audio/2/28/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "وَضَلَلَا",
+            "latin": "WADHOLALAA",
+            "tts": "وَضَلَلَا",
+            "audio": "/api/audio/2/28/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَحَافَظَ",
+            "latin": "WAHAAFAZHO",
+            "tts": "وَحَافَظَ",
+            "audio": "/api/audio/2/28/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "فَحَضَرَ",
+            "latin": "FAHADHORO",
+            "tts": "فَحَضَرَ",
+            "audio": "/api/audio/2/28/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "فَخَسَارًا",
+            "latin": "FAKHOSAARAN",
+            "tts": "فَخَسَارًا",
+            "audio": "/api/audio/2/28/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "لَذَكَرَ",
+            "latin": "LADZAKARO",
+            "tts": "لَذَكَرَ",
+            "audio": "/api/audio/2/28/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "لَمَعَكَ",
+            "latin": "LAMA'AKA",
+            "tts": "لَمَعَكَ",
+            "audio": "/api/audio/2/28/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "وَنَصَارًا",
+            "latin": "WANASHOARAN",
+            "tts": "وَنَصَارًا",
+            "audio": "/api/audio/2/28/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "وَاخَرَ",
+            "latin": "WAAKHORO",
+            "tts": "وَاخَرَ",
+            "audio": "/api/audio/2/28/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "فَغَفَرَ",
+            "latin": "FAGHOFARO",
+            "tts": "فَغَفَرَ",
+            "audio": "/api/audio/2/28/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "فَلَزَادَ",
+            "latin": "FALAZAADA",
+            "tts": "فَلَزَادَ",
+            "audio": "/api/audio/2/28/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "اَمَامَكَ",
+            "latin": "AMAAMAKA",
+            "tts": "اَمَامَكَ",
+            "audio": "/api/audio/2/28/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "وَنَبَذَ",
+            "latin": "WANABADZA",
+            "tts": "وَنَبَذَ",
+            "audio": "/api/audio/2/28/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "لَخَطَايَا",
+            "latin": "LAKHOTHOAYAA",
+            "tts": "لَخَطَايَا",
+            "audio": "/api/audio/2/28/b7-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "تَدَرَكَا",
+            "latin": "TADAROKAA",
+            "tts": "تَدَرَكَا",
+            "audio": "/api/audio/2/28/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "يَظَهَرَ",
+            "latin": "YAZHOHARO",
+            "tts": "يَظَهَرَ",
+            "audio": "/api/audio/2/28/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "لَازَاغَا",
+            "latin": "LAAZAAGHAA",
+            "tts": "لَازَاغَا",
+            "audio": "/api/audio/2/28/b8-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-29",
+      "jilid": 2,
+      "halaman": 29,
+      "judul_materi": "JELAS BEDAKAN Bunyi Huruf dan Panjang Pendeknya",
+      "instruksi": {
+        "teks_arab": "ثَاشَ",
+        "latin": "",
+        "catatan_guru": "JELAS BEDAKAN Bunyi Huruf dan Panjang Pendeknya",
+        "tts": "ثَاشَ",
+        "audio_url": "/api/audio/2/29/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "ثَاشَ",
+            "latin": "TSAASYA",
+            "tts": "ثَاشَ",
+            "audio": "/api/audio/2/29/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "سَاشَ",
+            "latin": "SAASYA",
+            "tts": "سَاشَ",
+            "audio": "/api/audio/2/29/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "سَاتَ",
+            "latin": "SAATA",
+            "tts": "سَاتَ",
+            "audio": "/api/audio/2/29/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "صَاتَ",
+            "latin": "SHOATA",
+            "tts": "صَاتَ",
+            "audio": "/api/audio/2/29/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "شَأَ",
+            "latin": "SYA'A",
+            "tts": "شَأَ",
+            "audio": "/api/audio/2/29/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "أَهَ",
+            "latin": "'AHA",
+            "tts": "أَهَ",
+            "audio": "/api/audio/2/29/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "أَعَ",
+            "latin": "'A'A",
+            "tts": "أَعَ",
+            "audio": "/api/audio/2/29/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "حَاهَ",
+            "latin": "HAAHA",
+            "tts": "حَاهَ",
+            "audio": "/api/audio/2/29/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "قَاخَ",
+            "latin": "QOAKHO",
+            "tts": "قَاخَ",
+            "audio": "/api/audio/2/29/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "خَاغَ",
+            "latin": "KHOAGHO",
+            "tts": "خَاغَ",
+            "audio": "/api/audio/2/29/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "كَاقَ",
+            "latin": "KAAQO",
+            "tts": "كَاقَ",
+            "audio": "/api/audio/2/29/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "تَاطَ",
+            "latin": "TAATHO",
+            "tts": "تَاطَ",
+            "audio": "/api/audio/2/29/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "يَازَ",
+            "latin": "YAAZA",
+            "tts": "يَازَ",
+            "audio": "/api/audio/2/29/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "زَاجَ",
+            "latin": "ZAAJA",
+            "tts": "زَاجَ",
+            "audio": "/api/audio/2/29/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "زَاذَ",
+            "latin": "ZAADZA",
+            "tts": "زَاذَ",
+            "audio": "/api/audio/2/29/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "ذَاظَ",
+            "latin": "DZAAZHO",
+            "tts": "ذَاظَ",
+            "audio": "/api/audio/2/29/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "ظَاضَ",
+            "latin": "ZHOADHO",
+            "tts": "ظَاضَ",
+            "audio": "/api/audio/2/29/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "ضَاظَ",
+            "latin": "DHOAZHO",
+            "tts": "ضَاظَ",
+            "audio": "/api/audio/2/29/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "ظَضَ",
+            "latin": "ZHODHO",
+            "tts": "ظَضَ",
+            "audio": "/api/audio/2/29/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "ظَاضَ",
+            "latin": "ZHOADHO",
+            "tts": "ظَاضَ",
+            "audio": "/api/audio/2/29/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "اَ",
+            "latin": "A",
+            "tts": "اَ",
+            "audio": "/api/audio/2/29/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "عَا",
+            "latin": "'AA",
+            "tts": "عَا",
+            "audio": "/api/audio/2/29/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "هَا",
+            "latin": "HAA",
+            "tts": "هَا",
+            "audio": "/api/audio/2/29/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "حَا",
+            "latin": "HAA",
+            "tts": "حَا",
+            "audio": "/api/audio/2/29/b6-k4.mp3"
+          },
+          {
+            "id": "b6-k5",
+            "ar": "خَا",
+            "latin": "KHOA",
+            "tts": "خَا",
+            "audio": "/api/audio/2/29/b6-k5.mp3"
+          },
+          {
+            "id": "b6-k6",
+            "ar": "قَا",
+            "latin": "QOA",
+            "tts": "قَا",
+            "audio": "/api/audio/2/29/b6-k6.mp3"
+          },
+          {
+            "id": "b6-k7",
+            "ar": "غَا",
+            "latin": "GHOA",
+            "tts": "غَا",
+            "audio": "/api/audio/2/29/b6-k7.mp3"
+          },
+          {
+            "id": "b6-k8",
+            "ar": "بَغَى",
+            "latin": "BAGHOA",
+            "tts": "بَغَى",
+            "audio": "/api/audio/2/29/b6-k8.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "بَهَسَ",
+            "latin": "BAHASA",
+            "tts": "بَهَسَ",
+            "audio": "/api/audio/2/29/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "سَمَ",
+            "latin": "SAMA",
+            "tts": "سَمَ",
+            "audio": "/api/audio/2/29/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "سَجَ",
+            "latin": "SAJA",
+            "tts": "سَجَ",
+            "audio": "/api/audio/2/29/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "مَكَ",
+            "latin": "MAKA",
+            "tts": "مَكَ",
+            "audio": "/api/audio/2/29/b7-k4.mp3"
+          },
+          {
+            "id": "b7-k5",
+            "ar": "صَبَارَا",
+            "latin": "SHOBAAROA",
+            "tts": "صَبَارَا",
+            "audio": "/api/audio/2/29/b7-k5.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    },
+    {
+      "id": "iqra-2-hal-30",
+      "jilid": 2,
+      "halaman": 30,
+      "judul_materi": "Evaluasi Belajar Tahap Akhir (EBTA) Jilid 2",
+      "instruksi": {
+        "teks_arab": "ثَابَتَ",
+        "latin": "EBTA",
+        "catatan_guru": "Bila bacaan telah benar makhrajnya (walau pelan) dan betul semua PANJANG - PENDEKNYA boleh naik ke jilid berikutnya ............",
+        "tts": "ثَابَتَ",
+        "audio_url": "/api/audio/2/30/intro.mp3"
+      },
+      "layout_kolom": 4,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "ثَابَتَ",
+            "latin": "TSAABATA",
+            "tts": "ثَابَتَ",
+            "audio": "/api/audio/2/30/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "أَذَانَ",
+            "latin": "'ADZAANA",
+            "tts": "أَذَانَ",
+            "audio": "/api/audio/2/30/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "صَافَحَا",
+            "latin": "SHOFAHAA",
+            "tts": "صَافَحَا",
+            "audio": "/api/audio/2/30/b1-k3.mp3"
+          },
+          {
+            "id": "b1-k4",
+            "ar": "خَطَايَايَ",
+            "latin": "KHOTHOAYAAYA",
+            "tts": "خَطَايَايَ",
+            "audio": "/api/audio/2/30/b1-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "تَوَابَ",
+            "latin": "TAWAABA",
+            "tts": "تَوَابَ",
+            "audio": "/api/audio/2/30/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "هَمَزَ",
+            "latin": "HAMAZA",
+            "tts": "هَمَزَ",
+            "audio": "/api/audio/2/30/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "خَافَتَا",
+            "latin": "KHOAFATAA",
+            "tts": "خَافَتَا",
+            "audio": "/api/audio/2/30/b2-k3.mp3"
+          },
+          {
+            "id": "b2-k4",
+            "ar": "لَضَلَلَا",
+            "latin": "LADHOLALAA",
+            "tts": "لَضَلَلَا",
+            "audio": "/api/audio/2/30/b2-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "لَعَسَنَ",
+            "latin": "LA'ASANA",
+            "tts": "لَعَسَنَ",
+            "audio": "/api/audio/2/30/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "أَلَافَ",
+            "latin": "'ALAAFA",
+            "tts": "أَلَافَ",
+            "audio": "/api/audio/2/30/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "حَكَمَا",
+            "latin": "HAKAMAA",
+            "tts": "حَكَمَا",
+            "audio": "/api/audio/2/30/b3-k3.mp3"
+          },
+          {
+            "id": "b3-k4",
+            "ar": "لَجَمَاعَ",
+            "latin": "LAJAMAA'A",
+            "tts": "لَجَمَاعَ",
+            "audio": "/api/audio/2/30/b3-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "غَلَظَ",
+            "latin": "GHOLAZHO",
+            "tts": "غَلَظَ",
+            "audio": "/api/audio/2/30/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "فَتَقَى",
+            "latin": "FATAQOA",
+            "tts": "فَتَقَى",
+            "audio": "/api/audio/2/30/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "نَذَارَا",
+            "latin": "NADZAAROA",
+            "tts": "نَذَارَا",
+            "audio": "/api/audio/2/30/b4-k3.mp3"
+          },
+          {
+            "id": "b4-k4",
+            "ar": "قَالَ بَلَى",
+            "latin": "QOALA BALAA",
+            "tts": "قَالَ بَلَى",
+            "audio": "/api/audio/2/30/b4-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "فَطَغَى",
+            "latin": "FATHOGHOA",
+            "tts": "فَطَغَى",
+            "audio": "/api/audio/2/30/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "يَتَمَى",
+            "latin": "YATAMAA",
+            "tts": "يَتَمَى",
+            "audio": "/api/audio/2/30/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "لَمَكَا",
+            "latin": "LAMAKAA",
+            "tts": "لَمَكَا",
+            "audio": "/api/audio/2/30/b5-k3.mp3"
+          },
+          {
+            "id": "b5-k4",
+            "ar": "لَاطَاعَ",
+            "latin": "LAATHOA'A",
+            "tts": "لَاطَاعَ",
+            "audio": "/api/audio/2/30/b5-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "شَهَادَ",
+            "latin": "SYAHADAA",
+            "tts": "شَهَادَ",
+            "audio": "/api/audio/2/30/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "فَقَضَى",
+            "latin": "FAQODHOA",
+            "tts": "فَقَضَى",
+            "audio": "/api/audio/2/30/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "حَوَايَا",
+            "latin": "HAWAAYAA",
+            "tts": "حَوَايَا",
+            "audio": "/api/audio/2/30/b6-k3.mp3"
+          },
+          {
+            "id": "b6-k4",
+            "ar": "بَنَانَكَ",
+            "latin": "BANANAAKA",
+            "tts": "بَنَانَكَ",
+            "audio": "/api/audio/2/30/b6-k4.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "مَلَأَ",
+            "latin": "MALA'A",
+            "tts": "مَلَأَ",
+            "audio": "/api/audio/2/30/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "عَجَلَا",
+            "latin": "'AJALAA",
+            "tts": "عَجَلَا",
+            "audio": "/api/audio/2/30/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "آلَلَ",
+            "latin": "AALALA",
+            "tts": "آلَلَ",
+            "audio": "/api/audio/2/30/b7-k3.mp3"
+          },
+          {
+            "id": "b7-k4",
+            "ar": "وَلَمَا",
+            "latin": "WALAMAA",
+            "tts": "وَلَمَا",
+            "audio": "/api/audio/2/30/b7-k4.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Perhatikan dengan cermat perbedaan bacaan pendek dan panjang (Mad). Jangan tergesa-gesa, utamakan ketepatan huruf sambung."
+    }
+  ]
+}

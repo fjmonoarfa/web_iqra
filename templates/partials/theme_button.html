@@ -1,0 +1,8 @@
+<button type="button"
+        id="btn-theme-toggle"
+        class="icon-btn"
+        title="Ganti Tema Kertas / Mode Gelap"
+        hx-post="/hx/toggle-theme"
+        hx-swap="outerHTML">
+  {% if settings.theme == 'dark' %}☀{% else %}☾{% endif %}
+</button>

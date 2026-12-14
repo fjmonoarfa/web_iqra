@@ -1,0 +1,4850 @@
+{
+  "meta": {
+    "jilid": 1,
+    "judul": "Iqra 1",
+    "subjudul": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+    "warna": "#C0392B",
+    "warna_soft": "#FDEDEC",
+    "deskripsi": "Pengenalan huruf hijaiyah tunggal berharakat Fathah (A - Ba - Ta sampai Ya) secara langsung tanpa dieja.",
+    "total_halaman": 32,
+    "default_catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+  },
+  "halaman": [
+    {
+      "id": "iqra-1-hal-01",
+      "jilid": 1,
+      "halaman": 1,
+      "judul_materi": "Materi A BA (اَ بَ)",
+      "instruksi": {
+        "teks_arab": "اَ بَ",
+        "latin": "A BA",
+        "catatan_guru": "Bacaan langsung: A — Ba — dst. Bacalah dengan suara pendek dan tegas. Tidak perlu diurai/dieja.",
+        "tts": "اَ بَ",
+        "audio_url": "/api/audio/1/1/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "أَ = أَ",
+            "latin": "A = A",
+            "tts": "أَ ، أَ",
+            "audio": "/api/audio/1/1/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "أَ بَ",
+            "latin": "A BA",
+            "tts": "أَ بَ",
+            "audio": "/api/audio/1/1/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "بَ اَ بَ",
+            "latin": "BA A BA",
+            "tts": "بَ اَ بَ",
+            "audio": "/api/audio/1/1/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "اَ بَ اَ",
+            "latin": "A BA A",
+            "tts": "اَ بَ اَ",
+            "audio": "/api/audio/1/1/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "بَ اَ اَ",
+            "latin": "BA A A",
+            "tts": "بَ اَ اَ",
+            "audio": "/api/audio/1/1/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "اَ اَ بَ",
+            "latin": "A A BA",
+            "tts": "اَ اَ بَ",
+            "audio": "/api/audio/1/1/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "بَ بَ اَ",
+            "latin": "BA BA A",
+            "tts": "بَ بَ اَ",
+            "audio": "/api/audio/1/1/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "اَ بَ بَ",
+            "latin": "A BA BA",
+            "tts": "اَ بَ بَ",
+            "audio": "/api/audio/1/1/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "بَ اَ بَ",
+            "latin": "BA A BA",
+            "tts": "بَ اَ بَ",
+            "audio": "/api/audio/1/1/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "اَ بَ اَ",
+            "latin": "A BA A",
+            "tts": "اَ بَ اَ",
+            "audio": "/api/audio/1/1/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "اَ اَ اَ",
+            "latin": "A A A",
+            "tts": "اَ اَ اَ",
+            "audio": "/api/audio/1/1/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "بَ بَ بَ",
+            "latin": "BA BA BA",
+            "tts": "بَ بَ بَ",
+            "audio": "/api/audio/1/1/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "اَ بَ",
+            "latin": "A BA",
+            "tts": "اَ بَ",
+            "audio": "/api/audio/1/1/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "اَ بَ",
+            "latin": "A BA",
+            "tts": "اَ بَ",
+            "audio": "/api/audio/1/1/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-02",
+      "jilid": 1,
+      "halaman": 2,
+      "judul_materi": "Materi BA TA (بَ تَ)",
+      "instruksi": {
+        "teks_arab": "بَ تَ",
+        "latin": "BA TA",
+        "catatan_guru": "BACAAN LANGSUNG A - BA - TA Dst. DENGAN SUARA PENDEK-PENDEK",
+        "tts": "بَ تَ",
+        "audio_url": "/api/audio/1/2/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "بَ تَ",
+            "latin": "BA TA",
+            "tts": "بَ تَ",
+            "audio": "/api/audio/1/2/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "اَ تَ بَ",
+            "latin": "A TA BA",
+            "tts": "اَ تَ بَ",
+            "audio": "/api/audio/1/2/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "تَ بَ اَ",
+            "latin": "TA BA A",
+            "tts": "تَ بَ اَ",
+            "audio": "/api/audio/1/2/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "تَ اَ بَ",
+            "latin": "TA A BA",
+            "tts": "تَ اَ بَ",
+            "audio": "/api/audio/1/2/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "اَ بَ تَ",
+            "latin": "A BA TA",
+            "tts": "اَ بَ تَ",
+            "audio": "/api/audio/1/2/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "بَ تَ اَ",
+            "latin": "BA TA A",
+            "tts": "بَ تَ اَ",
+            "audio": "/api/audio/1/2/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "اَ تَ بَ",
+            "latin": "A TA BA",
+            "tts": "اَ تَ بَ",
+            "audio": "/api/audio/1/2/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "تَ اَ تَ",
+            "latin": "TA A TA",
+            "tts": "تَ اَ تَ",
+            "audio": "/api/audio/1/2/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "بَ اَ تَ",
+            "latin": "BA A TA",
+            "tts": "بَ اَ تَ",
+            "audio": "/api/audio/1/2/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "اَ تَ بَ",
+            "latin": "A TA BA",
+            "tts": "اَ تَ بَ",
+            "audio": "/api/audio/1/2/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "تَ تَ اَ",
+            "latin": "TA TA A",
+            "tts": "تَ تَ اَ",
+            "audio": "/api/audio/1/2/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "اَ بَ تَ",
+            "latin": "A BA TA",
+            "tts": "اَ بَ تَ",
+            "audio": "/api/audio/1/2/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "اَ بَ تَ",
+            "latin": "A BA TA",
+            "tts": "اَ بَ تَ",
+            "audio": "/api/audio/1/2/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-03",
+      "jilid": 1,
+      "halaman": 3,
+      "judul_materi": "Materi BA TA TSA (بَ تَ ثَ)",
+      "instruksi": {
+        "teks_arab": "بَ تَ ثَ",
+        "latin": "BA TA TSA",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "بَ تَ ثَ",
+        "audio_url": "/api/audio/1/3/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "بَ تَ ثَ",
+            "latin": "BA TA TSA",
+            "tts": "بَ تَ ثَ",
+            "audio": "/api/audio/1/3/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "بَ تَ بَ",
+            "latin": "BA TA BA",
+            "tts": "بَ تَ بَ",
+            "audio": "/api/audio/1/3/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "بَ اَ ثَ",
+            "latin": "BA A TSA",
+            "tts": "بَ اَ ثَ",
+            "audio": "/api/audio/1/3/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "اَ تَ بَ",
+            "latin": "A TA BA",
+            "tts": "اَ تَ بَ",
+            "audio": "/api/audio/1/3/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "ثَ بَ ثَ",
+            "latin": "TSA BA TSA",
+            "tts": "ثَ بَ ثَ",
+            "audio": "/api/audio/1/3/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "تَ بَ تَ",
+            "latin": "TA BA TA",
+            "tts": "تَ بَ تَ",
+            "audio": "/api/audio/1/3/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "اَ ثَ ثَ",
+            "latin": "A TSA TSA",
+            "tts": "اَ ثَ ثَ",
+            "audio": "/api/audio/1/3/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "اَ تَ تَ",
+            "latin": "A TA TA",
+            "tts": "اَ تَ تَ",
+            "audio": "/api/audio/1/3/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "بَ ثَ ثَ",
+            "latin": "BA TSA TSA",
+            "tts": "بَ ثَ ثَ",
+            "audio": "/api/audio/1/3/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "ثَ بَ تَ",
+            "latin": "TSA BA TA",
+            "tts": "ثَ بَ تَ",
+            "audio": "/api/audio/1/3/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "بَ تَ ثَ",
+            "latin": "BA TA TSA",
+            "tts": "بَ تَ ثَ",
+            "audio": "/api/audio/1/3/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "اَ بَ تَ ثَ",
+            "latin": "A BA TA TSA",
+            "tts": "اَ بَ تَ ثَ",
+            "audio": "/api/audio/1/3/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "اَ بَ تَ ثَ",
+            "latin": "A BA TA TSA",
+            "tts": "اَ بَ تَ ثَ",
+            "audio": "/api/audio/1/3/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-04",
+      "jilid": 1,
+      "halaman": 4,
+      "judul_materi": "Materi JA (جَ)",
+      "instruksi": {
+        "teks_arab": "جَ",
+        "latin": "JA",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "جَ",
+        "audio_url": "/api/audio/1/4/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "جَ",
+            "latin": "JA",
+            "tts": "جَ",
+            "audio": "/api/audio/1/4/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "جَ تَ اَ",
+            "latin": "JA TA A",
+            "tts": "جَ تَ اَ",
+            "audio": "/api/audio/1/4/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "ثَ بَ جَ",
+            "latin": "TSA BA JA",
+            "tts": "ثَ بَ جَ",
+            "audio": "/api/audio/1/4/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "ثَ جَ بَ",
+            "latin": "TSA JA BA",
+            "tts": "ثَ جَ بَ",
+            "audio": "/api/audio/1/4/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "ثَ اَ جَ",
+            "latin": "TSA A JA",
+            "tts": "ثَ اَ جَ",
+            "audio": "/api/audio/1/4/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "بَ اَ جَ",
+            "latin": "BA A JA",
+            "tts": "بَ اَ جَ",
+            "audio": "/api/audio/1/4/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "جَ اَ ثَ",
+            "latin": "JA A TSA",
+            "tts": "جَ اَ ثَ",
+            "audio": "/api/audio/1/4/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "جَ اَ تَ",
+            "latin": "JA A TA",
+            "tts": "جَ اَ تَ",
+            "audio": "/api/audio/1/4/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "جَ جَ ثَ",
+            "latin": "JA JA TSA",
+            "tts": "جَ جَ ثَ",
+            "audio": "/api/audio/1/4/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "جَ اَ جَ",
+            "latin": "JA A JA",
+            "tts": "جَ اَ جَ",
+            "audio": "/api/audio/1/4/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "جَ ثَ ثَ",
+            "latin": "JA TSA TSA",
+            "tts": "جَ ثَ ثَ",
+            "audio": "/api/audio/1/4/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "اَ بَ تَ ثَ جَ",
+            "latin": "A BA TA TSA JA",
+            "tts": "اَ بَ تَ ثَ جَ",
+            "audio": "/api/audio/1/4/b7-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-05",
+      "jilid": 1,
+      "halaman": 5,
+      "judul_materi": "Materi JA HA (جَ حَ)",
+      "instruksi": {
+        "teks_arab": "جَ حَ",
+        "latin": "JA HA",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "جَ حَ",
+        "audio_url": "/api/audio/1/5/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "جَ حَ",
+            "latin": "JA HA",
+            "tts": "جَ حَ",
+            "audio": "/api/audio/1/5/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "حَ اَ جَ",
+            "latin": "HA A JA",
+            "tts": "حَ اَ جَ",
+            "audio": "/api/audio/1/5/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "جَ حَ ثَ",
+            "latin": "JA HA TSA",
+            "tts": "جَ حَ ثَ",
+            "audio": "/api/audio/1/5/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "تَ جَ حَ",
+            "latin": "TA JA HA",
+            "tts": "تَ جَ حَ",
+            "audio": "/api/audio/1/5/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "بَ حَ ثَ",
+            "latin": "BA HA TSA",
+            "tts": "بَ حَ ثَ",
+            "audio": "/api/audio/1/5/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "تَ حَ جَ",
+            "latin": "TA HA JA",
+            "tts": "تَ حَ جَ",
+            "audio": "/api/audio/1/5/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "اَ حَ بَ",
+            "latin": "A HA BA",
+            "tts": "اَ حَ بَ",
+            "audio": "/api/audio/1/5/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "ثَ اَ جَ",
+            "latin": "TSA A JA",
+            "tts": "ثَ اَ جَ",
+            "audio": "/api/audio/1/5/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "حَ بَ ثَ",
+            "latin": "HA BA TSA",
+            "tts": "حَ بَ ثَ",
+            "audio": "/api/audio/1/5/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "اَ جَ جَ",
+            "latin": "A JA JA",
+            "tts": "اَ جَ جَ",
+            "audio": "/api/audio/1/5/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "اَ حَ حَ",
+            "latin": "A HA HA",
+            "tts": "اَ حَ حَ",
+            "audio": "/api/audio/1/5/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "اَ بَ تَ ثَ جَ حَ",
+            "latin": "A BA TA TSA JA HA",
+            "tts": "اَ بَ تَ ثَ جَ حَ",
+            "audio": "/api/audio/1/5/b7-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-06",
+      "jilid": 1,
+      "halaman": 6,
+      "judul_materi": "Materi JA HA KHO (جَ حَ خَ)",
+      "instruksi": {
+        "teks_arab": "جَ حَ خَ",
+        "latin": "JA HA KHO",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "جَ حَ خَ",
+        "audio_url": "/api/audio/1/6/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "جَ حَ خَ",
+            "latin": "JA HA KHO",
+            "tts": "جَ حَ خَ",
+            "audio": "/api/audio/1/6/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "خَ اَ حَ",
+            "latin": "KHO A HA",
+            "tts": "خَ اَ حَ",
+            "audio": "/api/audio/1/6/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "خَ اَ جَ",
+            "latin": "KHO A JA",
+            "tts": "خَ اَ جَ",
+            "audio": "/api/audio/1/6/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "خَ اَ ثَ",
+            "latin": "KHO A TSA",
+            "tts": "خَ اَ ثَ",
+            "audio": "/api/audio/1/6/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "خَ تَ جَ",
+            "latin": "KHO TA JA",
+            "tts": "خَ تَ جَ",
+            "audio": "/api/audio/1/6/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "جَ اَ حَ",
+            "latin": "JA A HA",
+            "tts": "جَ اَ حَ",
+            "audio": "/api/audio/1/6/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "بَ حَ ثَ",
+            "latin": "BA HA TSA",
+            "tts": "بَ حَ ثَ",
+            "audio": "/api/audio/1/6/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "ثَ اَ جَ",
+            "latin": "TSA A JA",
+            "tts": "ثَ اَ جَ",
+            "audio": "/api/audio/1/6/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "جَ حَ ثَ",
+            "latin": "JA HA TSA",
+            "tts": "جَ حَ ثَ",
+            "audio": "/api/audio/1/6/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "اَ خَ خَ",
+            "latin": "A KHO KHO",
+            "tts": "اَ خَ خَ",
+            "audio": "/api/audio/1/6/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "خَ حَ جَ",
+            "latin": "KHO HA JA",
+            "tts": "خَ حَ جَ",
+            "audio": "/api/audio/1/6/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "اَ بَ تَ ثَ جَ حَ خَ",
+            "latin": "A BA TA TSA JA HA KHO",
+            "tts": "اَ بَ تَ ثَ جَ حَ خَ",
+            "audio": "/api/audio/1/6/b7-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-07",
+      "jilid": 1,
+      "halaman": 7,
+      "judul_materi": "Materi DA (دَ)",
+      "instruksi": {
+        "teks_arab": "دَ",
+        "latin": "DA",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "دَ",
+        "audio_url": "/api/audio/1/7/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "دَ",
+            "latin": "DA",
+            "tts": "دَ",
+            "audio": "/api/audio/1/7/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "خَ دَ حَ",
+            "latin": "KHO DA HA",
+            "tts": "خَ دَ حَ",
+            "audio": "/api/audio/1/7/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "حَ دَ خَ",
+            "latin": "HA DA KHO",
+            "tts": "حَ دَ خَ",
+            "audio": "/api/audio/1/7/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "ثَ دَ حَ",
+            "latin": "TSA DA HA",
+            "tts": "ثَ دَ حَ",
+            "audio": "/api/audio/1/7/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "دَ حَ جَ",
+            "latin": "DA HA JA",
+            "tts": "دَ حَ جَ",
+            "audio": "/api/audio/1/7/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "دَ تَ حَ",
+            "latin": "DA TA HA",
+            "tts": "دَ تَ حَ",
+            "audio": "/api/audio/1/7/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "دَ جَ حَ",
+            "latin": "DA JA HA",
+            "tts": "دَ جَ حَ",
+            "audio": "/api/audio/1/7/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "دَ بَ ثَ",
+            "latin": "DA BA TSA",
+            "tts": "دَ بَ ثَ",
+            "audio": "/api/audio/1/7/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "جَ حَ حَ",
+            "latin": "JA HA HA",
+            "tts": "جَ حَ حَ",
+            "audio": "/api/audio/1/7/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "دَ بَ حَ",
+            "latin": "DA BA HA",
+            "tts": "دَ بَ حَ",
+            "audio": "/api/audio/1/7/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "حَ دَ جَ",
+            "latin": "HA DA JA",
+            "tts": "حَ دَ جَ",
+            "audio": "/api/audio/1/7/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "تَ جَ حَ",
+            "latin": "TA JA HA",
+            "tts": "تَ جَ حَ",
+            "audio": "/api/audio/1/7/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "دَ دَ خَ",
+            "latin": "DA DA KHO",
+            "tts": "دَ دَ خَ",
+            "audio": "/api/audio/1/7/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "اَ بَ تَ ثَ جَ حَ خَ دَ",
+            "latin": "A BA TA TSA JA HA KHO DA",
+            "tts": "اَ بَ تَ ثَ جَ حَ خَ دَ",
+            "audio": "/api/audio/1/7/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-08",
+      "jilid": 1,
+      "halaman": 8,
+      "judul_materi": "Materi DA DZA (دَ ذَ)",
+      "instruksi": {
+        "teks_arab": "دَ ذَ",
+        "latin": "DA DZA",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "دَ ذَ",
+        "audio_url": "/api/audio/1/8/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "دَ ذَ",
+            "latin": "DA DZA",
+            "tts": "دَ ذَ",
+            "audio": "/api/audio/1/8/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "ذَ اَ دَ",
+            "latin": "DZA A DA",
+            "tts": "ذَ اَ دَ",
+            "audio": "/api/audio/1/8/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "حَ دَ ذَ",
+            "latin": "HA DA DZA",
+            "tts": "حَ دَ ذَ",
+            "audio": "/api/audio/1/8/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "دَ حَ اَ",
+            "latin": "DA HA A",
+            "tts": "دَ حَ اَ",
+            "audio": "/api/audio/1/8/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "جَ حَ ذَ",
+            "latin": "JA HA DZA",
+            "tts": "جَ حَ ذَ",
+            "audio": "/api/audio/1/8/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "دَ تَ خَ",
+            "latin": "DA TA KHO",
+            "tts": "دَ تَ خَ",
+            "audio": "/api/audio/1/8/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "ثَ اَ ذَ",
+            "latin": "TSA A DZA",
+            "tts": "ثَ اَ ذَ",
+            "audio": "/api/audio/1/8/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "خَ حَ جَ",
+            "latin": "KHO HA JA",
+            "tts": "خَ حَ جَ",
+            "audio": "/api/audio/1/8/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "ذَ بَ حَ",
+            "latin": "DZA BA HA",
+            "tts": "ذَ بَ حَ",
+            "audio": "/api/audio/1/8/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "ثَ دَ حَ",
+            "latin": "TSA DA HA",
+            "tts": "ثَ دَ حَ",
+            "audio": "/api/audio/1/8/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "اَ حَ ذَ",
+            "latin": "A HA DZA",
+            "tts": "اَ حَ ذَ",
+            "audio": "/api/audio/1/8/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "ذَ اَ دَ",
+            "latin": "DZA A DA",
+            "tts": "ذَ اَ دَ",
+            "audio": "/api/audio/1/8/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "خَ دَ ذَ",
+            "latin": "KHO DA DZA",
+            "tts": "خَ دَ ذَ",
+            "audio": "/api/audio/1/8/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "اَ بَ تَ ثَ جَ حَ خَ دَ ذَ",
+            "latin": "A BA TA TSA JA HA KHO DA DZA",
+            "tts": "اَ بَ تَ ثَ جَ حَ خَ دَ ذَ",
+            "audio": "/api/audio/1/8/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-09",
+      "jilid": 1,
+      "halaman": 9,
+      "judul_materi": "Materi RO (رَ)",
+      "instruksi": {
+        "teks_arab": "رَ",
+        "latin": "RO",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "رَ",
+        "audio_url": "/api/audio/1/9/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "رَ",
+            "latin": "RO",
+            "tts": "رَ",
+            "audio": "/api/audio/1/9/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "رَ ذَ دَ",
+            "latin": "RO DZA DA",
+            "tts": "رَ ذَ دَ",
+            "audio": "/api/audio/1/9/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "خَ ذَ رَ",
+            "latin": "KHO DZA RO",
+            "tts": "خَ ذَ رَ",
+            "audio": "/api/audio/1/9/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "دَ حَ رَ",
+            "latin": "DA HA RO",
+            "tts": "دَ حَ رَ",
+            "audio": "/api/audio/1/9/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "جَ رَ ذَ",
+            "latin": "JA RO DZA",
+            "tts": "جَ رَ ذَ",
+            "audio": "/api/audio/1/9/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "ثَ حَ رَ",
+            "latin": "TSA HA RO",
+            "tts": "ثَ حَ رَ",
+            "audio": "/api/audio/1/9/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "تَ ذَ رَ",
+            "latin": "TA DZA RO",
+            "tts": "تَ ذَ رَ",
+            "audio": "/api/audio/1/9/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "دَ دَ بَ",
+            "latin": "DA DA BA",
+            "tts": "دَ دَ بَ",
+            "audio": "/api/audio/1/9/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "خَ دَ جَ",
+            "latin": "KHO DA JA",
+            "tts": "خَ دَ جَ",
+            "audio": "/api/audio/1/9/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "رَ ذَ حَ",
+            "latin": "RO DZA HA",
+            "tts": "رَ ذَ حَ",
+            "audio": "/api/audio/1/9/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "بَ رَ تَ",
+            "latin": "BA RO TA",
+            "tts": "بَ رَ تَ",
+            "audio": "/api/audio/1/9/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "خَ حَ حَ",
+            "latin": "KHO HA HA",
+            "tts": "خَ حَ حَ",
+            "audio": "/api/audio/1/9/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "حَ جَ رَ",
+            "latin": "HA JA RO",
+            "tts": "حَ جَ رَ",
+            "audio": "/api/audio/1/9/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "اَ بَ تَ ثَ جَ حَ خَ دَ ذَ رَ",
+            "latin": "A BA TA TSA JA HA KHO DA DZA RO",
+            "tts": "اَ بَ تَ ثَ جَ حَ خَ دَ ذَ رَ",
+            "audio": "/api/audio/1/9/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-10",
+      "jilid": 1,
+      "halaman": 10,
+      "judul_materi": "Materi RO ZA (رَ زَ)",
+      "instruksi": {
+        "teks_arab": "رَ زَ",
+        "latin": "RO ZA",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "رَ زَ",
+        "audio_url": "/api/audio/1/10/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "رَ زَ",
+            "latin": "RO ZA",
+            "tts": "رَ زَ",
+            "audio": "/api/audio/1/10/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "ذَ اَ رَ",
+            "latin": "DZA A RO",
+            "tts": "ذَ اَ رَ",
+            "audio": "/api/audio/1/10/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "ذَ رَ زَ",
+            "latin": "DZA RO ZA",
+            "tts": "ذَ رَ زَ",
+            "audio": "/api/audio/1/10/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "رَ دَ زَ",
+            "latin": "RO DA ZA",
+            "tts": "رَ دَ زَ",
+            "audio": "/api/audio/1/10/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "زَ حَ ذَ",
+            "latin": "ZA HA DZA",
+            "tts": "زَ حَ ذَ",
+            "audio": "/api/audio/1/10/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "دَ حَ زَ",
+            "latin": "DA HA ZA",
+            "tts": "دَ حَ زَ",
+            "audio": "/api/audio/1/10/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "ثَ رَ زَ",
+            "latin": "TSA RO ZA",
+            "tts": "ثَ رَ زَ",
+            "audio": "/api/audio/1/10/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "جَ رَ حَ",
+            "latin": "JA RO HA",
+            "tts": "جَ رَ حَ",
+            "audio": "/api/audio/1/10/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "تَ زَ دَ",
+            "latin": "TA ZA DA",
+            "tts": "تَ زَ دَ",
+            "audio": "/api/audio/1/10/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "رَ زَ بَ",
+            "latin": "RO ZA BA",
+            "tts": "رَ زَ بَ",
+            "audio": "/api/audio/1/10/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "ذَ حَ ثَ",
+            "latin": "DZA HA TSA",
+            "tts": "ذَ حَ ثَ",
+            "audio": "/api/audio/1/10/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "خَ اَ جَ",
+            "latin": "KHO A JA",
+            "tts": "خَ اَ جَ",
+            "audio": "/api/audio/1/10/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "زَ اَ زَ",
+            "latin": "ZA A ZA",
+            "tts": "زَ اَ زَ",
+            "audio": "/api/audio/1/10/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "اَ بَ تَ ثَ جَ حَ خَ دَ ذَ رَ زَ",
+            "latin": "A BA TA TSA JA HA KHO DA DZA RO ZA",
+            "tts": "اَ بَ تَ ثَ جَ حَ خَ دَ ذَ رَ زَ",
+            "audio": "/api/audio/1/10/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-11",
+      "jilid": 1,
+      "halaman": 11,
+      "judul_materi": "Materi SA (سَ)",
+      "instruksi": {
+        "teks_arab": "سَ",
+        "latin": "SA",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "سَ",
+        "audio_url": "/api/audio/1/11/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "سَ",
+            "latin": "SA",
+            "tts": "سَ",
+            "audio": "/api/audio/1/11/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "سَ اَ زَ",
+            "latin": "SA A ZA",
+            "tts": "سَ اَ زَ",
+            "audio": "/api/audio/1/11/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "زَ رَ سَ",
+            "latin": "ZA RO SA",
+            "tts": "زَ رَ سَ",
+            "audio": "/api/audio/1/11/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "ذَ خَ سَ",
+            "latin": "DZA KHO SA",
+            "tts": "ذَ خَ سَ",
+            "audio": "/api/audio/1/11/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "حَ سَ دَ",
+            "latin": "HA SA DA",
+            "tts": "حَ سَ دَ",
+            "audio": "/api/audio/1/11/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "ثَ حَ سَ",
+            "latin": "TSA HA SA",
+            "tts": "ثَ حَ سَ",
+            "audio": "/api/audio/1/11/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "جَ زَ رَ",
+            "latin": "JA ZA RO",
+            "tts": "جَ زَ رَ",
+            "audio": "/api/audio/1/11/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "تَ بَ سَ",
+            "latin": "TA BA SA",
+            "tts": "تَ بَ سَ",
+            "audio": "/api/audio/1/11/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "ذَ رَ سَ",
+            "latin": "DZA RO SA",
+            "tts": "ذَ رَ سَ",
+            "audio": "/api/audio/1/11/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "ذَ حَ سَ",
+            "latin": "DZA HA SA",
+            "tts": "ذَ حَ سَ",
+            "audio": "/api/audio/1/11/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "زَ حَ دَ",
+            "latin": "ZA HA DA",
+            "tts": "زَ حَ دَ",
+            "audio": "/api/audio/1/11/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "ثَ جَ سَ",
+            "latin": "TSA JA SA",
+            "tts": "ثَ جَ سَ",
+            "audio": "/api/audio/1/11/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "اَ بَ تَ",
+            "latin": "A BA TA",
+            "tts": "اَ بَ تَ",
+            "audio": "/api/audio/1/11/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "ثَ جَ حَ خَ دَ ذَ رَ زَ سَ",
+            "latin": "TSA JA HA KHO DA DZA RO ZA SA",
+            "tts": "ثَ جَ حَ خَ دَ ذَ رَ زَ سَ",
+            "audio": "/api/audio/1/11/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-12",
+      "jilid": 1,
+      "halaman": 12,
+      "judul_materi": "Materi SA SYA (سَ شَ)",
+      "instruksi": {
+        "teks_arab": "سَ شَ",
+        "latin": "SA SYA",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "سَ شَ",
+        "audio_url": "/api/audio/1/12/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "سَ شَ",
+            "latin": "SA SYA",
+            "tts": "سَ شَ",
+            "audio": "/api/audio/1/12/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "شَ اَ سَ",
+            "latin": "SYA A SA",
+            "tts": "شَ اَ سَ",
+            "audio": "/api/audio/1/12/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "شَ شَ سَ",
+            "latin": "SYA SYA SA",
+            "tts": "شَ شَ سَ",
+            "audio": "/api/audio/1/12/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "زَ تَ شَ",
+            "latin": "ZA TA SYA",
+            "tts": "زَ تَ شَ",
+            "audio": "/api/audio/1/12/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "ثَ ذَ شَ",
+            "latin": "TSA DZA SYA",
+            "tts": "ثَ ذَ شَ",
+            "audio": "/api/audio/1/12/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "دَ رَ سَ",
+            "latin": "DA RO SA",
+            "tts": "دَ رَ سَ",
+            "audio": "/api/audio/1/12/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "شَ تَ ذَ",
+            "latin": "SYA TA DZA",
+            "tts": "شَ تَ ذَ",
+            "audio": "/api/audio/1/12/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "ثَ حَ زَ",
+            "latin": "TSA HA ZA",
+            "tts": "ثَ حَ زَ",
+            "audio": "/api/audio/1/12/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "خَ شَ بَ",
+            "latin": "KHO SYA BA",
+            "tts": "خَ شَ بَ",
+            "audio": "/api/audio/1/12/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "جَ رَ سَ",
+            "latin": "JA RO SA",
+            "tts": "جَ رَ سَ",
+            "audio": "/api/audio/1/12/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "اَ شَ سَ",
+            "latin": "A SYA SA",
+            "tts": "اَ شَ سَ",
+            "audio": "/api/audio/1/12/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "رَ شَ ذَ",
+            "latin": "RO SYA DZA",
+            "tts": "رَ شَ ذَ",
+            "audio": "/api/audio/1/12/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "حَ سَ دَ",
+            "latin": "HA SA DA",
+            "tts": "حَ سَ دَ",
+            "audio": "/api/audio/1/12/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "زَ حَ ذَ",
+            "latin": "ZA HA DZA",
+            "tts": "زَ حَ ذَ",
+            "audio": "/api/audio/1/12/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "اَ سَ شَ",
+            "latin": "A SA SYA",
+            "tts": "اَ سَ شَ",
+            "audio": "/api/audio/1/12/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "شَ زَ رَ",
+            "latin": "SYA ZA RO",
+            "tts": "شَ زَ رَ",
+            "audio": "/api/audio/1/12/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "اَ بَ تَ",
+            "latin": "A BA TA",
+            "tts": "اَ بَ تَ",
+            "audio": "/api/audio/1/12/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "شَ زَ جَ",
+            "latin": "SYA ZA JA",
+            "tts": "شَ زَ جَ",
+            "audio": "/api/audio/1/12/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "حَ سَ دَ",
+            "latin": "HA SA DA",
+            "tts": "حَ سَ دَ",
+            "audio": "/api/audio/1/12/b7-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "ثَ جَ حَ خَ دَ ذَ رَ زَ سَ شَ",
+            "latin": "TSA JA HA KHO DA DZA RO ZA SA SYA",
+            "tts": "ثَ جَ حَ خَ دَ ذَ رَ زَ سَ شَ",
+            "audio": "/api/audio/1/12/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-13",
+      "jilid": 1,
+      "halaman": 13,
+      "judul_materi": "Materi SHO (صَ)",
+      "instruksi": {
+        "teks_arab": "صَ",
+        "latin": "SHO",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "صَ",
+        "audio_url": "/api/audio/1/13/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "صَ",
+            "latin": "SHO",
+            "tts": "صَ",
+            "audio": "/api/audio/1/13/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "شَ اَ صَ",
+            "latin": "SYA A SHO",
+            "tts": "شَ اَ صَ",
+            "audio": "/api/audio/1/13/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "صَ شَ زَ",
+            "latin": "SHO SYA ZA",
+            "tts": "صَ شَ زَ",
+            "audio": "/api/audio/1/13/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "سَ رَ صَ",
+            "latin": "SA RO SHO",
+            "tts": "سَ رَ صَ",
+            "audio": "/api/audio/1/13/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "ذَ ثَ صَ",
+            "latin": "DZA TSA SHO",
+            "tts": "ذَ ثَ صَ",
+            "audio": "/api/audio/1/13/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "دَ سَ صَ",
+            "latin": "DA SA SHO",
+            "tts": "دَ سَ صَ",
+            "audio": "/api/audio/1/13/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "شَ رَ تَ",
+            "latin": "SYA RO TA",
+            "tts": "شَ رَ تَ",
+            "audio": "/api/audio/1/13/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "سَ خَ صَ",
+            "latin": "SA KHO SHO",
+            "tts": "سَ خَ صَ",
+            "audio": "/api/audio/1/13/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "حَ صَ دَ",
+            "latin": "HA SHO DA",
+            "tts": "حَ صَ دَ",
+            "audio": "/api/audio/1/13/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "ذَ زَ صَ",
+            "latin": "DZA ZA SHO",
+            "tts": "ذَ زَ صَ",
+            "audio": "/api/audio/1/13/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "حَ ذَ رَ",
+            "latin": "HA DZA RO",
+            "tts": "حَ ذَ رَ",
+            "audio": "/api/audio/1/13/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "شَ بَ صَ",
+            "latin": "SYA BA SHO",
+            "tts": "شَ بَ صَ",
+            "audio": "/api/audio/1/13/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "سَ جَ زَ",
+            "latin": "SA JA ZA",
+            "tts": "سَ جَ زَ",
+            "audio": "/api/audio/1/13/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "صَ دَ حَ",
+            "latin": "SHO DA HA",
+            "tts": "صَ دَ حَ",
+            "audio": "/api/audio/1/13/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "صَ جَ ذَ",
+            "latin": "SHO JA DZA",
+            "tts": "صَ جَ ذَ",
+            "audio": "/api/audio/1/13/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "شَ رَ زَ",
+            "latin": "SYA RO ZA",
+            "tts": "شَ رَ زَ",
+            "audio": "/api/audio/1/13/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "ثَ حَ صَ",
+            "latin": "TSA HA SHO",
+            "tts": "ثَ حَ صَ",
+            "audio": "/api/audio/1/13/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "اَ بَ تَ ثَ جَ حَ",
+            "latin": "A BA TA TSA JA HA",
+            "tts": "اَ بَ تَ ثَ جَ حَ",
+            "audio": "/api/audio/1/13/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "خَ دَ ذَ رَ زَ سَ شَ صَ",
+            "latin": "KHO DA DZA RO ZA SA SYA SHO",
+            "tts": "خَ دَ ذَ رَ زَ سَ شَ صَ",
+            "audio": "/api/audio/1/13/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-14",
+      "jilid": 1,
+      "halaman": 14,
+      "judul_materi": "Materi SHO DHO (صَ ضَ)",
+      "instruksi": {
+        "teks_arab": "صَ ضَ",
+        "latin": "SHO DHO",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "صَ ضَ",
+        "audio_url": "/api/audio/1/14/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "صَ ضَ",
+            "latin": "SHO DHO",
+            "tts": "صَ ضَ",
+            "audio": "/api/audio/1/14/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "ضَ اَ صَ",
+            "latin": "DHO A SHO",
+            "tts": "ضَ اَ صَ",
+            "audio": "/api/audio/1/14/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "حَ ضَ رَ",
+            "latin": "HA DHO RO",
+            "tts": "حَ ضَ رَ",
+            "audio": "/api/audio/1/14/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "اَ صَ ضَ",
+            "latin": "A SHO DHO",
+            "tts": "اَ صَ ضَ",
+            "audio": "/api/audio/1/14/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "ضَ اَ شَ",
+            "latin": "DHO A SYA",
+            "tts": "ضَ اَ شَ",
+            "audio": "/api/audio/1/14/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "شَ خَ زَ",
+            "latin": "SYA KHO ZA",
+            "tts": "شَ خَ زَ",
+            "audio": "/api/audio/1/14/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "ضَ رَ بَ",
+            "latin": "DHO RO BA",
+            "tts": "ضَ رَ بَ",
+            "audio": "/api/audio/1/14/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "ثَ حَ صَ",
+            "latin": "TSA HA SHO",
+            "tts": "ثَ حَ صَ",
+            "audio": "/api/audio/1/14/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "صَ دَ زَ",
+            "latin": "SHO DA ZA",
+            "tts": "صَ دَ زَ",
+            "audio": "/api/audio/1/14/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "دَ شَ ضَ",
+            "latin": "DA SYA DHO",
+            "tts": "دَ شَ ضَ",
+            "audio": "/api/audio/1/14/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "سَ حَ ذَ",
+            "latin": "SA HA DZA",
+            "tts": "سَ حَ ذَ",
+            "audio": "/api/audio/1/14/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "رَ صَ دَ",
+            "latin": "RO SHO DA",
+            "tts": "رَ صَ دَ",
+            "audio": "/api/audio/1/14/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "ضَ تَ ذَ",
+            "latin": "DHO TA DZA",
+            "tts": "ضَ تَ ذَ",
+            "audio": "/api/audio/1/14/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "سَ اَ شَ",
+            "latin": "SA A SYA",
+            "tts": "سَ اَ شَ",
+            "audio": "/api/audio/1/14/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "ضَ جَ ذَ",
+            "latin": "DHO JA DZA",
+            "tts": "ضَ جَ ذَ",
+            "audio": "/api/audio/1/14/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "ثَ خَ زَ",
+            "latin": "TSA KHO ZA",
+            "tts": "ثَ خَ زَ",
+            "audio": "/api/audio/1/14/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "صَ رَ ضَ",
+            "latin": "SHO RO DHO",
+            "tts": "صَ رَ ضَ",
+            "audio": "/api/audio/1/14/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "اَ بَ تَ ثَ جَ حَ",
+            "latin": "A BA TA TSA JA HA",
+            "tts": "اَ بَ تَ ثَ جَ حَ",
+            "audio": "/api/audio/1/14/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "دَ ذَ رَ زَ سَ شَ صَ ضَ",
+            "latin": "DA DZA RO ZA SA SYA SHO DHO",
+            "tts": "دَ ذَ رَ زَ سَ شَ صَ ضَ",
+            "audio": "/api/audio/1/14/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-15",
+      "jilid": 1,
+      "halaman": 15,
+      "judul_materi": "Materi THO (طَ)",
+      "instruksi": {
+        "teks_arab": "طَ",
+        "latin": "THO",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "طَ",
+        "audio_url": "/api/audio/1/15/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "طَ",
+            "latin": "THO",
+            "tts": "طَ",
+            "audio": "/api/audio/1/15/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "ضَ اَ طَ",
+            "latin": "DHO A THO",
+            "tts": "ضَ اَ طَ",
+            "audio": "/api/audio/1/15/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "زَ طَ شَ",
+            "latin": "ZA THO SYA",
+            "tts": "زَ طَ شَ",
+            "audio": "/api/audio/1/15/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "حَ جَ طَ",
+            "latin": "HA JA THO",
+            "tts": "حَ جَ طَ",
+            "audio": "/api/audio/1/15/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "ضَ رَ صَ تَ",
+            "latin": "DHO RO SHO TA",
+            "tts": "ضَ رَ صَ تَ",
+            "audio": "/api/audio/1/15/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "ذَ طَ سَ",
+            "latin": "DZA THO SA",
+            "tts": "ذَ طَ سَ",
+            "audio": "/api/audio/1/15/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "زَ دَ طَ",
+            "latin": "ZA DA THO",
+            "tts": "زَ دَ طَ",
+            "audio": "/api/audio/1/15/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "دَ ضَ صَ",
+            "latin": "DA DHO SHO",
+            "tts": "دَ ضَ صَ",
+            "audio": "/api/audio/1/15/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "سَ رَ طَ",
+            "latin": "SA RO THO",
+            "tts": "سَ رَ طَ",
+            "audio": "/api/audio/1/15/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "شَ ضَ ثَ",
+            "latin": "SYA DHO TSA",
+            "tts": "شَ ضَ ثَ",
+            "audio": "/api/audio/1/15/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "شَ خَ طَ",
+            "latin": "SYA KHO THO",
+            "tts": "شَ خَ طَ",
+            "audio": "/api/audio/1/15/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "طَ حَ ذَ",
+            "latin": "THO HA DZA",
+            "tts": "طَ حَ ذَ",
+            "audio": "/api/audio/1/15/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "بَ صَ ضَ",
+            "latin": "BA SHO DHO",
+            "tts": "بَ صَ ضَ",
+            "audio": "/api/audio/1/15/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "ذَ رَ طَ",
+            "latin": "DZA RO THO",
+            "tts": "ذَ رَ طَ",
+            "audio": "/api/audio/1/15/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "جَ زَ ضَ",
+            "latin": "JA ZA DHO",
+            "tts": "جَ زَ ضَ",
+            "audio": "/api/audio/1/15/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "ثَ اَ شَ",
+            "latin": "TSA A SYA",
+            "tts": "ثَ اَ شَ",
+            "audio": "/api/audio/1/15/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "سَ خَ طَ",
+            "latin": "SA KHO THO",
+            "tts": "سَ خَ طَ",
+            "audio": "/api/audio/1/15/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "اَ بَ تَ ثَ جَ حَ",
+            "latin": "A BA TA TSA JA HA",
+            "tts": "اَ بَ تَ ثَ جَ حَ",
+            "audio": "/api/audio/1/15/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "دَ ذَ رَ زَ سَ شَ صَ ضَ طَ",
+            "latin": "DA DZA RO ZA SA SYA SHO DHO THO",
+            "tts": "دَ ذَ رَ زَ سَ شَ صَ ضَ طَ",
+            "audio": "/api/audio/1/15/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-16",
+      "jilid": 1,
+      "halaman": 16,
+      "judul_materi": "Materi THO ZHO (طَ ظَ)",
+      "instruksi": {
+        "teks_arab": "طَ ظَ",
+        "latin": "THO ZHO",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "طَ ظَ",
+        "audio_url": "/api/audio/1/16/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "طَ ظَ",
+            "latin": "THO ZHO",
+            "tts": "طَ ظَ",
+            "audio": "/api/audio/1/16/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "طَ اَ ظَ",
+            "latin": "THO A ZHO",
+            "tts": "طَ اَ ظَ",
+            "audio": "/api/audio/1/16/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "بَ طَ ظَ",
+            "latin": "BA THO ZHO",
+            "tts": "بَ طَ ظَ",
+            "audio": "/api/audio/1/16/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "ظَ حَ ذَ",
+            "latin": "ZHO HA DZA",
+            "tts": "ظَ حَ ذَ",
+            "audio": "/api/audio/1/16/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "سَ ضَ ظَ",
+            "latin": "SA DHO ZHO",
+            "tts": "سَ ضَ ظَ",
+            "audio": "/api/audio/1/16/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "دَ صَ ظَ",
+            "latin": "DA SHO ZHO",
+            "tts": "دَ صَ ظَ",
+            "audio": "/api/audio/1/16/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "طَ حَ ذَ",
+            "latin": "THO HA DZA",
+            "tts": "طَ حَ ذَ",
+            "audio": "/api/audio/1/16/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "شَ اَ ظَ",
+            "latin": "SYA A ZHO",
+            "tts": "شَ اَ ظَ",
+            "audio": "/api/audio/1/16/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "سَ رَ صَ",
+            "latin": "SA RO SHO",
+            "tts": "سَ رَ صَ",
+            "audio": "/api/audio/1/16/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "زَ خَ طَ",
+            "latin": "ZA KHO THO",
+            "tts": "زَ خَ طَ",
+            "audio": "/api/audio/1/16/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "ثَ رَ ضَ",
+            "latin": "TSA RO DHO",
+            "tts": "ثَ رَ ضَ",
+            "audio": "/api/audio/1/16/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "زَ خَ ضَ",
+            "latin": "ZA KHO DHO",
+            "tts": "زَ خَ ضَ",
+            "audio": "/api/audio/1/16/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "تَ ضَ ظَ",
+            "latin": "TA DHO ZHO",
+            "tts": "تَ ضَ ظَ",
+            "audio": "/api/audio/1/16/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "صَ دَ شَ",
+            "latin": "SHO DA SYA",
+            "tts": "صَ دَ شَ",
+            "audio": "/api/audio/1/16/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "جَ طَ ضَ",
+            "latin": "JA THO DHO",
+            "tts": "جَ طَ ضَ",
+            "audio": "/api/audio/1/16/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "شَ طَ ظَ",
+            "latin": "SYA THO ZHO",
+            "tts": "شَ طَ ظَ",
+            "audio": "/api/audio/1/16/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "دَ ذَ",
+            "latin": "DA DZA",
+            "tts": "دَ ذَ",
+            "audio": "/api/audio/1/16/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "اَ بَ تَ ثَ جَ حَ خَ",
+            "latin": "A BA TA TSA JA HA KHO",
+            "tts": "اَ بَ تَ ثَ جَ حَ خَ",
+            "audio": "/api/audio/1/16/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "رَ زَ سَ شَ صَ ضَ طَ ظَ",
+            "latin": "RO ZA SA SYA SHO DHO THO ZHO",
+            "tts": "رَ زَ سَ شَ صَ ضَ طَ ظَ",
+            "audio": "/api/audio/1/16/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-17",
+      "jilid": 1,
+      "halaman": 17,
+      "judul_materi": "Materi 'A (عَ)",
+      "instruksi": {
+        "teks_arab": "عَ",
+        "latin": "'A",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "عَ",
+        "audio_url": "/api/audio/1/17/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "عَ",
+            "latin": "'A",
+            "tts": "عَ",
+            "audio": "/api/audio/1/17/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "ظَ اَ عَ",
+            "latin": "ZHO A 'A",
+            "tts": "ظَ اَ عَ",
+            "audio": "/api/audio/1/17/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "تَ عَ رَ",
+            "latin": "TA 'A RO",
+            "tts": "تَ عَ رَ",
+            "audio": "/api/audio/1/17/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "بَ عَ طَ",
+            "latin": "BA 'A THO",
+            "tts": "بَ عَ طَ",
+            "audio": "/api/audio/1/17/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "صَ عَ زَ",
+            "latin": "SHO 'A ZA",
+            "tts": "صَ عَ زَ",
+            "audio": "/api/audio/1/17/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "صَ عَ ضَ",
+            "latin": "SHO 'A DHO",
+            "tts": "صَ عَ ضَ",
+            "audio": "/api/audio/1/17/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "دَ حَ ظَ",
+            "latin": "DA HA ZHO",
+            "tts": "دَ حَ ظَ",
+            "audio": "/api/audio/1/17/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "بَ عَ ثَ",
+            "latin": "BA 'A TSA",
+            "tts": "بَ عَ ثَ",
+            "audio": "/api/audio/1/17/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "سَ عَ ظَ",
+            "latin": "SA 'A ZHO",
+            "tts": "سَ عَ ظَ",
+            "audio": "/api/audio/1/17/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "شَ طَ عَ",
+            "latin": "SYA THO 'A",
+            "tts": "شَ طَ عَ",
+            "audio": "/api/audio/1/17/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "جَ حَ ذَ",
+            "latin": "JA HA DZA",
+            "tts": "جَ حَ ذَ",
+            "audio": "/api/audio/1/17/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "ضَ عَ شَ",
+            "latin": "DHO 'A SYA",
+            "tts": "ضَ عَ شَ",
+            "audio": "/api/audio/1/17/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "زَ اَ ضَ",
+            "latin": "ZA A DHO",
+            "tts": "زَ اَ ضَ",
+            "audio": "/api/audio/1/17/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "عَ جَ ظَ",
+            "latin": "'A JA ZHO",
+            "tts": "عَ جَ ظَ",
+            "audio": "/api/audio/1/17/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "دَ طَ ضَ",
+            "latin": "DA THO DHO",
+            "tts": "دَ طَ ضَ",
+            "audio": "/api/audio/1/17/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "طَ عَ طَ",
+            "latin": "THO 'A THO",
+            "tts": "طَ عَ طَ",
+            "audio": "/api/audio/1/17/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "دَ ذَ",
+            "latin": "DA DZA",
+            "tts": "دَ ذَ",
+            "audio": "/api/audio/1/17/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "اَ بَ تَ ثَ جَ حَ خَ",
+            "latin": "A BA TA TSA JA HA KHO",
+            "tts": "اَ بَ تَ ثَ جَ حَ خَ",
+            "audio": "/api/audio/1/17/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "رَ زَ سَ شَ صَ ضَ طَ ظَ عَ",
+            "latin": "RO ZA SA SYA SHO DHO THO ZHO 'A",
+            "tts": "رَ زَ سَ شَ صَ ضَ طَ ظَ عَ",
+            "audio": "/api/audio/1/17/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-18",
+      "jilid": 1,
+      "halaman": 18,
+      "judul_materi": "Materi 'A GHO (عَ غَ)",
+      "instruksi": {
+        "teks_arab": "عَ غَ",
+        "latin": "'A GHO",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "عَ غَ",
+        "audio_url": "/api/audio/1/18/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "عَ غَ",
+            "latin": "'A GHO",
+            "tts": "عَ غَ",
+            "audio": "/api/audio/1/18/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "عَ اَ غَ",
+            "latin": "'A A GHO",
+            "tts": "عَ اَ غَ",
+            "audio": "/api/audio/1/18/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "دَ عَ ظَ",
+            "latin": "DA 'A ZHO",
+            "tts": "دَ عَ ظَ",
+            "audio": "/api/audio/1/18/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "عَ طَ غَ",
+            "latin": "'A THO GHO",
+            "tts": "عَ طَ غَ",
+            "audio": "/api/audio/1/18/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "ثَ عَ ظَ",
+            "latin": "TSA 'A ZHO",
+            "tts": "ثَ عَ ظَ",
+            "audio": "/api/audio/1/18/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "جَ عَ ظَ",
+            "latin": "JA 'A ZHO",
+            "tts": "جَ عَ ظَ",
+            "audio": "/api/audio/1/18/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "سَ طَ عَ",
+            "latin": "SA THO 'A",
+            "tts": "سَ طَ عَ",
+            "audio": "/api/audio/1/18/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "حَ رَ ظَ",
+            "latin": "HA RO ZHO",
+            "tts": "حَ رَ ظَ",
+            "audio": "/api/audio/1/18/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "شَ عَ طَ",
+            "latin": "SYA 'A THO",
+            "tts": "شَ عَ طَ",
+            "audio": "/api/audio/1/18/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "صَ رَ عَ",
+            "latin": "SHO RO 'A",
+            "tts": "صَ رَ عَ",
+            "audio": "/api/audio/1/18/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "زَ خَ ظَ",
+            "latin": "ZA KHO ZHO",
+            "tts": "زَ خَ ظَ",
+            "audio": "/api/audio/1/18/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "ضَ عَ ذَ",
+            "latin": "DHO 'A DZA",
+            "tts": "ضَ عَ ذَ",
+            "audio": "/api/audio/1/18/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "تَ عَ ضَ",
+            "latin": "TA 'A DHO",
+            "tts": "تَ عَ ضَ",
+            "audio": "/api/audio/1/18/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "شَ رَ ظَ",
+            "latin": "SYA RO ZHO",
+            "tts": "شَ رَ ظَ",
+            "audio": "/api/audio/1/18/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "طَ عَ ظَ",
+            "latin": "THO 'A ZHO",
+            "tts": "طَ عَ ظَ",
+            "audio": "/api/audio/1/18/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "بَ عَ صَ",
+            "latin": "BA 'A SHO",
+            "tts": "بَ عَ صَ",
+            "audio": "/api/audio/1/18/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "دَ ذَ رَ زَ",
+            "latin": "DA DZA RO ZA",
+            "tts": "دَ ذَ رَ زَ",
+            "audio": "/api/audio/1/18/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "اَ بَ تَ ثَ جَ حَ",
+            "latin": "A BA TA TSA JA HA",
+            "tts": "اَ بَ تَ ثَ جَ حَ",
+            "audio": "/api/audio/1/18/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "سَ شَ صَ ضَ طَ ظَ عَ غَ",
+            "latin": "SA SYA SHO DHO THO ZHO 'A GHO",
+            "tts": "سَ شَ صَ ضَ طَ ظَ عَ غَ",
+            "audio": "/api/audio/1/18/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-19",
+      "jilid": 1,
+      "halaman": 19,
+      "judul_materi": "Materi FA (فَ)",
+      "instruksi": {
+        "teks_arab": "فَ",
+        "latin": "FA",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "فَ",
+        "audio_url": "/api/audio/1/19/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "فَ",
+            "latin": "FA",
+            "tts": "فَ",
+            "audio": "/api/audio/1/19/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "غَ اَ فَ",
+            "latin": "GHO A FA",
+            "tts": "غَ اَ فَ",
+            "audio": "/api/audio/1/19/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "فَ عَ ضَ",
+            "latin": "FA 'A DHO",
+            "tts": "فَ عَ ضَ",
+            "audio": "/api/audio/1/19/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "غَ فَ صَ",
+            "latin": "GHO FA SHO",
+            "tts": "غَ فَ صَ",
+            "audio": "/api/audio/1/19/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "فَ تَ حَ",
+            "latin": "FA TA HA",
+            "tts": "فَ تَ حَ",
+            "audio": "/api/audio/1/19/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "غَ جَ زَ",
+            "latin": "GHO JA ZA",
+            "tts": "غَ جَ زَ",
+            "audio": "/api/audio/1/19/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "حَ فَ ظَ",
+            "latin": "HA FA ZHO",
+            "tts": "حَ فَ ظَ",
+            "audio": "/api/audio/1/19/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "طَ عَ دَ",
+            "latin": "THO 'A DA",
+            "tts": "طَ عَ دَ",
+            "audio": "/api/audio/1/19/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "صَ فَ غَ",
+            "latin": "SHO FA GHO",
+            "tts": "صَ فَ غَ",
+            "audio": "/api/audio/1/19/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "شَ خَ ضَ",
+            "latin": "SYA KHO DHO",
+            "tts": "شَ خَ ضَ",
+            "audio": "/api/audio/1/19/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "سَ عَ ظَ",
+            "latin": "SA 'A ZHO",
+            "tts": "سَ عَ ظَ",
+            "audio": "/api/audio/1/19/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "خَ فَ ذَ",
+            "latin": "KHO FA DZA",
+            "tts": "خَ فَ ذَ",
+            "audio": "/api/audio/1/19/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "شَ عَ ضَ",
+            "latin": "SYA 'A DHO",
+            "tts": "شَ عَ ضَ",
+            "audio": "/api/audio/1/19/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "فَ زَ عَ",
+            "latin": "FA ZA 'A",
+            "tts": "فَ زَ عَ",
+            "audio": "/api/audio/1/19/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "ثَ عَ طَ",
+            "latin": "TSA 'A THO",
+            "tts": "ثَ عَ طَ",
+            "audio": "/api/audio/1/19/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "ظَ فَ رَ",
+            "latin": "ZHO FA RO",
+            "tts": "ظَ فَ رَ",
+            "audio": "/api/audio/1/19/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "دَ ذَ رَ زَ",
+            "latin": "DA DZA RO ZA",
+            "tts": "دَ ذَ رَ زَ",
+            "audio": "/api/audio/1/19/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "اَ بَ تَ ثَ جَ حَ",
+            "latin": "A BA TA TSA JA HA",
+            "tts": "اَ بَ تَ ثَ جَ حَ",
+            "audio": "/api/audio/1/19/b7-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "سَ شَ صَ ضَ طَ ظَ عَ غَ فَ",
+            "latin": "SA SYA SHO DHO THO ZHO 'A GHO FA",
+            "tts": "سَ شَ صَ ضَ طَ ظَ عَ غَ فَ",
+            "audio": "/api/audio/1/19/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-20",
+      "jilid": 1,
+      "halaman": 20,
+      "judul_materi": "Materi FA QO (فَ قَ)",
+      "instruksi": {
+        "teks_arab": "فَ قَ",
+        "latin": "FA QO",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "فَ قَ",
+        "audio_url": "/api/audio/1/20/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "فَ قَ",
+            "latin": "FA QO",
+            "tts": "فَ قَ",
+            "audio": "/api/audio/1/20/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "ضَ بَ قَ",
+            "latin": "DHO BA QO",
+            "tts": "ضَ بَ قَ",
+            "audio": "/api/audio/1/20/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "قَ طَ فَ",
+            "latin": "QO THO FA",
+            "tts": "قَ طَ فَ",
+            "audio": "/api/audio/1/20/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "فَ رَ قَ",
+            "latin": "FA RO QO",
+            "tts": "فَ رَ قَ",
+            "audio": "/api/audio/1/20/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "ثَ عَ ظَ",
+            "latin": "TSA 'A ZHO",
+            "tts": "ثَ عَ ظَ",
+            "audio": "/api/audio/1/20/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "فَ قَ ظَ",
+            "latin": "FA QO ZHO",
+            "tts": "فَ قَ ظَ",
+            "audio": "/api/audio/1/20/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "سَ عَ فَ",
+            "latin": "SA 'A FA",
+            "tts": "سَ عَ فَ",
+            "audio": "/api/audio/1/20/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "حَ ذَ خَ",
+            "latin": "HA DZA KHO",
+            "tts": "حَ ذَ خَ",
+            "audio": "/api/audio/1/20/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "قَ فَ صَ",
+            "latin": "QO FA SHO",
+            "tts": "قَ فَ صَ",
+            "audio": "/api/audio/1/20/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "عَ قَ دَ",
+            "latin": "'A QO DA",
+            "tts": "عَ قَ دَ",
+            "audio": "/api/audio/1/20/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "ضَ عَ طَ",
+            "latin": "DHO 'A THO",
+            "tts": "ضَ عَ طَ",
+            "audio": "/api/audio/1/20/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "شَ فَ عَ",
+            "latin": "SYA FA 'A",
+            "tts": "شَ فَ عَ",
+            "audio": "/api/audio/1/20/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "زَ قَ قَ",
+            "latin": "ZA QO QO",
+            "tts": "زَ قَ قَ",
+            "audio": "/api/audio/1/20/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "دَ ذَ",
+            "latin": "DA DZA",
+            "tts": "دَ ذَ",
+            "audio": "/api/audio/1/20/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "اَ بَ تَ ثَ جَ حَ خَ",
+            "latin": "A BA TA TSA JA HA KHO",
+            "tts": "اَ بَ تَ ثَ جَ حَ خَ",
+            "audio": "/api/audio/1/20/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "رَ زَ",
+            "latin": "RO ZA",
+            "tts": "رَ زَ",
+            "audio": "/api/audio/1/20/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "سَ شَ",
+            "latin": "SA SYA",
+            "tts": "سَ شَ",
+            "audio": "/api/audio/1/20/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "صَ ضَ",
+            "latin": "SHO DHO",
+            "tts": "صَ ضَ",
+            "audio": "/api/audio/1/20/b7-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "فَ قَ",
+            "latin": "FA QO",
+            "tts": "فَ قَ",
+            "audio": "/api/audio/1/20/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "عَ غَ",
+            "latin": "'A GHO",
+            "tts": "عَ غَ",
+            "audio": "/api/audio/1/20/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "طَ ظَ",
+            "latin": "THO ZHO",
+            "tts": "طَ ظَ",
+            "audio": "/api/audio/1/20/b8-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-21",
+      "jilid": 1,
+      "halaman": 21,
+      "judul_materi": "Materi KA (كَ)",
+      "instruksi": {
+        "teks_arab": "كَ",
+        "latin": "KA",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "كَ",
+        "audio_url": "/api/audio/1/21/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "كَ",
+            "latin": "KA",
+            "tts": "كَ",
+            "audio": "/api/audio/1/21/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "كَ خَ قَ",
+            "latin": "KA KHO QO",
+            "tts": "كَ خَ قَ",
+            "audio": "/api/audio/1/21/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "كَ قَ خَ",
+            "latin": "KA QO KHO",
+            "tts": "كَ قَ خَ",
+            "audio": "/api/audio/1/21/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "كَ قَ",
+            "latin": "KA QO",
+            "tts": "كَ قَ",
+            "audio": "/api/audio/1/21/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "ضَ حَ كَ",
+            "latin": "DHO HA KA",
+            "tts": "ضَ حَ كَ",
+            "audio": "/api/audio/1/21/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "عَ طَ فَ",
+            "latin": "'A THO FA",
+            "tts": "عَ طَ فَ",
+            "audio": "/api/audio/1/21/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "شَ كَ رَ",
+            "latin": "SYA KA RO",
+            "tts": "شَ كَ رَ",
+            "audio": "/api/audio/1/21/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "جَ كَ تَ",
+            "latin": "JA KA TA",
+            "tts": "جَ كَ تَ",
+            "audio": "/api/audio/1/21/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "قَ كَ فَ",
+            "latin": "QO KA FA",
+            "tts": "قَ كَ فَ",
+            "audio": "/api/audio/1/21/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "ذَ غَ سَ",
+            "latin": "DZA GHO SA",
+            "tts": "ذَ غَ سَ",
+            "audio": "/api/audio/1/21/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "صَ دَ ثَ",
+            "latin": "SHO DA TSA",
+            "tts": "صَ دَ ثَ",
+            "audio": "/api/audio/1/21/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "غَ فَ كَ",
+            "latin": "GHO FA KA",
+            "tts": "غَ فَ كَ",
+            "audio": "/api/audio/1/21/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "زَ كَ طَ",
+            "latin": "ZA KA THO",
+            "tts": "زَ كَ طَ",
+            "audio": "/api/audio/1/21/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "اَ بَ تَ ثَ",
+            "latin": "A BA TA TSA",
+            "tts": "اَ بَ تَ ثَ",
+            "audio": "/api/audio/1/21/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "جَ حَ خَ",
+            "latin": "JA HA KHO",
+            "tts": "جَ حَ خَ",
+            "audio": "/api/audio/1/21/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "دَ ذَ",
+            "latin": "DA DZA",
+            "tts": "دَ ذَ",
+            "audio": "/api/audio/1/21/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "رَ زَ سَ شَ صَ ضَ طَ ظَ",
+            "latin": "RO ZA SA SYA SHO DHO THO ZHO",
+            "tts": "رَ زَ سَ شَ صَ ضَ طَ ظَ",
+            "audio": "/api/audio/1/21/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "عَ غَ فَ قَ كَ",
+            "latin": "'A GHO FA QO KA",
+            "tts": "عَ غَ فَ قَ كَ",
+            "audio": "/api/audio/1/21/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-22",
+      "jilid": 1,
+      "halaman": 22,
+      "judul_materi": "Materi LA (لَ)",
+      "instruksi": {
+        "teks_arab": "لَ",
+        "latin": "LA",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "لَ",
+        "audio_url": "/api/audio/1/22/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "لَ",
+            "latin": "LA",
+            "tts": "لَ",
+            "audio": "/api/audio/1/22/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "قَ لَ بَ",
+            "latin": "QO LA BA",
+            "tts": "قَ لَ بَ",
+            "audio": "/api/audio/1/22/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "جَ عَ لَ",
+            "latin": "JA 'A LA",
+            "tts": "جَ عَ لَ",
+            "audio": "/api/audio/1/22/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "خَ لَ طَ",
+            "latin": "KHO LA THO",
+            "tts": "خَ لَ طَ",
+            "audio": "/api/audio/1/22/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "ذَ كَ رَ",
+            "latin": "DZA KA RO",
+            "tts": "ذَ كَ رَ",
+            "audio": "/api/audio/1/22/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "غَ لَ ظَ",
+            "latin": "GHO LA ZHO",
+            "tts": "غَ لَ ظَ",
+            "audio": "/api/audio/1/22/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "قَ فَ صَ",
+            "latin": "QO FA SHO",
+            "tts": "قَ فَ صَ",
+            "audio": "/api/audio/1/22/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "حَ لَ فَ",
+            "latin": "HA LA FA",
+            "tts": "حَ لَ فَ",
+            "audio": "/api/audio/1/22/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "دَ غَ سَ",
+            "latin": "DA GHO SA",
+            "tts": "دَ غَ سَ",
+            "audio": "/api/audio/1/22/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "شَ كَ لَ",
+            "latin": "SYA KA LA",
+            "tts": "شَ كَ لَ",
+            "audio": "/api/audio/1/22/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "ضَ رَ عَ",
+            "latin": "DHO RO 'A",
+            "tts": "ضَ رَ عَ",
+            "audio": "/api/audio/1/22/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "زَ تَ ظَ",
+            "latin": "ZA TA ZHO",
+            "tts": "زَ تَ ظَ",
+            "audio": "/api/audio/1/22/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "كَ لَ لَ",
+            "latin": "KA LA LA",
+            "tts": "كَ لَ لَ",
+            "audio": "/api/audio/1/22/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "اَ بَ تَ ثَ",
+            "latin": "A BA TA TSA",
+            "tts": "اَ بَ تَ ثَ",
+            "audio": "/api/audio/1/22/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "جَ حَ خَ",
+            "latin": "JA HA KHO",
+            "tts": "جَ حَ خَ",
+            "audio": "/api/audio/1/22/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "دَ ذَ",
+            "latin": "DA DZA",
+            "tts": "دَ ذَ",
+            "audio": "/api/audio/1/22/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "رَ زَ",
+            "latin": "RO ZA",
+            "tts": "رَ زَ",
+            "audio": "/api/audio/1/22/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "سَ شَ",
+            "latin": "SA SYA",
+            "tts": "سَ شَ",
+            "audio": "/api/audio/1/22/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "صَ ضَ",
+            "latin": "SHO DHO",
+            "tts": "صَ ضَ",
+            "audio": "/api/audio/1/22/b7-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "طَ ظَ عَ غَ فَ قَ كَ لَ",
+            "latin": "THO ZHO 'A GHO FA QO KA LA",
+            "tts": "طَ ظَ عَ غَ فَ قَ كَ لَ",
+            "audio": "/api/audio/1/22/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-23",
+      "jilid": 1,
+      "halaman": 23,
+      "judul_materi": "Materi MA (مَ)",
+      "instruksi": {
+        "teks_arab": "مَ",
+        "latin": "MA",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "مَ",
+        "audio_url": "/api/audio/1/23/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "مَ",
+            "latin": "MA",
+            "tts": "مَ",
+            "audio": "/api/audio/1/23/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "غَ مَ ضَ",
+            "latin": "GHO MA DHO",
+            "tts": "غَ مَ ضَ",
+            "audio": "/api/audio/1/23/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "لَ مَ سَ",
+            "latin": "LA MA SA",
+            "tts": "لَ مَ سَ",
+            "audio": "/api/audio/1/23/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "جَ مَ عَ",
+            "latin": "JA MA 'A",
+            "tts": "جَ مَ عَ",
+            "audio": "/api/audio/1/23/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "فَ رَ ضَ",
+            "latin": "FA RO DHO",
+            "tts": "فَ رَ ضَ",
+            "audio": "/api/audio/1/23/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "كَ رَ مَ",
+            "latin": "KA RO MA",
+            "tts": "كَ رَ مَ",
+            "audio": "/api/audio/1/23/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "خَ لَ طَ",
+            "latin": "KHO LA THO",
+            "tts": "خَ لَ طَ",
+            "audio": "/api/audio/1/23/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "صَ مَ دَ",
+            "latin": "SHO MA DA",
+            "tts": "صَ مَ دَ",
+            "audio": "/api/audio/1/23/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "ظَ تَ ذَ",
+            "latin": "ZHO TA DZA",
+            "tts": "ظَ تَ ذَ",
+            "audio": "/api/audio/1/23/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "مَ زَ قَ",
+            "latin": "MA ZA QO",
+            "tts": "مَ زَ قَ",
+            "audio": "/api/audio/1/23/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "شَ مَ لَ",
+            "latin": "SYA MA LA",
+            "tts": "شَ مَ لَ",
+            "audio": "/api/audio/1/23/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "فَ كَ حَ",
+            "latin": "FA KA HA",
+            "tts": "فَ كَ حَ",
+            "audio": "/api/audio/1/23/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "غَ مَ مَ",
+            "latin": "GHO MA MA",
+            "tts": "غَ مَ مَ",
+            "audio": "/api/audio/1/23/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "اَ بَ تَ ثَ",
+            "latin": "A BA TA TSA",
+            "tts": "اَ بَ تَ ثَ",
+            "audio": "/api/audio/1/23/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "جَ حَ خَ",
+            "latin": "JA HA KHO",
+            "tts": "جَ حَ خَ",
+            "audio": "/api/audio/1/23/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "دَ ذَ",
+            "latin": "DA DZA",
+            "tts": "دَ ذَ",
+            "audio": "/api/audio/1/23/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "رَ زَ سَ شَ صَ ضَ طَ ظَ",
+            "latin": "RO ZA SA SYA SHO DHO THO ZHO",
+            "tts": "رَ زَ سَ شَ صَ ضَ طَ ظَ",
+            "audio": "/api/audio/1/23/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "عَ غَ فَ قَ كَ لَ مَ",
+            "latin": "'A GHO FA QO KA LA MA",
+            "tts": "عَ غَ فَ قَ كَ لَ مَ",
+            "audio": "/api/audio/1/23/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-24",
+      "jilid": 1,
+      "halaman": 24,
+      "judul_materi": "Materi NA (نَ)",
+      "instruksi": {
+        "teks_arab": "نَ",
+        "latin": "NA",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "نَ",
+        "audio_url": "/api/audio/1/24/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "نَ",
+            "latin": "NA",
+            "tts": "نَ",
+            "audio": "/api/audio/1/24/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "نَ ظَ فَ",
+            "latin": "NA ZHO FA",
+            "tts": "نَ ظَ فَ",
+            "audio": "/api/audio/1/24/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "نَ غَ شَ",
+            "latin": "NA GHO SYA",
+            "tts": "نَ غَ شَ",
+            "audio": "/api/audio/1/24/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "طَ عَ نَ",
+            "latin": "THO 'A NA",
+            "tts": "طَ عَ نَ",
+            "audio": "/api/audio/1/24/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "صَ مَ ضَ",
+            "latin": "SHO MA DHO",
+            "tts": "صَ مَ ضَ",
+            "audio": "/api/audio/1/24/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "قَ رَ نَ",
+            "latin": "QO RO NA",
+            "tts": "قَ رَ نَ",
+            "audio": "/api/audio/1/24/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "خَ لَ قَ",
+            "latin": "KHO LA QO",
+            "tts": "خَ لَ قَ",
+            "audio": "/api/audio/1/24/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "زَ مَ نَ",
+            "latin": "ZA MA NA",
+            "tts": "زَ مَ نَ",
+            "audio": "/api/audio/1/24/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "كَ ذَ بَ",
+            "latin": "KA DZA BA",
+            "tts": "كَ ذَ بَ",
+            "audio": "/api/audio/1/24/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "جَ نَ دَ",
+            "latin": "JA NA DA",
+            "tts": "جَ نَ دَ",
+            "audio": "/api/audio/1/24/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "كَ نَ سَ",
+            "latin": "KA NA SA",
+            "tts": "كَ نَ سَ",
+            "audio": "/api/audio/1/24/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "لَ حَ ظَ",
+            "latin": "LA HA ZHO",
+            "tts": "لَ حَ ظَ",
+            "audio": "/api/audio/1/24/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "مَ نَ نَ",
+            "latin": "MA NA NA",
+            "tts": "مَ نَ نَ",
+            "audio": "/api/audio/1/24/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "اَ بَ تَ ثَ",
+            "latin": "A BA TA TSA",
+            "tts": "اَ بَ تَ ثَ",
+            "audio": "/api/audio/1/24/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "جَ حَ خَ",
+            "latin": "JA HA KHO",
+            "tts": "جَ حَ خَ",
+            "audio": "/api/audio/1/24/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "دَ ذَ",
+            "latin": "DA DZA",
+            "tts": "دَ ذَ",
+            "audio": "/api/audio/1/24/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "رَ زَ سَ شَ صَ ضَ طَ ظَ",
+            "latin": "RO ZA SA SYA SHO DHO THO ZHO",
+            "tts": "رَ زَ سَ شَ صَ ضَ طَ ظَ",
+            "audio": "/api/audio/1/24/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "عَ غَ فَ قَ كَ لَ مَ نَ",
+            "latin": "'A GHO FA QO KA LA MA NA",
+            "tts": "عَ غَ فَ قَ كَ لَ مَ نَ",
+            "audio": "/api/audio/1/24/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-25",
+      "jilid": 1,
+      "halaman": 25,
+      "judul_materi": "Materi WA (وَ)",
+      "instruksi": {
+        "teks_arab": "وَ",
+        "latin": "WA",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "وَ",
+        "audio_url": "/api/audio/1/25/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "وَ",
+            "latin": "WA",
+            "tts": "وَ",
+            "audio": "/api/audio/1/25/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "وَ زَ رَ",
+            "latin": "WA ZA RO",
+            "tts": "وَ زَ رَ",
+            "audio": "/api/audio/1/25/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "وَ لَ غَ",
+            "latin": "WA LA GHO",
+            "tts": "وَ لَ غَ",
+            "audio": "/api/audio/1/25/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "دَ وَ مَ",
+            "latin": "DA WA MA",
+            "tts": "دَ وَ مَ",
+            "audio": "/api/audio/1/25/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "فَ طَ نَ",
+            "latin": "FA THO NA",
+            "tts": "فَ طَ نَ",
+            "audio": "/api/audio/1/25/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "قَ وَ مَ",
+            "latin": "QO WA MA",
+            "tts": "قَ وَ مَ",
+            "audio": "/api/audio/1/25/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "ظَ جَ عَ",
+            "latin": "ZHO JA 'A",
+            "tts": "ظَ جَ عَ",
+            "audio": "/api/audio/1/25/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "كَ وَ نَ",
+            "latin": "KA WA NA",
+            "tts": "كَ وَ نَ",
+            "audio": "/api/audio/1/25/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "سَ كَ تَ",
+            "latin": "SA KA TA",
+            "tts": "سَ كَ تَ",
+            "audio": "/api/audio/1/25/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "خَ وَ صَ",
+            "latin": "KHO WA SHO",
+            "tts": "خَ وَ صَ",
+            "audio": "/api/audio/1/25/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "شَ وَ لَ",
+            "latin": "SYA WA LA",
+            "tts": "شَ وَ لَ",
+            "audio": "/api/audio/1/25/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "ذَ حَ ضَ",
+            "latin": "DZA HA DHO",
+            "tts": "ذَ حَ ضَ",
+            "audio": "/api/audio/1/25/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "وَ نَ وَ",
+            "latin": "WA NA WA",
+            "tts": "وَ نَ وَ",
+            "audio": "/api/audio/1/25/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "اَ بَ تَ ثَ",
+            "latin": "A BA TA TSA",
+            "tts": "اَ بَ تَ ثَ",
+            "audio": "/api/audio/1/25/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "جَ حَ خَ",
+            "latin": "JA HA KHO",
+            "tts": "جَ حَ خَ",
+            "audio": "/api/audio/1/25/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "دَ ذَ",
+            "latin": "DA DZA",
+            "tts": "دَ ذَ",
+            "audio": "/api/audio/1/25/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "رَ زَ سَ شَ صَ ضَ طَ ظَ",
+            "latin": "RO ZA SA SYA SHO DHO THO ZHO",
+            "tts": "رَ زَ سَ شَ صَ ضَ طَ ظَ",
+            "audio": "/api/audio/1/25/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "عَ غَ فَ قَ كَ لَ مَ نَ وَ",
+            "latin": "'A GHO FA QO KA LA MA NA WA",
+            "tts": "عَ غَ فَ قَ كَ لَ مَ نَ وَ",
+            "audio": "/api/audio/1/25/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-26",
+      "jilid": 1,
+      "halaman": 26,
+      "judul_materi": "Materi HA (هَ)",
+      "instruksi": {
+        "teks_arab": "هَ",
+        "latin": "HA",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "هَ",
+        "audio_url": "/api/audio/1/26/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "هَ",
+            "latin": "HA",
+            "tts": "هَ",
+            "audio": "/api/audio/1/26/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "هَ مَ شَ",
+            "latin": "HA MA SYA",
+            "tts": "هَ مَ شَ",
+            "audio": "/api/audio/1/26/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "جَ هَ دَ",
+            "latin": "JA HA DA",
+            "tts": "جَ هَ دَ",
+            "audio": "/api/audio/1/26/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "دَ وَ مَ",
+            "latin": "DA WA MA",
+            "tts": "دَ وَ مَ",
+            "audio": "/api/audio/1/26/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "فَ خَ عَ",
+            "latin": "FA KHO 'A",
+            "tts": "فَ خَ عَ",
+            "audio": "/api/audio/1/26/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "طَ هَ رَ",
+            "latin": "THO HA RO",
+            "tts": "طَ هَ رَ",
+            "audio": "/api/audio/1/26/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "وَ ضَ حَ",
+            "latin": "WA DHO HA",
+            "tts": "وَ ضَ حَ",
+            "audio": "/api/audio/1/26/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "وَ هَ ظَ",
+            "latin": "WA HA ZHO",
+            "tts": "وَ هَ ظَ",
+            "audio": "/api/audio/1/26/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "كَ مَ نَ",
+            "latin": "KA MA NA",
+            "tts": "كَ مَ نَ",
+            "audio": "/api/audio/1/26/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "زَ هَ قَ",
+            "latin": "ZA HA QO",
+            "tts": "زَ هَ قَ",
+            "audio": "/api/audio/1/26/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "سَ هَ لَ",
+            "latin": "SA HA LA",
+            "tts": "سَ هَ لَ",
+            "audio": "/api/audio/1/26/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "ذَ غَ صَ",
+            "latin": "DZA GHO SHO",
+            "tts": "ذَ غَ صَ",
+            "audio": "/api/audio/1/26/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "جَ هَ هَ",
+            "latin": "JA HA HA",
+            "tts": "جَ هَ هَ",
+            "audio": "/api/audio/1/26/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "اَ بَ تَ ثَ",
+            "latin": "A BA TA TSA",
+            "tts": "اَ بَ تَ ثَ",
+            "audio": "/api/audio/1/26/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "جَ حَ خَ",
+            "latin": "JA HA KHO",
+            "tts": "جَ حَ خَ",
+            "audio": "/api/audio/1/26/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "دَ ذَ",
+            "latin": "DA DZA",
+            "tts": "دَ ذَ",
+            "audio": "/api/audio/1/26/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "رَ زَ سَ شَ صَ ضَ طَ ظَ",
+            "latin": "RO ZA SA SYA SHO DHO THO ZHO",
+            "tts": "رَ زَ سَ شَ صَ ضَ طَ ظَ",
+            "audio": "/api/audio/1/26/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "عَ غَ فَ قَ كَ لَ مَ نَ وَ هَ",
+            "latin": "'A GHO FA QO KA LA MA NA WA HA",
+            "tts": "عَ غَ فَ قَ كَ لَ مَ نَ وَ هَ",
+            "audio": "/api/audio/1/26/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-27",
+      "jilid": 1,
+      "halaman": 27,
+      "judul_materi": "Materi YA (يَ)",
+      "instruksi": {
+        "teks_arab": "يَ",
+        "latin": "YA",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "يَ",
+        "audio_url": "/api/audio/1/27/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "يَ",
+            "latin": "YA",
+            "tts": "يَ",
+            "audio": "/api/audio/1/27/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "ضَ يَ رَ",
+            "latin": "DHO YA RO",
+            "tts": "ضَ يَ رَ",
+            "audio": "/api/audio/1/27/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "ضَ حَ يَ",
+            "latin": "DHO HA YA",
+            "tts": "ضَ حَ يَ",
+            "audio": "/api/audio/1/27/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "زَ يَ نَ",
+            "latin": "ZA YA NA",
+            "tts": "زَ يَ نَ",
+            "audio": "/api/audio/1/27/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "سَ يَ غَ",
+            "latin": "SA YA GHO",
+            "tts": "سَ يَ غَ",
+            "audio": "/api/audio/1/27/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "وَ كَ لَ",
+            "latin": "WA KA LA",
+            "tts": "وَ كَ لَ",
+            "audio": "/api/audio/1/27/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "هَ يَ خَ",
+            "latin": "HA YA KHO",
+            "tts": "هَ يَ خَ",
+            "audio": "/api/audio/1/27/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "طَ هَ ظَ",
+            "latin": "THO HA ZHO",
+            "tts": "طَ هَ ظَ",
+            "audio": "/api/audio/1/27/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "شَ يَ عَ",
+            "latin": "SYA YA 'A",
+            "tts": "شَ يَ عَ",
+            "audio": "/api/audio/1/27/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "وَ قَ فَ",
+            "latin": "WA QO FA",
+            "tts": "وَ قَ فَ",
+            "audio": "/api/audio/1/27/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "هَ يَ مَ",
+            "latin": "HA YA MA",
+            "tts": "هَ يَ مَ",
+            "audio": "/api/audio/1/27/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "جَ ذَ ثَ",
+            "latin": "JA DZA TSA",
+            "tts": "جَ ذَ ثَ",
+            "audio": "/api/audio/1/27/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "يَ دَ يَ",
+            "latin": "YA DA YA",
+            "tts": "يَ دَ يَ",
+            "audio": "/api/audio/1/27/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "اَ بَ تَ ثَ",
+            "latin": "A BA TA TSA",
+            "tts": "اَ بَ تَ ثَ",
+            "audio": "/api/audio/1/27/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "جَ حَ خَ",
+            "latin": "JA HA KHO",
+            "tts": "جَ حَ خَ",
+            "audio": "/api/audio/1/27/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "دَ ذَ رَ زَ",
+            "latin": "DA DZA RO ZA",
+            "tts": "دَ ذَ رَ زَ",
+            "audio": "/api/audio/1/27/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "سَ شَ صَ ضَ طَ ظَ عَ غَ",
+            "latin": "SA SYA SHO DHO THO ZHO 'A GHO",
+            "tts": "سَ شَ صَ ضَ طَ ظَ عَ غَ",
+            "audio": "/api/audio/1/27/b7-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "فَ قَ كَ لَ مَ نَ وَ هَ يَ",
+            "latin": "FA QO KA LA MA NA WA HA YA",
+            "tts": "فَ قَ كَ لَ مَ نَ وَ هَ يَ",
+            "audio": "/api/audio/1/27/b8-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-28",
+      "jilid": 1,
+      "halaman": 28,
+      "judul_materi": "Materi A = A = A (اَ = أَ = ءَ)",
+      "instruksi": {
+        "teks_arab": "اَ = أَ = ءَ",
+        "latin": "A = A = A",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "اَ ، أَ ، ءَ",
+        "audio_url": "/api/audio/1/28/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "اَ = أَ = ءَ",
+            "latin": "A = A = A",
+            "tts": "اَ ، أَ ، ءَ",
+            "audio": "/api/audio/1/28/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "رَ = رَ",
+            "latin": "RO = RO",
+            "tts": "رَ ، رَ",
+            "audio": "/api/audio/1/28/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "مَ = مَ",
+            "latin": "MA = MA",
+            "tts": "مَ ، مَ",
+            "audio": "/api/audio/1/28/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "بَ رَ اَ",
+            "latin": "BA RO A",
+            "tts": "بَ رَ اَ",
+            "audio": "/api/audio/1/28/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "بَ رَ مَ",
+            "latin": "BA RO MA",
+            "tts": "بَ رَ مَ",
+            "audio": "/api/audio/1/28/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "قَ رَ اَ",
+            "latin": "QO RO A",
+            "tts": "قَ رَ اَ",
+            "audio": "/api/audio/1/28/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "اَ مَ مَ",
+            "latin": "A MA MA",
+            "tts": "اَ مَ مَ",
+            "audio": "/api/audio/1/28/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "جَ مَ رَ اَ",
+            "latin": "JA MA RO A",
+            "tts": "جَ مَ رَ اَ",
+            "audio": "/api/audio/1/28/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "سَ ءَ لَ",
+            "latin": "SA A LA",
+            "tts": "سَ ءَ لَ",
+            "audio": "/api/audio/1/28/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "رَ نَ رَ قَ",
+            "latin": "RO NA RO QO",
+            "tts": "رَ نَ رَ قَ",
+            "audio": "/api/audio/1/28/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "مَ دَ حَ",
+            "latin": "MA DA HA",
+            "tts": "مَ دَ حَ",
+            "audio": "/api/audio/1/28/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "غَ مَ رَ مَ",
+            "latin": "GHO MA RO MA",
+            "tts": "غَ مَ رَ مَ",
+            "audio": "/api/audio/1/28/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "لَ ءَ كَ",
+            "latin": "LA A KA",
+            "tts": "لَ ءَ كَ",
+            "audio": "/api/audio/1/28/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "مَ رَ شَ ءَ",
+            "latin": "MA RO SYA A",
+            "tts": "مَ رَ شَ ءَ",
+            "audio": "/api/audio/1/28/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "مَ دَ مَ",
+            "latin": "MA DA MA",
+            "tts": "مَ دَ مَ",
+            "audio": "/api/audio/1/28/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "سَ يَ",
+            "latin": "SA YA",
+            "tts": "سَ يَ",
+            "audio": "/api/audio/1/28/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "جَ كَ",
+            "latin": "JA KA",
+            "tts": "جَ كَ",
+            "audio": "/api/audio/1/28/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "كَ يَ",
+            "latin": "KA YA",
+            "tts": "كَ يَ",
+            "audio": "/api/audio/1/28/b7-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "قَ تَ",
+            "latin": "QO TA",
+            "tts": "قَ تَ",
+            "audio": "/api/audio/1/28/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "لَ مَ",
+            "latin": "LA MA",
+            "tts": "لَ مَ",
+            "audio": "/api/audio/1/28/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "سَ نَ",
+            "latin": "SA NA",
+            "tts": "سَ نَ",
+            "audio": "/api/audio/1/28/b8-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-29",
+      "jilid": 1,
+      "halaman": 29,
+      "judul_materi": "Latihan Terpadu Jilid 1 Halaman 29",
+      "instruksi": {
+        "teks_arab": "ثَ بَ تَ",
+        "latin": "",
+        "catatan_guru": "Huruf Hijaiyah Tunggal Berharakat Fathah",
+        "tts": "ثَ بَ تَ",
+        "audio_url": "/api/audio/1/29/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "ثَ بَ تَ",
+            "latin": "TSA BA TA",
+            "tts": "ثَ بَ تَ",
+            "audio": "/api/audio/1/29/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "جَ حَ خَ",
+            "latin": "JA HA KHO",
+            "tts": "جَ حَ خَ",
+            "audio": "/api/audio/1/29/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "دَ ذَ رَ",
+            "latin": "DA DZA RO",
+            "tts": "دَ ذَ رَ",
+            "audio": "/api/audio/1/29/b1-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "زَ سَ شَ",
+            "latin": "ZA SA SYA",
+            "tts": "زَ سَ شَ",
+            "audio": "/api/audio/1/29/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "اَ صَ ظَ",
+            "latin": "A SHO ZHO",
+            "tts": "اَ صَ ظَ",
+            "audio": "/api/audio/1/29/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "طَ ظَ عَ",
+            "latin": "THO ZHO 'A",
+            "tts": "طَ ظَ عَ",
+            "audio": "/api/audio/1/29/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "غَ فَ قَ",
+            "latin": "GHO FA QO",
+            "tts": "غَ فَ قَ",
+            "audio": "/api/audio/1/29/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "كَ لَ مَ",
+            "latin": "KA LA MA",
+            "tts": "كَ لَ مَ",
+            "audio": "/api/audio/1/29/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "نَ وَ هَ",
+            "latin": "NA WA HA",
+            "tts": "نَ وَ هَ",
+            "audio": "/api/audio/1/29/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "حَ هَ لَ",
+            "latin": "HA HA LA",
+            "tts": "حَ هَ لَ",
+            "audio": "/api/audio/1/29/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "بَ يَ نَ",
+            "latin": "BA YA NA",
+            "tts": "بَ يَ نَ",
+            "audio": "/api/audio/1/29/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "ءَ اَ رَ",
+            "latin": "A A RO",
+            "tts": "ءَ اَ رَ",
+            "audio": "/api/audio/1/29/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "بَ عَ ثَ",
+            "latin": "BA 'A TSA",
+            "tts": "بَ عَ ثَ",
+            "audio": "/api/audio/1/29/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "جَ حَ خَ",
+            "latin": "JA HA KHO",
+            "tts": "جَ حَ خَ",
+            "audio": "/api/audio/1/29/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "دَ ذَ رَ",
+            "latin": "DA DZA RO",
+            "tts": "دَ ذَ رَ",
+            "audio": "/api/audio/1/29/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "زَ سَ شَ",
+            "latin": "ZA SA SYA",
+            "tts": "زَ سَ شَ",
+            "audio": "/api/audio/1/29/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "اَ صَ ضَ",
+            "latin": "A SHO DHO",
+            "tts": "اَ صَ ضَ",
+            "audio": "/api/audio/1/29/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "طَ ظَ عَ",
+            "latin": "THO ZHO 'A",
+            "tts": "طَ ظَ عَ",
+            "audio": "/api/audio/1/29/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "غَ فَ قَ",
+            "latin": "GHO FA QO",
+            "tts": "غَ فَ قَ",
+            "audio": "/api/audio/1/29/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "كَ لَ مَ",
+            "latin": "KA LA MA",
+            "tts": "كَ لَ مَ",
+            "audio": "/api/audio/1/29/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "نَ وَ هَ",
+            "latin": "NA WA HA",
+            "tts": "نَ وَ هَ",
+            "audio": "/api/audio/1/29/b7-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "هَ يَ تَ",
+            "latin": "HA YA TA",
+            "tts": "هَ يَ تَ",
+            "audio": "/api/audio/1/29/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "اَ كَ لَ",
+            "latin": "A KA LA",
+            "tts": "اَ كَ لَ",
+            "audio": "/api/audio/1/29/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "مَ نَ وَ",
+            "latin": "MA NA WA",
+            "tts": "مَ نَ وَ",
+            "audio": "/api/audio/1/29/b8-k3.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-30",
+      "jilid": 1,
+      "halaman": 30,
+      "judul_materi": "PENTING BEDAKAN DENGAN JELAS ANTARA",
+      "instruksi": {
+        "teks_arab": "اَ - عَ",
+        "latin": "",
+        "catatan_guru": "PENTING BEDAKAN DENGAN JELAS ANTARA",
+        "tts": "اَ ، عَ",
+        "audio_url": "/api/audio/1/30/intro.mp3"
+      },
+      "layout_kolom": 2,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "اَ - عَ",
+            "latin": "A - 'A",
+            "tts": "اَ ، عَ",
+            "audio": "/api/audio/1/30/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "ثَ - سَ",
+            "latin": "TSA - SA",
+            "tts": "ثَ ، سَ",
+            "audio": "/api/audio/1/30/b1-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "حَ - هَ",
+            "latin": "HA - HA",
+            "tts": "حَ ، هَ",
+            "audio": "/api/audio/1/30/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "ثَ - شَ",
+            "latin": "TSA - SYA",
+            "tts": "ثَ ، شَ",
+            "audio": "/api/audio/1/30/b2-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "جَ - زَ",
+            "latin": "JA - ZA",
+            "tts": "جَ ، زَ",
+            "audio": "/api/audio/1/30/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "سَ - شَ",
+            "latin": "SA - SYA",
+            "tts": "سَ ، شَ",
+            "audio": "/api/audio/1/30/b3-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "يَ - زَ",
+            "latin": "YA - ZA",
+            "tts": "يَ ، زَ",
+            "audio": "/api/audio/1/30/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "سَ - صَ",
+            "latin": "SA - SHO",
+            "tts": "سَ ، صَ",
+            "audio": "/api/audio/1/30/b4-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "خَ - غَ",
+            "latin": "KHO - GHO",
+            "tts": "خَ ، غَ",
+            "audio": "/api/audio/1/30/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "تَ - طَ",
+            "latin": "TA - THO",
+            "tts": "تَ ، طَ",
+            "audio": "/api/audio/1/30/b5-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "خَ - قَ",
+            "latin": "KHO - QO",
+            "tts": "خَ ، قَ",
+            "audio": "/api/audio/1/30/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "ذَ - ظَ",
+            "latin": "DZA - ZHO",
+            "tts": "ذَ ، ظَ",
+            "audio": "/api/audio/1/30/b6-k2.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "غَ - قَ",
+            "latin": "GHO - QO",
+            "tts": "غَ ، قَ",
+            "audio": "/api/audio/1/30/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "ظَ - ضَ",
+            "latin": "ZHO - DHO",
+            "tts": "ظَ ، ضَ",
+            "audio": "/api/audio/1/30/b7-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-31",
+      "jilid": 1,
+      "halaman": 31,
+      "judul_materi": "Evaluasi Belajar Tahap Akhir (EBTA) Jilid 1",
+      "instruksi": {
+        "teks_arab": "اَ بَ تَ ثَ جَ حَ خَ دَ ذَ رَ زَ",
+        "latin": "EBTA",
+        "catatan_guru": "EBTA KHUSUS JILID 1 INI JIKA BELUM MENGUASAI ULANG-ULANGILAH ! BILA SUDAH LANCAR DAN BENAR BOLEH DINAIKKAN",
+        "tts": "اَ بَ تَ ثَ جَ حَ خَ دَ ذَ رَ زَ",
+        "audio_url": "/api/audio/1/31/intro.mp3"
+      },
+      "layout_kolom": 1,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "اَ بَ تَ ثَ جَ حَ خَ دَ ذَ رَ زَ",
+            "latin": "A BA TA TSA JA HA KHO DA DZA RO ZA",
+            "tts": "اَ بَ تَ ثَ جَ حَ خَ دَ ذَ رَ زَ",
+            "audio": "/api/audio/1/31/b1-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "سَ شَ صَ ضَ طَ ظَ عَ غَ",
+            "latin": "SA SYA SHO DHO THO ZHO 'A GHO",
+            "tts": "سَ شَ صَ ضَ طَ ظَ عَ غَ",
+            "audio": "/api/audio/1/31/b2-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "فَ قَ كَ لَ مَ نَ وَ هَ ءَ يَ",
+            "latin": "FA QO KA LA MA NA WA HA A YA",
+            "tts": "فَ قَ كَ لَ مَ نَ وَ هَ ءَ يَ",
+            "audio": "/api/audio/1/31/b3-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "يَ ءَ هَ وَ نَ مَ لَ كَ قَ فَ",
+            "latin": "YA A HA WA NA MA LA KA QO FA",
+            "tts": "يَ ءَ هَ وَ نَ مَ لَ كَ قَ فَ",
+            "audio": "/api/audio/1/31/b4-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "غَ عَ ظَ طَ ضَ صَ شَ سَ",
+            "latin": "GHO 'A ZHO THO DHO SHO SYA SA",
+            "tts": "غَ عَ ظَ طَ ضَ صَ شَ سَ",
+            "audio": "/api/audio/1/31/b5-k1.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "زَ رَ ذَ دَ خَ حَ جَ ثَ تَ بَ اَ",
+            "latin": "ZA RO DZA DA KHO HA JA TSA TA BA A",
+            "tts": "زَ رَ ذَ دَ خَ حَ جَ ثَ تَ بَ اَ",
+            "audio": "/api/audio/1/31/b6-k1.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    },
+    {
+      "id": "iqra-1-hal-32",
+      "jilid": 1,
+      "halaman": 32,
+      "judul_materi": "Indeks - Huruf",
+      "instruksi": {
+        "teks_arab": "ق",
+        "latin": "INDEKS - HURUF",
+        "catatan_guru": "Ket. (Ba') (Ta') dst. adalah nama-nama huruf Halaman ini boleh digunakan, sekedar untuk membantu titian ingatan bacaan-bacaan yang khilaf. Bagi santri tidak ada halangan/boleh belajar mengenal sendiri nama-nama huruf hijaiyah, namun untuk huruf-huruf yang sulit, seperti ض / ظ / غ harus ditanyakan pada yang ahli.",
+        "tts": "ق",
+        "audio_url": "/api/audio/1/32/intro.mp3"
+      },
+      "layout_kolom": 3,
+      "baris": [
+        [
+          {
+            "id": "b1-k1",
+            "ar": "ق",
+            "latin": "QA (Qaf)",
+            "tts": "ق",
+            "audio": "/api/audio/1/32/b1-k1.mp3"
+          },
+          {
+            "id": "b1-k2",
+            "ar": "ز",
+            "latin": "ZA (Zai)",
+            "tts": "ز",
+            "audio": "/api/audio/1/32/b1-k2.mp3"
+          },
+          {
+            "id": "b1-k3",
+            "ar": "ا",
+            "latin": "Alif",
+            "tts": "ا",
+            "audio": "/api/audio/1/32/b1-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b2-k1",
+            "ar": "ك",
+            "latin": "KA (Kaf)",
+            "tts": "ك",
+            "audio": "/api/audio/1/32/b2-k1.mp3"
+          },
+          {
+            "id": "b2-k2",
+            "ar": "س",
+            "latin": "SA (Sin)",
+            "tts": "س",
+            "audio": "/api/audio/1/32/b2-k2.mp3"
+          },
+          {
+            "id": "b2-k3",
+            "ar": "ب",
+            "latin": "BA (Ba')",
+            "tts": "ب",
+            "audio": "/api/audio/1/32/b2-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b3-k1",
+            "ar": "ل",
+            "latin": "LA (Lam)",
+            "tts": "ل",
+            "audio": "/api/audio/1/32/b3-k1.mp3"
+          },
+          {
+            "id": "b3-k2",
+            "ar": "ش",
+            "latin": "SYA (Syin)",
+            "tts": "ش",
+            "audio": "/api/audio/1/32/b3-k2.mp3"
+          },
+          {
+            "id": "b3-k3",
+            "ar": "ت",
+            "latin": "TA (Ta')",
+            "tts": "ت",
+            "audio": "/api/audio/1/32/b3-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b4-k1",
+            "ar": "م",
+            "latin": "MA (Mim)",
+            "tts": "م",
+            "audio": "/api/audio/1/32/b4-k1.mp3"
+          },
+          {
+            "id": "b4-k2",
+            "ar": "ص",
+            "latin": "ṢA (Sad)",
+            "tts": "ص",
+            "audio": "/api/audio/1/32/b4-k2.mp3"
+          },
+          {
+            "id": "b4-k3",
+            "ar": "ث",
+            "latin": "ṠA (Sa')",
+            "tts": "ث",
+            "audio": "/api/audio/1/32/b4-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b5-k1",
+            "ar": "ن",
+            "latin": "NA (Nun)",
+            "tts": "ن",
+            "audio": "/api/audio/1/32/b5-k1.mp3"
+          },
+          {
+            "id": "b5-k2",
+            "ar": "ض",
+            "latin": "ḌA (Dad)",
+            "tts": "ض",
+            "audio": "/api/audio/1/32/b5-k2.mp3"
+          },
+          {
+            "id": "b5-k3",
+            "ar": "ج",
+            "latin": "JA (Jim)",
+            "tts": "ج",
+            "audio": "/api/audio/1/32/b5-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b6-k1",
+            "ar": "و",
+            "latin": "WA (Wau)",
+            "tts": "و",
+            "audio": "/api/audio/1/32/b6-k1.mp3"
+          },
+          {
+            "id": "b6-k2",
+            "ar": "ط",
+            "latin": "ṬA (Ta')",
+            "tts": "ط",
+            "audio": "/api/audio/1/32/b6-k2.mp3"
+          },
+          {
+            "id": "b6-k3",
+            "ar": "ح",
+            "latin": "ḤA (Ḥa)",
+            "tts": "ح",
+            "audio": "/api/audio/1/32/b6-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b7-k1",
+            "ar": "ه",
+            "latin": "HA (Ha)",
+            "tts": "ه",
+            "audio": "/api/audio/1/32/b7-k1.mp3"
+          },
+          {
+            "id": "b7-k2",
+            "ar": "ظ",
+            "latin": "ẒA (Za')",
+            "tts": "ظ",
+            "audio": "/api/audio/1/32/b7-k2.mp3"
+          },
+          {
+            "id": "b7-k3",
+            "ar": "خ",
+            "latin": "KHA (Kha)",
+            "tts": "خ",
+            "audio": "/api/audio/1/32/b7-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b8-k1",
+            "ar": "أ = ء",
+            "latin": "A (Hamzah)",
+            "tts": "أ ، ء",
+            "audio": "/api/audio/1/32/b8-k1.mp3"
+          },
+          {
+            "id": "b8-k2",
+            "ar": "ع",
+            "latin": "'A ('Ain)",
+            "tts": "ع",
+            "audio": "/api/audio/1/32/b8-k2.mp3"
+          },
+          {
+            "id": "b8-k3",
+            "ar": "د",
+            "latin": "DA (Dal)",
+            "tts": "د",
+            "audio": "/api/audio/1/32/b8-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b9-k1",
+            "ar": "ي",
+            "latin": "YA (Ya)",
+            "tts": "ي",
+            "audio": "/api/audio/1/32/b9-k1.mp3"
+          },
+          {
+            "id": "b9-k2",
+            "ar": "غ",
+            "latin": "GA (Gain)",
+            "tts": "غ",
+            "audio": "/api/audio/1/32/b9-k2.mp3"
+          },
+          {
+            "id": "b9-k3",
+            "ar": "ذ",
+            "latin": "ḊA (Ḋal)",
+            "tts": "ذ",
+            "audio": "/api/audio/1/32/b9-k3.mp3"
+          }
+        ],
+        [
+          {
+            "id": "b10-k1",
+            "ar": "ف",
+            "latin": "FA (Fa')",
+            "tts": "ف",
+            "audio": "/api/audio/1/32/b10-k1.mp3"
+          },
+          {
+            "id": "b10-k2",
+            "ar": "ر",
+            "latin": "RA (Ra')",
+            "tts": "ر",
+            "audio": "/api/audio/1/32/b10-k2.mp3"
+          }
+        ]
+      ],
+      "catatan_bawah": "Bacalah dengan suara pendek, tegas, dan putus-putus. Bila sudah lancar dan benar semua tanpa mengeja, silakan lanjut ke halaman berikutnya."
+    }
+  ]
+}
