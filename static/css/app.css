@@ -991,34 +991,168 @@ button {
 }
 
 .shell-loader {
-  min-height: 60vh;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-canvas);
+  color: var(--text-muted);
+}
+
+.shell-skeleton-topbar {
+  height: 3.5rem;
+  padding: 0 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.shell-skeleton-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.shell-loader-badge-sm {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+  background: var(--accent);
+  color: var(--accent-text);
+  font-family: 'Scheherazade New', serif;
+  font-size: 1.05rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.shell-skeleton-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.shell-skeleton-line,
+.shell-skeleton-pill,
+.shell-skeleton-card {
+  background: linear-gradient(90deg, var(--bg-surface) 25%, var(--bg-hover) 50%, var(--bg-surface) 75%);
+  background-size: 200% 100%;
+  animation: iqra-shimmer 1.4s ease-in-out infinite;
+}
+
+.shell-skeleton-line {
+  display: inline-block;
+  height: 0.85rem;
+  border-radius: 999px;
+}
+
+.shell-skeleton-w-title {
+  width: 9.5rem;
+}
+
+.shell-skeleton-pill {
+  display: inline-block;
+  width: 2.25rem;
+  height: 2rem;
+  border-radius: 999px;
+}
+
+.shell-loader-body {
+  flex: 1;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 0.75rem;
-  padding: 2rem;
-  text-align: center;
-  color: var(--text-muted);
+  gap: 1.5rem;
 }
 
-.shell-loader-badge {
-  width: 3.25rem;
-  height: 3.25rem;
-  border-radius: 0.9rem;
-  background: var(--accent);
-  color: var(--accent-text);
-  font-family: 'Scheherazade New', serif;
-  font-size: 1.65rem;
+.shell-loader-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 2rem 1.5rem;
+  border-radius: 1rem;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.65rem;
+}
+
+.shell-loader-emblem {
+  position: relative;
+  width: 4.5rem;
+  height: 4.5rem;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: var(--shadow-md);
+  margin-bottom: 0.35rem;
+}
+
+.shell-spinner-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 3px solid var(--border-subtle);
+  border-top-color: var(--accent);
+  animation: iqra-spin 0.9s linear infinite;
+}
+
+.shell-loader-badge {
+  width: 3.35rem;
+  height: 3.35rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-text);
+  font-family: 'Scheherazade New', serif;
+  font-size: 1.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.shell-loader-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
 }
 
 .shell-loader-text {
-  font-size: 0.9rem;
-  font-weight: 600;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.shell-skeleton-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  opacity: 0.7;
+}
+
+.shell-skeleton-card {
+  height: 5.5rem;
+  border-radius: 0.85rem;
+  border: 1px solid var(--border-subtle);
+}
+
+@keyframes iqra-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes iqra-shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
 }
 
 .shell-error-box {

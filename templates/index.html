@@ -25,8 +25,33 @@
        hx-swap="innerHTML"
        hx-indicator="#global-indicator">
     <div id="shell-initial-loader" class="shell-loader" role="status" aria-live="polite">
-      <div class="shell-loader-badge">اقرأ</div>
-      <div class="shell-loader-text">Memuat Iqra Digital Mushaf...</div>
+      <div class="shell-skeleton-topbar" aria-hidden="true">
+        <div class="shell-skeleton-brand">
+          <span class="shell-loader-badge-sm">اقرأ</span>
+          <span class="shell-skeleton-line shell-skeleton-w-title"></span>
+        </div>
+        <div class="shell-skeleton-actions">
+          <span class="shell-skeleton-pill"></span>
+          <span class="shell-skeleton-pill"></span>
+        </div>
+      </div>
+
+      <div class="shell-loader-body">
+        <div class="shell-loader-card">
+          <div class="shell-loader-emblem">
+            <span class="shell-spinner-ring" aria-hidden="true"></span>
+            <div class="shell-loader-badge">اقرأ</div>
+          </div>
+          <div class="shell-loader-title">Iqra Digital Mushaf</div>
+          <div class="shell-loader-text">Memuat halaman &amp; audio pelafalan...</div>
+        </div>
+
+        <div class="shell-skeleton-grid" aria-hidden="true">
+          <div class="shell-skeleton-card"></div>
+          <div class="shell-skeleton-card"></div>
+          <div class="shell-skeleton-card"></div>
+        </div>
+      </div>
     </div>
   </div>
 </body>
