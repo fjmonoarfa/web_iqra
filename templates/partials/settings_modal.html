@@ -6,14 +6,14 @@
               class="icon-btn"
               style="min-height:32px; padding:0.2rem 0.55rem;"
               hx-get="/hx/close-modal"
-              hx-target="#modal-root"
+              hx-target="#modal-container"
               hx-swap="innerHTML">
         ✕
       </button>
     </div>
 
     <form hx-post="/hx/settings"
-          hx-target="#app-main"
+          hx-target="#main-content"
           hx-swap="innerHTML">
       {% if current_jilid and current_halaman %}
         <input type="hidden" name="current_jilid" value="{{ current_jilid }}">
@@ -112,7 +112,7 @@
         <button type="button"
                 class="pill-btn"
                 hx-get="/hx/close-modal"
-                hx-target="#modal-root"
+                hx-target="#modal-container"
                 hx-swap="innerHTML">
           Batal
         </button>

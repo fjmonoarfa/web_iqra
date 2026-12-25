@@ -193,14 +193,40 @@ mod tests {
     async fn test_home_tribute_and_htmx_flows() {
         let (app, _tmp) = test_app();
 
-        // First open includes tribute modal
-        let res = app
+        // Mode 1: Direct browser load (!HX-Request) returns Layer 1 (index.html)
+        let res_l1 = app
             .clone()
             .oneshot(Request::builder().uri("/").body(Body::empty()).unwrap())
             .await
             .unwrap();
+        assert_eq!(res_l1.status(), StatusCode::OK);
+        assert_eq!(
+            res_l1.headers().get("vary").unwrap().to_str().unwrap(),
+            "HX-Request, HX-Target"
+        );
+        let html_l1 = body_str(res_l1).await;
+        assert!(html_l1.contains(r#"id="app-shell""#));
+        assert!(html_l1.contains(r#"hx-get="/""#));
+        assert!(html_l1.contains(r#"id="shell-initial-loader""#));
+
+        // Mode 2: Shell hydration (HX-Request: true, HX-Target: app-shell) includes tribute modal on first open
+        let res = app
+            .clone()
+            .oneshot(
+                Request::builder()
+                    .uri("/")
+                    .header("hx-request", "true")
+                    .header("hx-target", "app-shell")
+                    .body(Body::empty())
+                    .unwrap(),
+            )
+            .await
+            .unwrap();
         assert_eq!(res.status(), StatusCode::OK);
         let html = body_str(res).await;
+        assert!(html.contains(r#"id="main-content""#));
+        assert!(html.contains(r#"id="modal-container""#));
+        assert!(html.contains(r#"id="toast-container""#));
         assert!(html.contains("Mengenang Jasa K.H. As'ad Humam"));
         assert!(html.contains("Histori Belajar Terbaru"));
         assert!(!html.contains("Buku PDF Iqra"));
@@ -222,19 +248,36 @@ mod tests {
         // Second open does not auto-open modal
         let res2 = app
             .clone()
-            .oneshot(Request::builder().uri("/").body(Body::empty()).unwrap())
+            .oneshot(
+                Request::builder()
+                    .uri("/")
+                    .header("hx-request", "true")
+                    .header("hx-target", "app-shell")
+                    .body(Body::empty())
+                    .unwrap(),
+            )
             .await
             .unwrap();
         let html2 = body_str(res2).await;
         assert!(!html2.contains("Mengenang Jasa K.H. As'ad Humam"));
 
-        // Reader & status & note -> visible in /histori
+        // Mode 3: In-app navigation (HX-Request: true, HX-Target: main-content) returns only fragment
         let res_r = app
             .clone()
-            .oneshot(Request::builder().uri("/belajar/1/3").body(Body::empty()).unwrap())
+            .oneshot(
+                Request::builder()
+                    .uri("/belajar/1/3")
+                    .header("hx-request", "true")
+                    .header("hx-target", "main-content")
+                    .body(Body::empty())
+                    .unwrap(),
+            )
             .await
             .unwrap();
         assert_eq!(res_r.status(), StatusCode::OK);
+        let r_html = body_str(res_r).await;
+        assert!(!r_html.contains(r#"id="app-shell""#));
+        assert!(!r_html.contains(r#"id="main-content""#));
 
         let res_st = app
             .clone()
@@ -252,7 +295,14 @@ mod tests {
 
         let res_hist = app
             .clone()
-            .oneshot(Request::builder().uri("/histori").body(Body::empty()).unwrap())
+            .oneshot(
+                Request::builder()
+                    .uri("/histori")
+                    .header("hx-request", "true")
+                    .header("hx-target", "main-content")
+                    .body(Body::empty())
+                    .unwrap(),
+            )
             .await
             .unwrap();
         let h_html = body_str(res_hist).await;

@@ -3,7 +3,7 @@
     <div class="toolbar-group">
       <a href="/"
          hx-get="/"
-         hx-target="#app-main"
+         hx-target="#main-content"
          hx-push-url="true"
          class="icon-btn"
          title="Kembali ke Beranda">
@@ -12,7 +12,7 @@
       <button type="button"
               class="pill-btn"
               hx-get="/hx/drawer/{{ current_jilid }}?current={{ current_halaman }}"
-              hx-target="#modal-root"
+              hx-target="#modal-container"
               hx-swap="innerHTML">
         <span>☰</span>
         <span>{{ meta.judul }} • Hal. {{ current_halaman }}</span>
@@ -45,7 +45,7 @@
               class="icon-btn"
               title="Pengaturan Baca"
               hx-get="/hx/settings?current_jilid={{ current_jilid }}&current_halaman={{ current_halaman }}"
-              hx-target="#modal-root"
+              hx-target="#modal-container"
               hx-swap="innerHTML">
         ⚙
       </button>
@@ -66,7 +66,7 @@
         <button type="button"
                 class="mode-badge {% if settings.interaction_mode == 'pointer' %}ustadz{% endif %}"
                 hx-get="/hx/settings?current_jilid={{ current_jilid }}&current_halaman={{ current_halaman }}"
-                hx-target="#modal-root"
+                hx-target="#modal-container"
                 hx-swap="innerHTML"
                 title="Klik untuk ubah mode interaksi">
           {% if settings.interaction_mode == 'pointer' %}
@@ -131,7 +131,7 @@
     {% if next_link %}
       <a href="/belajar/{{ next_link.0 }}/{{ next_link.1 }}"
          hx-get="/belajar/{{ next_link.0 }}/{{ next_link.1 }}"
-         hx-target="#app-main"
+         hx-target="#main-content"
          hx-push-url="true"
          class="pill-btn"
          title="Halaman Berikutnya">
@@ -154,7 +154,7 @@
               class="pill-btn {% if page_status == 'lulus' %}pill-btn-lulus{% endif %}"
               hx-post="/hx/page-status/{{ current_jilid }}/{{ current_halaman }}"
               hx-vals='{"status": "lulus"}'
-              hx-target="#app-main"
+              hx-target="#main-content"
               hx-swap="innerHTML">
         <span>✓</span> <span>Lulus</span>
       </button>
@@ -163,7 +163,7 @@
               class="pill-btn {% if page_status == 'repeat' %}pill-btn-repeat{% endif %}"
               hx-post="/hx/page-status/{{ current_jilid }}/{{ current_halaman }}"
               hx-vals='{"status": "repeat"}'
-              hx-target="#app-main"
+              hx-target="#main-content"
               hx-swap="innerHTML"
               title="Tandai Perlu Latihan Ulang">
         <span>↻</span> <span class="btn-label-hide-sm">Ulang</span>
@@ -173,7 +173,7 @@
     {% if prev_link %}
       <a href="/belajar/{{ prev_link.0 }}/{{ prev_link.1 }}"
          hx-get="/belajar/{{ prev_link.0 }}/{{ prev_link.1 }}"
-         hx-target="#app-main"
+         hx-target="#main-content"
          hx-push-url="true"
          class="pill-btn"
          title="Halaman Sebelumnya">

@@ -6,7 +6,7 @@
               class="icon-btn"
               style="min-height:32px; padding:0.2rem 0.55rem;"
               hx-get="/hx/close-modal"
-              hx-target="#modal-root"
+              hx-target="#modal-container"
               hx-swap="innerHTML">
         ✕
       </button>
@@ -18,7 +18,7 @@
                 class="pill-btn"
                 style="min-height:32px; padding:0.25rem 0.6rem; font-size:0.78rem; {% if m.jilid == meta.jilid %}background:{{ m.warna }}; color:#fff; border-color:{{ m.warna }};{% endif %}"
                 hx-get="/hx/drawer/{{ m.jilid }}?current={% if m.jilid == meta.jilid %}{{ current_hal }}{% else %}0{% endif %}"
-                hx-target="#modal-root"
+                hx-target="#modal-container"
                 hx-swap="innerHTML">
           J{{ m.jilid }}
         </button>
@@ -38,7 +38,7 @@
       {% for t in tiles %}
         <a href="/belajar/{{ meta.jilid }}/{{ t.halaman }}"
            hx-get="/belajar/{{ meta.jilid }}/{{ t.halaman }}"
-           hx-target="#app-main"
+           hx-target="#main-content"
            hx-push-url="true"
            class="page-tile status-{{ t.status }} {% if t.is_current %}current{% endif %}"
            title="{{ t.judul }}">

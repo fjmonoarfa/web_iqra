@@ -1,13 +1,13 @@
 <header class="top-bar">
   <div class="top-bar-inner">
-    <a href="/" hx-get="/" hx-target="#app-main" hx-push-url="true" class="brand-link">
+    <a href="/" hx-get="/" hx-target="#main-content" hx-push-url="true" class="brand-link">
       <span class="brand-badge">اقرأ</span>
       <span>Iqra Digital Mushaf</span>
     </a>
     <div class="toolbar-group">
       {% if current_user %}
       <button type="button" class="pill-btn" title="{{ current_user.email }}" hx-get="/hx/account"
-        hx-target="#modal-root" hx-swap="innerHTML">
+        hx-target="#modal-container" hx-swap="innerHTML">
         👤 {{ current_user_first_name }}
       </button>
       {% else %}
@@ -17,7 +17,7 @@
       {% include "partials/font_controls.html" %}
       {% include "partials/theme_button.html" %}
       <button type="button" class="icon-btn" title="Pengaturan" hx-get="/hx/settings?current_view=home"
-        hx-target="#modal-root" hx-swap="innerHTML">
+        hx-target="#modal-container" hx-swap="innerHTML">
         ⚙
       </button>
     </div>
@@ -35,7 +35,7 @@
     </div>
     <div class="hero-actions">
       <a href="/belajar/{{ settings.last_jilid }}/{{ settings.last_halaman }}"
-        hx-get="/belajar/{{ settings.last_jilid }}/{{ settings.last_halaman }}" hx-target="#app-main" hx-push-url="true"
+        hx-get="/belajar/{{ settings.last_jilid }}/{{ settings.last_halaman }}" hx-target="#main-content" hx-push-url="true"
         class="pill-btn pill-btn-primary">
         ▶ Lanjutkan Jilid {{ settings.last_jilid }} • Hal. {{ settings.last_halaman }}
       </a>
@@ -46,16 +46,16 @@
     <span class="stat-chip">
       ✓ Progres Total: <strong>{{ total_lulus }} / {{ total_pages }}</strong> Halaman Lulus
     </span>
-    <a href="/makhraj" hx-get="/makhraj" hx-target="#app-main" hx-push-url="true" class="stat-chip">
+    <a href="/makhraj" hx-get="/makhraj" hx-target="#main-content" hx-push-url="true" class="stat-chip">
       🗣 Panduan Makhraj Dasar (28 Huruf)
     </a>
-    <a href="/ulang" hx-get="/ulang" hx-target="#app-main" hx-push-url="true" class="stat-chip">
+    <a href="/ulang" hx-get="/ulang" hx-target="#main-content" hx-push-url="true" class="stat-chip">
       ↻ Perlu Latihan Ulang ({{ repeat_count }})
     </a>
-    <a href="/histori" hx-get="/histori" hx-target="#app-main" hx-push-url="true" class="stat-chip">
+    <a href="/histori" hx-get="/histori" hx-target="#main-content" hx-push-url="true" class="stat-chip">
       📜 Histori Belajar
     </a>
-    <button type="button" class="stat-chip" hx-get="/hx/tribute" hx-target="#modal-root" hx-swap="innerHTML">
+    <button type="button" class="stat-chip" hx-get="/hx/tribute" hx-target="#modal-container" hx-swap="innerHTML">
       🕌 Histori &amp; Penghormatan
     </button>
   </div>
@@ -81,7 +81,7 @@
           <div class="progress-fill" style="width: {{ card.progress_pct }}%; background-color: {{ card.warna }};"></div>
         </div>
         <div class="jilid-card-actions">
-          <a href="/belajar/{{ card.jilid }}/1" hx-get="/belajar/{{ card.jilid }}/1" hx-target="#app-main"
+          <a href="/belajar/{{ card.jilid }}/1" hx-get="/belajar/{{ card.jilid }}/1" hx-target="#main-content"
             hx-push-url="true" class="pill-btn pill-btn-primary"
             style="flex: 1; background-color: {{ card.warna }}; border-color: {{ card.warna }};">
             {% if settings.last_jilid == card.jilid %}
@@ -90,7 +90,7 @@
             Mulai Jilid {{ card.jilid }}
             {% endif %}
           </a>
-          <button type="button" class="pill-btn" hx-get="/hx/drawer/{{ card.jilid }}" hx-target="#modal-root"
+          <button type="button" class="pill-btn" hx-get="/hx/drawer/{{ card.jilid }}" hx-target="#modal-container"
             hx-swap="innerHTML">
             Daftar Hal.
           </button>
@@ -118,7 +118,7 @@
         {% set google_btn_label = 'Masuk dengan Google' %}
         {% include "partials/google_btn.html" %}
         {% endif %}
-        <a href="/histori" hx-get="/histori" hx-target="#app-main" hx-push-url="true" class="pill-btn pill-btn-primary"
+        <a href="/histori" hx-get="/histori" hx-target="#main-content" hx-push-url="true" class="pill-btn pill-btn-primary"
           style="min-height:34px; font-size:0.8rem;">
           Lihat Semua →
         </a>
@@ -145,7 +145,7 @@
         <em>Allahummaghfirlahu warhamhu wa'afihi wa'fu 'anhu.</em>
       </p>
     </div>
-    <button type="button" class="pill-btn" hx-get="/hx/tribute" hx-target="#modal-root" hx-swap="innerHTML">
+    <button type="button" class="pill-btn" hx-get="/hx/tribute" hx-target="#modal-container" hx-swap="innerHTML">
       Baca Sejarah Lengkap
     </button>
   </section>

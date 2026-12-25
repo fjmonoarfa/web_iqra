@@ -172,15 +172,67 @@
     playUrlOrFallback(d.url, d.tts, el, d.speed || window.IQRA_AUDIO_SPEED);
   });
 
+  // Inject CSRF token on all HTMX requests
+  document.addEventListener('htmx:configRequest', function (evt) {
+    const meta = document.querySelector('meta[name="csrf-token"]');
+    if (meta && meta.content) {
+      evt.detail.headers['X-CSRFToken'] = meta.content;
+    }
+  });
+
+  // Re-initialize Alpine.js safely after every HTMX swap (if Alpine is present)
+  function initAlpineTreeSafely(el) {
+    if (window.Alpine && typeof window.Alpine.initTree === 'function') {
+      try {
+        window.Alpine.initTree(el || document.body);
+      } catch (e) {}
+    }
+  }
+  document.addEventListener('htmx:load', function (evt) {
+    initAlpineTreeSafely(evt.detail && evt.detail.elt);
+  });
+  document.addEventListener('htmx:afterSwap', function (evt) {
+    initAlpineTreeSafely(evt.detail && evt.detail.target);
+  });
+
+  // Layer 1 shell hydration error and timeout fallback
+  function renderShellError(msg) {
+    const shell = document.getElementById('app-shell');
+    if (!shell) return;
+    shell.innerHTML =
+      '<div class="shell-loader"><div class="shell-error-box">' +
+      '<div class="shell-loader-badge">اقرأ</div>' +
+      '<div class="shell-loader-text">' + msg + '</div>' +
+      '<button type="button" class="pill-btn pill-btn-primary" data-iqra-action="reload-shell">Muat Ulang</button>' +
+      '</div></div>';
+  }
+
+  document.addEventListener('htmx:responseError', function (evt) {
+    if (evt.detail && evt.detail.target && evt.detail.target.id === 'app-shell') {
+      renderShellError('Gagal memuat halaman. Silakan coba lagi.');
+    }
+  });
+  document.addEventListener('htmx:sendError', function (evt) {
+    if (evt.detail && evt.detail.target && evt.detail.target.id === 'app-shell') {
+      renderShellError('Koneksi terputus saat memuat aplikasi.');
+    }
+  });
+  setTimeout(function () {
+    const loader = document.getElementById('shell-initial-loader');
+    if (loader) {
+      renderShellError('Waktu muat habis. Periksa koneksi Anda.');
+    }
+  }, 8000);
+
   // Delegated UI actions (CSP-safe, no inline onclick handlers)
   document.addEventListener('click', function (evt) {
     const backdrop = evt.target.closest('[data-backdrop-close]');
     if (backdrop && evt.target === backdrop) {
       const mode = backdrop.dataset.backdropClose;
       if (mode === 'ack') {
-        htmx.ajax('POST', '/hx/tribute/ack', { target: '#modal-root', swap: 'innerHTML' });
+        htmx.ajax('POST', '/hx/tribute/ack', { target: '#modal-container', swap: 'innerHTML' });
       } else {
-        htmx.ajax('GET', '/hx/close-modal', { target: '#modal-root', swap: 'innerHTML' });
+        htmx.ajax('GET', '/hx/close-modal', { target: '#modal-container', swap: 'innerHTML' });
       }
       return;
     }
@@ -197,17 +249,19 @@
         window.iqraToggleFullscreen();
       } else if (actionBtn.dataset.iqraAction === 'autoplay') {
         window.iqraToggleAutoPlay();
+      } else if (actionBtn.dataset.iqraAction === 'reload-shell') {
+        window.location.reload();
       }
     }
   });
 
   // Stop audio and close drawer/modal when navigating via HTMX
   document.body.addEventListener('htmx:beforeSwap', function (evt) {
-    if (evt.detail.target && evt.detail.target.id === 'app-main') {
+    if (evt.detail.target && evt.detail.target.id === 'main-content') {
       stopPlayback();
-      const modalRoot = document.getElementById('modal-root');
-      if (modalRoot && modalRoot.innerHTML.trim() !== '') {
-        modalRoot.innerHTML = '';
+      const modalContainer = document.getElementById('modal-container');
+      if (modalContainer && modalContainer.innerHTML.trim() !== '') {
+        modalContainer.innerHTML = '';
       }
     }
   });
@@ -215,9 +269,9 @@
   // Close modal/drawer with Escape key
   document.addEventListener('keydown', function (evt) {
     if (evt.key === 'Escape') {
-      const modalRoot = document.getElementById('modal-root');
-      if (modalRoot && modalRoot.innerHTML.trim() !== '') {
-        modalRoot.innerHTML = '';
+      const modalContainer = document.getElementById('modal-container');
+      if (modalContainer && modalContainer.innerHTML.trim() !== '') {
+        modalContainer.innerHTML = '';
       }
     }
   });

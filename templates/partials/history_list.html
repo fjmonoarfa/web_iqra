@@ -2,7 +2,7 @@
   {% for ev in events %}
     <a href="/belajar/{{ ev.jilid }}/{{ ev.halaman }}"
        hx-get="/belajar/{{ ev.jilid }}/{{ ev.halaman }}"
-       hx-target="#app-main"
+       hx-target="#main-content"
        hx-push-url="true"
        class="tribute-item"
        style="display:flex; align-items:center; justify-content:space-between; gap:0.75rem; border-left-color:{{ ev.warna }};">

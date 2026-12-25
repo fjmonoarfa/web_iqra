@@ -32,8 +32,13 @@ pub struct AppState {
 
 pub type SharedState = Arc<AppState>;
 
-fn is_htmx_main(headers: &HeaderMap) -> bool {
-    let is_hx = headers
+struct HxRequest {
+    is_htmx: bool,
+    target: String,
+}
+
+fn extract_hx(headers: &HeaderMap) -> HxRequest {
+    let is_htmx = headers
         .get("hx-request")
         .and_then(|v| v.to_str().ok())
         .map(|s| s == "true")
@@ -41,8 +46,31 @@ fn is_htmx_main(headers: &HeaderMap) -> bool {
     let target = headers
         .get("hx-target")
         .and_then(|v| v.to_str().ok())
-        .unwrap_or("");
-    is_hx && target == "app-main"
+        .unwrap_or("")
+        .to_string();
+    HxRequest { is_htmx, target }
+}
+
+fn with_htmx_headers(mut resp: Response) -> Response {
+    let headers = resp.headers_mut();
+    headers.insert("Vary", HeaderValue::from_static("HX-Request, HX-Target"));
+    headers.insert(
+        "Cache-Control",
+        HeaderValue::from_static("no-cache, no-store, must-revalidate, max-age=0"),
+    );
+    resp
+}
+
+fn generate_csrf_token() -> String {
+    let mut bytes = [0u8; 16];
+    rand::thread_rng().fill_bytes(&mut bytes);
+    bytes.iter().map(|b| format!("{:02x}", b)).collect()
+}
+
+fn html_escape_text(s: &str) -> String {
+    s.replace('&', "&amp;")
+        .replace('<', "&lt;")
+        .replace('>', "&gt;")
 }
 
 fn get_guest_profile_id(headers: &HeaderMap) -> String {
@@ -94,7 +122,7 @@ fn inject_auth_context(ctx: &mut Context, state: &AppState, headers: &HeaderMap,
 
 fn render_html(state: &AppState, template: &str, ctx: &Context) -> Response {
     match state.tera.render(template, ctx) {
-        Ok(html) => Html(html).into_response(),
+        Ok(html) => with_htmx_headers(Html(html).into_response()),
         Err(e) => {
             tracing::error!("Template error ({}): {:?}", template, e);
             (StatusCode::INTERNAL_SERVER_ERROR, format!("Template error: {}", e)).into_response()
@@ -102,8 +130,57 @@ fn render_html(state: &AppState, template: &str, ctx: &Context) -> Response {
     }
 }
 
+fn render_dual_layer<F>(
+    state: &AppState,
+    headers: &HeaderMap,
+    profile_id: &str,
+    shell_url: &str,
+    page_title: &str,
+    content_template: &str,
+    show_initial_tribute: bool,
+    build_ctx: F,
+) -> Response
+where
+    F: FnOnce() -> Option<Context>,
+{
+    let hx = extract_hx(headers);
+    if !hx.is_htmx {
+        let settings = state.db.get_settings(profile_id);
+        let mut ctx = Context::new();
+        ctx.insert("settings", &settings);
+        ctx.insert("shell_url", shell_url);
+        ctx.insert("page_title", page_title);
+        ctx.insert("csrf_token", &generate_csrf_token());
+        return render_html(state, "index.html", &ctx);
+    }
+
+    let Some(ctx) = build_ctx() else {
+        return StatusCode::NOT_FOUND.into_response();
+    };
+    let active_content = match state.tera.render(content_template, &ctx) {
+        Ok(html) => html,
+        Err(e) => {
+            tracing::error!("Template error ({}): {:?}", content_template, e);
+            return (StatusCode::INTERNAL_SERVER_ERROR, format!("Template error: {}", e))
+                .into_response();
+        }
+    };
+
+    if hx.target == "app-shell" {
+        let mut shell_ctx = Context::new();
+        shell_ctx.insert("active_content", &active_content);
+        shell_ctx.insert("show_initial_tribute", &show_initial_tribute);
+        shell_ctx.insert("page_title", page_title);
+        render_html(state, "shell.html", &shell_ctx)
+    } else {
+        let mut body = format!("<title>{}</title>\n", html_escape_text(page_title));
+        body.push_str(&active_content);
+        with_htmx_headers(Html(body).into_response())
+    }
+}
+
 fn hx_response(html: String, triggers: Option<serde_json::Value>) -> Response {
-    let mut resp = Html(html).into_response();
+    let mut resp = with_htmx_headers(Html(html).into_response());
     if let Some(t) = triggers {
         if let Ok(hv) = HeaderValue::from_str(&t.to_string()) {
             resp.headers_mut().insert("HX-Trigger", hv);
@@ -316,12 +393,17 @@ pub async fn home(
         return complete_google_oauth(&state, &headers, q).await;
     }
     let (profile_id, sess) = get_profile_id(&state, &headers);
-    let ctx = build_home_context(&state, &profile_id, &headers, &sess);
-    if is_htmx_main(&headers) {
-        render_html(&state, "partials/home_content.html", &ctx)
-    } else {
-        render_html(&state, "home.html", &ctx)
-    }
+    let show_tribute = !state.db.get_settings(&profile_id).seen_tribute;
+    render_dual_layer(
+        &state,
+        &headers,
+        &profile_id,
+        "/",
+        "Iqra Digital Mushaf — Beranda (Jilid 1–6)",
+        "partials/home_content.html",
+        show_tribute,
+        || Some(build_home_context(&state, &profile_id, &headers, &sess)),
+    )
 }
 
 pub async fn reader(
@@ -329,53 +411,74 @@ pub async fn reader(
     headers: HeaderMap,
     Path((jilid, halaman)): Path<(i32, i32)>,
 ) -> Response {
-    if get_page_data(&state, jilid, halaman).is_none() {
-        return StatusCode::NOT_FOUND.into_response();
-    }
-    let (profile_id, sess) = get_profile_id(&state, &headers);
-    state.db.touch_page_read(&profile_id, jilid, halaman);
-    let Some(ctx) = build_reader_context(&state, jilid, halaman, &profile_id, &headers, &sess) else {
+    let Some((meta, _)) = get_page_data(&state, jilid, halaman) else {
         return StatusCode::NOT_FOUND.into_response();
     };
-    if is_htmx_main(&headers) {
-        render_html(&state, "partials/reader_content.html", &ctx)
-    } else {
-        render_html(&state, "reader.html", &ctx)
-    }
+    let (profile_id, sess) = get_profile_id(&state, &headers);
+    let shell_url = format!("/belajar/{}/{}", jilid, halaman);
+    let page_title = format!("{} • Halaman {} — Iqra Digital", meta.judul, halaman);
+    render_dual_layer(
+        &state,
+        &headers,
+        &profile_id,
+        &shell_url,
+        &page_title,
+        "partials/reader_content.html",
+        false,
+        || {
+            state.db.touch_page_read(&profile_id, jilid, halaman);
+            build_reader_context(&state, jilid, halaman, &profile_id, &headers, &sess)
+        },
+    )
 }
 
 pub async fn makhraj_page(State(state): State<SharedState>, headers: HeaderMap) -> Response {
     let (profile_id, sess) = get_profile_id(&state, &headers);
-    let settings = state.db.get_settings(&profile_id);
-    let mut ctx = Context::new();
-    ctx.insert("settings", &settings);
-    ctx.insert("letters", &state.makhraj);
-    inject_auth_context(&mut ctx, &state, &headers, &sess);
-    if is_htmx_main(&headers) {
-        render_html(&state, "partials/makhraj_content.html", &ctx)
-    } else {
-        render_html(&state, "makhraj.html", &ctx)
-    }
+    render_dual_layer(
+        &state,
+        &headers,
+        &profile_id,
+        "/makhraj",
+        "Panduan Makhraj 28 Huruf — Iqra Digital",
+        "partials/makhraj_content.html",
+        false,
+        || {
+            let settings = state.db.get_settings(&profile_id);
+            let mut ctx = Context::new();
+            ctx.insert("settings", &settings);
+            ctx.insert("letters", &state.makhraj);
+            inject_auth_context(&mut ctx, &state, &headers, &sess);
+            Some(ctx)
+        },
+    )
 }
 
 pub async fn repeat_list_page(State(state): State<SharedState>, headers: HeaderMap) -> Response {
     let (profile_id, sess) = get_profile_id(&state, &headers);
-    let ctx = build_ulang_context(&state, &profile_id, &headers, &sess);
-    if is_htmx_main(&headers) {
-        render_html(&state, "partials/ulang_content.html", &ctx)
-    } else {
-        render_html(&state, "ulang.html", &ctx)
-    }
+    render_dual_layer(
+        &state,
+        &headers,
+        &profile_id,
+        "/ulang",
+        "Daftar Latihan Ulang — Iqra Digital",
+        "partials/ulang_content.html",
+        false,
+        || Some(build_ulang_context(&state, &profile_id, &headers, &sess)),
+    )
 }
 
 pub async fn histori_page(State(state): State<SharedState>, headers: HeaderMap) -> Response {
     let (profile_id, sess) = get_profile_id(&state, &headers);
-    let ctx = build_histori_context(&state, &profile_id, &headers, &sess);
-    if is_htmx_main(&headers) {
-        render_html(&state, "partials/histori_content.html", &ctx)
-    } else {
-        render_html(&state, "histori.html", &ctx)
-    }
+    render_dual_layer(
+        &state,
+        &headers,
+        &profile_id,
+        "/histori",
+        "Histori Belajar — Iqra Digital",
+        "partials/histori_content.html",
+        false,
+        || Some(build_histori_context(&state, &profile_id, &headers, &sess)),
+    )
 }
 
 // ---------------------------------------------------------------------------
@@ -735,7 +838,7 @@ pub async fn hx_settings_post(
             .unwrap_or_default()
     };
 
-    html.push_str(r#"<div id="modal-root" hx-swap-oob="innerHTML"></div>"#);
+    html.push_str(r#"<div id="modal-container" hx-swap-oob="innerHTML"></div>"#);
     hx_response(html, Some(triggers))
 }
 

@@ -6,7 +6,7 @@
               class="icon-btn"
               style="min-height:32px; padding:0.2rem 0.55rem;"
               hx-get="/hx/close-modal"
-              hx-target="#modal-root"
+              hx-target="#modal-container"
               hx-swap="innerHTML">
         ✕
       </button>
@@ -29,7 +29,7 @@
         <button type="button"
                 class="pill-btn"
                 hx-get="/hx/close-modal"
-                hx-target="#modal-root"
+                hx-target="#modal-container"
                 hx-swap="innerHTML">Tutup</button>
         <button type="submit" class="pill-btn pill-btn-repeat">Keluar Akun</button>
       </form>
@@ -53,7 +53,7 @@
         <button type="button"
                 class="pill-btn"
                 hx-get="/hx/close-modal"
-                hx-target="#modal-root"
+                hx-target="#modal-container"
                 hx-swap="innerHTML">Nanti Saja</button>
         <a href="/auth/google" class="pill-btn pill-btn-primary">Lanjutkan dengan Google</a>
       </div>
@@ -72,7 +72,7 @@
         <button type="button"
                 class="pill-btn pill-btn-primary"
                 hx-get="/hx/close-modal"
-                hx-target="#modal-root"
+                hx-target="#modal-container"
                 hx-swap="innerHTML">Mengerti</button>
       </div>
     {% endif %}

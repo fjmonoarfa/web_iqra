@@ -1,13 +1,13 @@
 <header class="top-bar">
   <div class="top-bar-inner">
-    <a href="/" hx-get="/" hx-target="#app-main" hx-push-url="true" class="brand-link">
+    <a href="/" hx-get="/" hx-target="#main-content" hx-push-url="true" class="brand-link">
       <span class="brand-badge">اقرأ</span>
       <span>← Beranda</span>
     </a>
     <div class="toolbar-group">
       {% include "partials/theme_button.html" %}
       <button type="button" class="icon-btn" title="Pengaturan" hx-get="/hx/settings?current_view=histori"
-        hx-target="#modal-root" hx-swap="innerHTML">
+        hx-target="#modal-container" hx-swap="innerHTML">
         ⚙
       </button>
     </div>
@@ -42,7 +42,7 @@
     <span class="stat-chip">📅 Hari Aktif Mengaji: <strong>{{ history.active_days }}</strong></span>
     <span class="stat-chip">✓ Halaman Lulus: <strong>{{ summary.total_lulus }} / 182</strong></span>
     <a href="/belajar/{{ settings.last_jilid }}/{{ settings.last_halaman }}"
-      hx-get="/belajar/{{ settings.last_jilid }}/{{ settings.last_halaman }}" hx-target="#app-main" hx-push-url="true"
+      hx-get="/belajar/{{ settings.last_jilid }}/{{ settings.last_halaman }}" hx-target="#main-content" hx-push-url="true"
       class="stat-chip">
       ▶ Terakhir: Jilid {{ settings.last_jilid }} • Hal. {{ settings.last_halaman }}
     </a>
@@ -56,7 +56,7 @@
     <p style="margin:0 0 0.5rem; font-weight:700;">Belum ada riwayat aktivitas belajar.</p>
     <p class="eval-box-text" style="margin-bottom:1rem;">Mulai baca Jilid 1–6, lalu setiap halaman dan kelulusan Anda
       akan tercatat otomatis di sini.</p>
-    <a href="/belajar/1/1" hx-get="/belajar/1/1" hx-target="#app-main" hx-push-url="true"
+    <a href="/belajar/1/1" hx-get="/belajar/1/1" hx-target="#main-content" hx-push-url="true"
       class="pill-btn pill-btn-primary">
       Mulai Iqra 1 • Halaman 1
     </a>

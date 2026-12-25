@@ -1,0 +1,10 @@
+<div class="app-shell">
+  <main id="main-content">
+    {{ active_content | safe }}
+  </main>
+</div>
+
+<div id="modal-container">{% if show_initial_tribute %}{% include "partials/tribute_modal.html" %}{% endif %}</div>
+<div id="toast-container" aria-live="polite">
+  <div id="toast-pill" class="toast-pill" role="status"></div>
+</div>
