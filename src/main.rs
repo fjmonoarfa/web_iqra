@@ -76,7 +76,7 @@ async fn security_headers_middleware(req: AxumRequest, next: Next) -> Response {
     resp
 }
 
-pub fn build_router(base_dir: PathBuf, db_path: PathBuf) -> Router {
+pub fn build_state(base_dir: PathBuf, db_path: PathBuf, sync_token: Option<String>) -> SharedState {
     let db = db::Database::open(&db_path)
         .unwrap_or_else(|e| panic!("Failed to open SQLite {}: {}", db_path.display(), e));
     let (jilids, makhraj) = load_all_data(&base_dir);
@@ -84,7 +84,7 @@ pub fn build_router(base_dir: PathBuf, db_path: PathBuf) -> Router {
     let tera = Tera::new(tpl_glob.to_string_lossy().as_ref())
         .unwrap_or_else(|e| panic!("Failed to load Tera templates: {}", e));
 
-    let state: SharedState = Arc::new(AppState {
+    Arc::new(AppState {
         base_dir: base_dir.clone(),
         db,
         tera,
@@ -93,9 +93,12 @@ pub fn build_router(base_dir: PathBuf, db_path: PathBuf) -> Router {
         http_client: reqwest::Client::new(),
         session_secret: auth::load_or_create_secret_key(&base_dir),
         oauth_config: auth::load_google_oauth_config(&base_dir),
-    });
+        sync_token,
+    })
+}
 
-    let static_dir = base_dir.join("static");
+pub fn build_router_with_state(state: SharedState) -> Router {
+    let static_dir = state.base_dir.join("static");
 
     Router::new()
         .route("/", get(handlers::home))
@@ -119,12 +122,23 @@ pub fn build_router(base_dir: PathBuf, db_path: PathBuf) -> Router {
         .route("/auth/logout", post(handlers::auth_logout))
         .route("/api/audio/:jilid/:halaman/:file", get(handlers::serve_block_audio))
         .route("/api/audio/makhraj/:file", get(handlers::serve_makhraj_audio))
+        .route("/api/internal/sync/export", get(handlers::api_sync_export))
+        .route("/api/internal/sync/import", post(handlers::api_sync_import))
         .route("/manifest.json", get(handlers::serve_manifest))
         .route("/sw.js", get(handlers::serve_sw))
         .nest_service("/static", ServeDir::new(static_dir))
         .layer(middleware::from_fn(security_headers_middleware))
         .layer(TraceLayer::new_for_http())
         .with_state(state)
+}
+
+pub fn build_router(base_dir: PathBuf, db_path: PathBuf) -> Router {
+    let sync_token = std::env::var("IQRA_SYNC_TOKEN")
+        .ok()
+        .map(|s| s.trim().to_string())
+        .filter(|s| !s.is_empty());
+    let state = build_state(base_dir, db_path, sync_token);
+    build_router_with_state(state)
 }
 
 #[tokio::main]
@@ -146,7 +160,30 @@ async fn main() {
         .and_then(|p| p.parse().ok())
         .unwrap_or(9090);
 
-    let app = build_router(base_dir, db_path);
+    let sync_token = std::env::var("IQRA_SYNC_TOKEN")
+        .ok()
+        .map(|s| s.trim().to_string())
+        .filter(|s| !s.is_empty());
+    let sync_peer = std::env::var("IQRA_SYNC_PEER")
+        .ok()
+        .map(|s| s.trim().to_string())
+        .filter(|s| !s.is_empty());
+
+    let state = build_state(base_dir, db_path, sync_token.clone());
+
+    if let (Some(peer), Some(token)) = (sync_peer, sync_token) {
+        let sync_state = state.clone();
+        tracing::info!("2-way peer sync enabled against {}", peer);
+        tokio::spawn(async move {
+            tokio::time::sleep(std::time::Duration::from_secs(5)).await;
+            loop {
+                handlers::run_sync_cycle(&sync_state, &peer, &token).await;
+                tokio::time::sleep(std::time::Duration::from_secs(60)).await;
+            }
+        });
+    }
+
+    let app = build_router_with_state(state);
     let addr = format!("0.0.0.0:{}", port);
     tracing::info!("Iqra Digital Mushaf (Rust) listening on http://{}", addr);
 
@@ -456,5 +493,78 @@ mod tests {
         assert!(h.get("permissions-policy").is_some());
         assert_eq!(h.get("x-content-type-options").unwrap(), "nosniff");
         assert!(h.get("strict-transport-security").is_some());
+    }
+
+    #[tokio::test]
+    async fn test_two_way_sync_merge_and_auth() {
+        let tmp_a = NamedTempFile::new().unwrap();
+        let tmp_b = NamedTempFile::new().unwrap();
+        let base_dir = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
+
+        let state_a = build_state(
+            base_dir.clone(),
+            tmp_a.path().to_path_buf(),
+            Some("secret-sync-token".to_string()),
+        );
+        let state_b = build_state(
+            base_dir,
+            tmp_b.path().to_path_buf(),
+            Some("secret-sync-token".to_string()),
+        );
+
+        // Record progress on A
+        state_a.db.set_page_status("default", 1, 5, "lulus");
+        state_a.db.update_settings("default", &[("theme", "dark")]);
+
+        let app_a = build_router_with_state(state_a.clone());
+        let app_b = build_router_with_state(state_b.clone());
+
+        // Unauthorized request -> 403
+        let unauth = app_a
+            .clone()
+            .oneshot(
+                Request::builder()
+                    .uri("/api/internal/sync/export")
+                    .body(Body::empty())
+                    .unwrap(),
+            )
+            .await
+            .unwrap();
+        assert_eq!(unauth.status(), StatusCode::FORBIDDEN);
+
+        // Authorized export from A
+        let exp_res = app_a
+            .oneshot(
+                Request::builder()
+                    .uri("/api/internal/sync/export")
+                    .header("authorization", "Bearer secret-sync-token")
+                    .body(Body::empty())
+                    .unwrap(),
+            )
+            .await
+            .unwrap();
+        assert_eq!(exp_res.status(), StatusCode::OK);
+        let json_body = body_str(exp_res).await;
+
+        // Import into B
+        let imp_res = app_b
+            .oneshot(
+                Request::builder()
+                    .method("POST")
+                    .uri("/api/internal/sync/import")
+                    .header("authorization", "Bearer secret-sync-token")
+                    .header("content-type", "application/json")
+                    .body(Body::from(json_body))
+                    .unwrap(),
+            )
+            .await
+            .unwrap();
+        assert_eq!(imp_res.status(), StatusCode::OK);
+
+        // Verify B now has A's progress and settings
+        let b_prog = state_b.db.get_page_progress("default", 1, 5);
+        assert_eq!(b_prog.status, "lulus");
+        let b_set = state_b.db.get_settings("default");
+        assert_eq!(b_set.theme, "dark");
     }
 }

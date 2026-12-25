@@ -7,11 +7,11 @@ use crate::db::Database;
 use crate::models::{
     EnrichedHistoryEvent, EnrichedHistorySummary, GoogleOAuthConfig, JilidCardView, JilidFile,
     JilidMeta, MakhrajItem, PageData, PageTileView, RepeatItemView, SessionData, SessionUser,
-    UserSettings,
+    SyncPayload, UserSettings,
 };
 use axum::extract::{Form, Path, Query, State};
 use axum::http::{header, HeaderMap, HeaderValue, StatusCode};
-use axum::response::{Html, IntoResponse, Redirect, Response};
+use axum::response::{Html, IntoResponse, Json, Redirect, Response};
 use rand::RngCore;
 use serde::Deserialize;
 use std::collections::HashMap;
@@ -28,6 +28,7 @@ pub struct AppState {
     pub http_client: reqwest::Client,
     pub session_secret: Vec<u8>,
     pub oauth_config: Option<GoogleOAuthConfig>,
+    pub sync_token: Option<String>,
 }
 
 pub type SharedState = Arc<AppState>;
@@ -1209,5 +1210,215 @@ pub async fn serve_sw(State(state): State<SharedState>) -> Response {
             resp
         }
         Err(_) => StatusCode::NOT_FOUND.into_response(),
+    }
+}
+
+// ---------------------------------------------------------------------------
+// Internal 2-Way Sync API (Bearer Token Protected)
+// ---------------------------------------------------------------------------
+
+#[derive(Deserialize, Default)]
+pub struct SyncExportQuery {
+    pub since: Option<String>,
+}
+
+fn constant_time_eq(a: &[u8], b: &[u8]) -> bool {
+    if a.len() != b.len() {
+        return false;
+    }
+    let mut diff = 0u8;
+    for (&x, &y) in a.iter().zip(b.iter()) {
+        diff |= x ^ y;
+    }
+    diff == 0
+}
+
+fn is_sync_authorized(state: &AppState, headers: &HeaderMap) -> bool {
+    let Some(ref expected) = state.sync_token else {
+        return false;
+    };
+    if expected.is_empty() {
+        return false;
+    }
+    let Some(auth) = headers.get(header::AUTHORIZATION).and_then(|v| v.to_str().ok()) else {
+        return false;
+    };
+    let Some(provided) = auth.strip_prefix("Bearer ") else {
+        return false;
+    };
+    constant_time_eq(provided.trim().as_bytes(), expected.as_bytes())
+}
+
+fn is_safe_audio_rel(rel: &str) -> bool {
+    !rel.is_empty()
+        && !rel.starts_with('/')
+        && !rel.starts_with('\\')
+        && !rel.contains("..")
+        && !rel.contains('\\')
+        && rel.ends_with(".mp3")
+}
+
+fn list_audio_rel_paths(base_dir: &std::path::Path) -> Vec<String> {
+    let audio_root = base_dir.join("static").join("audio");
+    let mut out = Vec::new();
+    let Ok(subdirs) = std::fs::read_dir(&audio_root) else {
+        return out;
+    };
+    for entry in subdirs.flatten() {
+        let p = entry.path();
+        if p.is_dir() {
+            let dir_name = entry.file_name().to_string_lossy().to_string();
+            if let Ok(files) = std::fs::read_dir(&p) {
+                for f in files.flatten() {
+                    let fp = f.path();
+                    if fp.is_file() {
+                        let fname = f.file_name().to_string_lossy().to_string();
+                        let rel = format!("{}/{}", dir_name, fname);
+                        if is_safe_audio_rel(&rel) {
+                            out.push(rel);
+                        }
+                    }
+                }
+            }
+        }
+    }
+    out
+}
+
+pub async fn api_sync_export(
+    State(state): State<SharedState>,
+    headers: HeaderMap,
+    Query(q): Query<SyncExportQuery>,
+) -> Response {
+    if !is_sync_authorized(&state, &headers) {
+        return StatusCode::FORBIDDEN.into_response();
+    }
+    match state.db.export_sync_data(q.since.as_deref()) {
+        Ok(mut payload) => {
+            payload.audio_files = list_audio_rel_paths(&state.base_dir);
+            Json(payload).into_response()
+        }
+        Err(e) => {
+            tracing::error!("Sync export failed: {:?}", e);
+            StatusCode::INTERNAL_SERVER_ERROR.into_response()
+        }
+    }
+}
+
+pub async fn api_sync_import(
+    State(state): State<SharedState>,
+    headers: HeaderMap,
+    Json(payload): Json<SyncPayload>,
+) -> Response {
+    if !is_sync_authorized(&state, &headers) {
+        return StatusCode::FORBIDDEN.into_response();
+    }
+    match state.db.import_sync_data(&payload) {
+        Ok(merged) => Json(serde_json::json!({ "ok": true, "merged": merged })).into_response(),
+        Err(e) => {
+            tracing::error!("Sync import failed: {:?}", e);
+            StatusCode::INTERNAL_SERVER_ERROR.into_response()
+        }
+    }
+}
+
+pub async fn run_sync_cycle(state: &AppState, peer_base: &str, token: &str) {
+    let peer = peer_base.trim_end_matches('/');
+    let last_pull = state.db.get_sync_meta("last_pull_at");
+    let mut export_url = format!("{}/api/internal/sync/export", peer);
+    if let Some(ref ts) = last_pull {
+        if !ts.is_empty() {
+            let encoded = url::form_urlencoded::byte_serialize(ts.as_bytes()).collect::<String>();
+            export_url.push_str(&format!("?since={}", encoded));
+        }
+    }
+
+    let pull_res = state
+        .http_client
+        .get(&export_url)
+        .bearer_auth(token)
+        .timeout(std::time::Duration::from_secs(15))
+        .send()
+        .await;
+
+    match pull_res {
+        Ok(resp) if resp.status().is_success() => {
+            if let Ok(payload) = resp.json::<SyncPayload>().await {
+                let server_time = payload.server_time.clone();
+                let audio_files = payload.audio_files.clone();
+                if let Err(e) = state.db.import_sync_data(&payload) {
+                    tracing::warn!("Sync pull merge error: {:?}", e);
+                } else if !server_time.is_empty() {
+                    state.db.set_sync_meta("last_pull_at", &server_time);
+                }
+
+                for rel in audio_files {
+                    if !is_safe_audio_rel(&rel) {
+                        continue;
+                    }
+                    let local_path = state.base_dir.join("static").join("audio").join(&rel);
+                    if local_path.exists() {
+                        continue;
+                    }
+                    let audio_url = format!("{}/static/audio/{}", peer, rel);
+                    if let Ok(ares) = state
+                        .http_client
+                        .get(&audio_url)
+                        .timeout(std::time::Duration::from_secs(15))
+                        .send()
+                        .await
+                    {
+                        if ares.status().is_success() {
+                            if let Ok(bytes) = ares.bytes().await {
+                                if let Some(parent) = local_path.parent() {
+                                    let _ = tokio::fs::create_dir_all(parent).await;
+                                }
+                                let _ = tokio::fs::write(&local_path, &bytes).await;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        Ok(resp) => {
+            tracing::warn!("Sync pull from {} returned HTTP {}", peer, resp.status());
+        }
+        Err(e) => {
+            tracing::warn!("Sync pull from {} failed: {}", peer, e);
+        }
+    }
+
+    let last_push = state.db.get_sync_meta("last_push_at");
+    if let Ok(local_payload) = state.db.export_sync_data(last_push.as_deref()) {
+        let has_rows = !local_payload.users.is_empty()
+            || !local_payload.user_settings.is_empty()
+            || !local_payload.page_progress.is_empty()
+            || !local_payload.flagged_blocks.is_empty()
+            || !local_payload.learning_history.is_empty();
+        if has_rows {
+            let push_time = local_payload.server_time.clone();
+            let import_url = format!("{}/api/internal/sync/import", peer);
+            match state
+                .http_client
+                .post(&import_url)
+                .bearer_auth(token)
+                .json(&local_payload)
+                .timeout(std::time::Duration::from_secs(15))
+                .send()
+                .await
+            {
+                Ok(resp) if resp.status().is_success() => {
+                    if !push_time.is_empty() {
+                        state.db.set_sync_meta("last_push_at", &push_time);
+                    }
+                }
+                Ok(resp) => {
+                    tracing::warn!("Sync push to {} returned HTTP {}", peer, resp.status());
+                }
+                Err(e) => {
+                    tracing::warn!("Sync push to {} failed: {}", peer, e);
+                }
+            }
+        }
     }
 }

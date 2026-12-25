@@ -200,3 +200,62 @@ pub struct GoogleOAuthConfig {
     pub token_uri: String,
     pub redirect_uris: Vec<String>,
 }
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct SyncUserRow {
+    pub google_sub: String,
+    pub email: String,
+    pub name: String,
+    pub picture: String,
+    pub created_at: String,
+    pub last_login_at: String,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct SyncSettingRow {
+    pub profile_id: String,
+    pub key: String,
+    pub value: String,
+    pub updated_at: String,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct SyncProgressRow {
+    pub profile_id: String,
+    pub jilid: i32,
+    pub halaman: i32,
+    pub status: String,
+    pub note: String,
+    pub updated_at: String,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct SyncFlagRow {
+    pub profile_id: String,
+    pub jilid: i32,
+    pub halaman: i32,
+    pub block_id: String,
+    pub created_at: String,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct SyncHistoryRow {
+    pub profile_id: String,
+    pub jilid: i32,
+    pub halaman: i32,
+    pub action: String,
+    pub detail: String,
+    pub created_at: String,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, Default)]
+pub struct SyncPayload {
+    pub server_time: String,
+    pub users: Vec<SyncUserRow>,
+    pub user_settings: Vec<SyncSettingRow>,
+    pub page_progress: Vec<SyncProgressRow>,
+    pub flagged_blocks: Vec<SyncFlagRow>,
+    pub learning_history: Vec<SyncHistoryRow>,
+    #[serde(default)]
+    pub audio_files: Vec<String>,
+}

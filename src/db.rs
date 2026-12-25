@@ -1,5 +1,7 @@
 use crate::models::{
-    AllSummary, LearningHistoryEvent, LearningHistorySummary, PageProgress, RepeatRow, UserSettings,
+    AllSummary, LearningHistoryEvent, LearningHistorySummary, PageProgress, RepeatRow,
+    SyncFlagRow, SyncHistoryRow, SyncPayload, SyncProgressRow, SyncSettingRow, SyncUserRow,
+    UserSettings,
 };
 use rusqlite::{params, Connection, OptionalExtension};
 use std::collections::{HashMap, HashSet};
@@ -72,8 +74,18 @@ impl Database {
 
             CREATE INDEX IF NOT EXISTS idx_history_profile_time
             ON learning_history (profile_id, created_at DESC, id DESC);
+
+            CREATE TABLE IF NOT EXISTS sync_meta (
+                key TEXT PRIMARY KEY,
+                value TEXT NOT NULL
+            );
             ",
-        )
+        )?;
+        let _ = conn.execute(
+            "ALTER TABLE user_settings ADD COLUMN updated_at TEXT DEFAULT ''",
+            [],
+        );
+        Ok(())
     }
 
     pub fn get_settings(&self, profile_id: &str) -> UserSettings {
@@ -123,9 +135,11 @@ impl Database {
             for (k, v) in updates {
                 let _ = conn.execute(
                     "
-                    INSERT INTO user_settings (profile_id, key, value)
-                    VALUES (?1, ?2, ?3)
-                    ON CONFLICT(profile_id, key) DO UPDATE SET value = excluded.value
+                    INSERT INTO user_settings (profile_id, key, value, updated_at)
+                    VALUES (?1, ?2, ?3, CURRENT_TIMESTAMP)
+                    ON CONFLICT(profile_id, key) DO UPDATE SET
+                        value = excluded.value,
+                        updated_at = CURRENT_TIMESTAMP
                     ",
                     params![profile_id, k, v],
                 );
@@ -439,5 +453,252 @@ impl Database {
             "UPDATE learning_history SET profile_id = ?1 WHERE profile_id = ?2",
             params![target_profile_id, guest_profile_id],
         );
+    }
+
+    pub fn get_sync_meta(&self, key: &str) -> Option<String> {
+        let conn = self.conn.lock().unwrap();
+        conn.query_row(
+            "SELECT value FROM sync_meta WHERE key = ?1",
+            params![key],
+            |r| r.get(0),
+        )
+        .optional()
+        .ok()
+        .flatten()
+    }
+
+    pub fn set_sync_meta(&self, key: &str, value: &str) {
+        let conn = self.conn.lock().unwrap();
+        let _ = conn.execute(
+            "INSERT INTO sync_meta (key, value) VALUES (?1, ?2) ON CONFLICT(key) DO UPDATE SET value = excluded.value",
+            params![key, value],
+        );
+    }
+
+    pub fn export_sync_data(&self, since: Option<&str>) -> Result<SyncPayload, rusqlite::Error> {
+        let conn = self.conn.lock().unwrap();
+        let server_time: String = conn.query_row("SELECT datetime('now')", [], |r| r.get(0))?;
+        let since_val = since.unwrap_or("").trim();
+
+        let mut users = Vec::new();
+        {
+            let mut stmt = if since_val.is_empty() {
+                conn.prepare("SELECT google_sub, email, name, picture, COALESCE(created_at, ''), COALESCE(last_login_at, '') FROM users")?
+            } else {
+                conn.prepare("SELECT google_sub, email, name, picture, COALESCE(created_at, ''), COALESCE(last_login_at, '') FROM users WHERE COALESCE(last_login_at, '') >= ?1")?
+            };
+            let mapper = |r: &rusqlite::Row| {
+                Ok(SyncUserRow {
+                    google_sub: r.get(0)?,
+                    email: r.get(1)?,
+                    name: r.get(2)?,
+                    picture: r.get(3)?,
+                    created_at: r.get(4)?,
+                    last_login_at: r.get(5)?,
+                })
+            };
+            let rows = if since_val.is_empty() {
+                stmt.query_map([], mapper)?
+            } else {
+                stmt.query_map(params![since_val], mapper)?
+            };
+            for row in rows.flatten() {
+                users.push(row);
+            }
+        }
+
+        let mut user_settings = Vec::new();
+        {
+            let mut stmt = if since_val.is_empty() {
+                conn.prepare("SELECT profile_id, key, value, COALESCE(updated_at, '') FROM user_settings")?
+            } else {
+                conn.prepare("SELECT profile_id, key, value, COALESCE(updated_at, '') FROM user_settings WHERE COALESCE(updated_at, '') = '' OR updated_at >= ?1")?
+            };
+            let mapper = |r: &rusqlite::Row| {
+                Ok(SyncSettingRow {
+                    profile_id: r.get(0)?,
+                    key: r.get(1)?,
+                    value: r.get(2)?,
+                    updated_at: r.get(3)?,
+                })
+            };
+            let rows = if since_val.is_empty() {
+                stmt.query_map([], mapper)?
+            } else {
+                stmt.query_map(params![since_val], mapper)?
+            };
+            for row in rows.flatten() {
+                user_settings.push(row);
+            }
+        }
+
+        let mut page_progress = Vec::new();
+        {
+            let mut stmt = if since_val.is_empty() {
+                conn.prepare("SELECT profile_id, jilid, halaman, status, note, COALESCE(updated_at, '') FROM page_progress")?
+            } else {
+                conn.prepare("SELECT profile_id, jilid, halaman, status, note, COALESCE(updated_at, '') FROM page_progress WHERE COALESCE(updated_at, '') >= ?1")?
+            };
+            let mapper = |r: &rusqlite::Row| {
+                Ok(SyncProgressRow {
+                    profile_id: r.get(0)?,
+                    jilid: r.get(1)?,
+                    halaman: r.get(2)?,
+                    status: r.get(3)?,
+                    note: r.get(4)?,
+                    updated_at: r.get(5)?,
+                })
+            };
+            let rows = if since_val.is_empty() {
+                stmt.query_map([], mapper)?
+            } else {
+                stmt.query_map(params![since_val], mapper)?
+            };
+            for row in rows.flatten() {
+                page_progress.push(row);
+            }
+        }
+
+        let mut flagged_blocks = Vec::new();
+        {
+            let mut stmt = if since_val.is_empty() {
+                conn.prepare("SELECT profile_id, jilid, halaman, block_id, COALESCE(created_at, '') FROM flagged_blocks")?
+            } else {
+                conn.prepare("SELECT profile_id, jilid, halaman, block_id, COALESCE(created_at, '') FROM flagged_blocks WHERE COALESCE(created_at, '') >= ?1")?
+            };
+            let mapper = |r: &rusqlite::Row| {
+                Ok(SyncFlagRow {
+                    profile_id: r.get(0)?,
+                    jilid: r.get(1)?,
+                    halaman: r.get(2)?,
+                    block_id: r.get(3)?,
+                    created_at: r.get(4)?,
+                })
+            };
+            let rows = if since_val.is_empty() {
+                stmt.query_map([], mapper)?
+            } else {
+                stmt.query_map(params![since_val], mapper)?
+            };
+            for row in rows.flatten() {
+                flagged_blocks.push(row);
+            }
+        }
+
+        let mut learning_history = Vec::new();
+        {
+            let mut stmt = if since_val.is_empty() {
+                conn.prepare("SELECT profile_id, jilid, halaman, action, detail, COALESCE(created_at, '') FROM learning_history")?
+            } else {
+                conn.prepare("SELECT profile_id, jilid, halaman, action, detail, COALESCE(created_at, '') FROM learning_history WHERE COALESCE(created_at, '') >= ?1")?
+            };
+            let mapper = |r: &rusqlite::Row| {
+                Ok(SyncHistoryRow {
+                    profile_id: r.get(0)?,
+                    jilid: r.get(1)?,
+                    halaman: r.get(2)?,
+                    action: r.get(3)?,
+                    detail: r.get(4)?,
+                    created_at: r.get(5)?,
+                })
+            };
+            let rows = if since_val.is_empty() {
+                stmt.query_map([], mapper)?
+            } else {
+                stmt.query_map(params![since_val], mapper)?
+            };
+            for row in rows.flatten() {
+                learning_history.push(row);
+            }
+        }
+
+        Ok(SyncPayload {
+            server_time,
+            users,
+            user_settings,
+            page_progress,
+            flagged_blocks,
+            learning_history,
+            audio_files: Vec::new(),
+        })
+    }
+
+    pub fn import_sync_data(&self, payload: &SyncPayload) -> Result<usize, rusqlite::Error> {
+        let mut conn = self.conn.lock().unwrap();
+        let tx = conn.transaction()?;
+        let mut count = 0usize;
+
+        for u in &payload.users {
+            count += tx.execute(
+                "
+                INSERT INTO users (google_sub, email, name, picture, created_at, last_login_at)
+                VALUES (?1, ?2, ?3, ?4, ?5, ?6)
+                ON CONFLICT(google_sub) DO UPDATE SET
+                    email = excluded.email,
+                    name = excluded.name,
+                    picture = excluded.picture,
+                    last_login_at = excluded.last_login_at
+                WHERE COALESCE(excluded.last_login_at, '') > COALESCE(users.last_login_at, '')
+                ",
+                params![u.google_sub, u.email, u.name, u.picture, u.created_at, u.last_login_at],
+            )?;
+        }
+
+        for s in &payload.user_settings {
+            count += tx.execute(
+                "
+                INSERT INTO user_settings (profile_id, key, value, updated_at)
+                VALUES (?1, ?2, ?3, ?4)
+                ON CONFLICT(profile_id, key) DO UPDATE SET
+                    value = excluded.value,
+                    updated_at = excluded.updated_at
+                WHERE COALESCE(excluded.updated_at, '') > COALESCE(user_settings.updated_at, '')
+                ",
+                params![s.profile_id, s.key, s.value, s.updated_at],
+            )?;
+        }
+
+        for p in &payload.page_progress {
+            count += tx.execute(
+                "
+                INSERT INTO page_progress (profile_id, jilid, halaman, status, note, updated_at)
+                VALUES (?1, ?2, ?3, ?4, ?5, ?6)
+                ON CONFLICT(profile_id, jilid, halaman) DO UPDATE SET
+                    status = excluded.status,
+                    note = excluded.note,
+                    updated_at = excluded.updated_at
+                WHERE COALESCE(excluded.updated_at, '') > COALESCE(page_progress.updated_at, '')
+                ",
+                params![p.profile_id, p.jilid, p.halaman, p.status, p.note, p.updated_at],
+            )?;
+        }
+
+        for f in &payload.flagged_blocks {
+            count += tx.execute(
+                "
+                INSERT OR IGNORE INTO flagged_blocks (profile_id, jilid, halaman, block_id, created_at)
+                VALUES (?1, ?2, ?3, ?4, ?5)
+                ",
+                params![f.profile_id, f.jilid, f.halaman, f.block_id, f.created_at],
+            )?;
+        }
+
+        for h in &payload.learning_history {
+            count += tx.execute(
+                "
+                INSERT INTO learning_history (profile_id, jilid, halaman, action, detail, created_at)
+                SELECT ?1, ?2, ?3, ?4, ?5, ?6
+                WHERE NOT EXISTS (
+                    SELECT 1 FROM learning_history
+                    WHERE profile_id = ?1 AND jilid = ?2 AND halaman = ?3
+                      AND action = ?4 AND detail = ?5 AND COALESCE(created_at, '') = ?6
+                )
+                ",
+                params![h.profile_id, h.jilid, h.halaman, h.action, h.detail, h.created_at],
+            )?;
+        }
+
+        tx.commit()?;
+        Ok(count)
     }
 }
